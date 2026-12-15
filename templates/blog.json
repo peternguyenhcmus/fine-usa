@@ -1,0 +1,79 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "94c0913e-fa21-415a-b7bc-5dc95247622d": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "settings": {
+        "blog_layout": "rows",
+        "blog_posts_per_page": 10,
+        "blog_posts_per_row_mobile": "2",
+        "blog_show_title": true,
+        "blog_show_filter": false,
+        "blog_show_rss_link": false
+      }
+    },
+    "166431554829d6085e": {
+      "type": "apps",
+      "settings": {
+        "skip_container": false
+      }
+    },
+    "16643155369db955a8": {
+      "type": "collection-list",
+      "blocks": {
+        "1664315536c2997289-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "energy-focus"
+          }
+        },
+        "1664315536c2997289-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "natural-beauty"
+          }
+        },
+        "1664315536c2997289-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "wellness"
+          }
+        }
+      },
+      "block_order": [
+        "1664315536c2997289-0",
+        "1664315536c2997289-1",
+        "1664315536c2997289-2"
+      ],
+      "settings": {
+        "title": "Shop by Need",
+        "layout": "rows",
+        "grid": 3,
+        "grid_mobile": "2",
+        "show_view_all": true,
+        "alternate_bg_color": false
+      }
+    }
+  },
+  "order": [
+    "94c0913e-fa21-415a-b7bc-5dc95247622d",
+    "main",
+    "166431554829d6085e",
+    "16643155369db955a8"
+  ]
+}

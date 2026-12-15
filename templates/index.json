@@ -1,0 +1,944 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "513067e4-b1c3-43ca-a473-8168341b494f": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
+      }
+    },
+    "118198e9-bc6e-4973-b7d6-4fc4f5b90e9f": {
+      "type": "slideshow",
+      "blocks": {
+        "7f0dfe1c-21d4-4e16-88b5-bdb78c91ff30": {
+          "type": "image",
+          "settings": {
+            "overlay_style": "solid",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "image": "shopify://shop_images/A2A6586.jpg",
+            "mobile_image": "shopify://shop_images/A2A6585.jpg",
+            "slide_color": "#ffffff",
+            "product_image_container_color": "#f5f5f5",
+            "background_repeat_enabled": false,
+            "slide_link": "shopify://collections/crane",
+            "subheading": "SLEEP & RELAXATION SUPPORT",
+            "subheading_color": "#ffffff",
+            "subheading_size": 12,
+            "title": "Rest Better. Wake Up Brighter.",
+            "heading_color": "#ffffff",
+            "title_size": 50,
+            "title_width": 12,
+            "heading_h1": false,
+            "text": "<p>Discover Sleep Well Blend, a melatonin-free formula featuring Glycine, L-Theanine, and GABA to support relaxation and restful sleep. Wake up feeling refreshed and ready to embrace a brighter day.</p>",
+            "richtext_color": "#ffffff",
+            "richtext_size": 16,
+            "enlarge_text": false,
+            "button_label": "Shop Now",
+            "button_text_color": "#232584",
+            "button_text_size": 16,
+            "button_color": "#ffffff",
+            "button_border_radius": 30,
+            "overlay_position": "position--left position--vcenter",
+            "overlay_position_mobile": "position--left-xs position--bottom-xs"
+          }
+        },
+        "image_L6AFRq": {
+          "type": "image",
+          "settings": {
+            "overlay_style": "solid",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "image": "shopify://shop_images/banner-home-06_df2872bb-0bf4-4509-b199-2ccd879bb95d.png",
+            "mobile_image": "shopify://shop_images/DSCF7939.jpg",
+            "slide_color": "#ffffff",
+            "product_image_container_color": "#f5f5f5",
+            "background_repeat_enabled": false,
+            "slide_link": "shopify://products/nattokinase-blend",
+            "subheading": "THE ART OF JAPANESE NATTO FERMENTATION",
+            "subheading_color": "#ffffff",
+            "subheading_size": 12,
+            "title": "Discover the Heritage of Japanese Natto.",
+            "heading_color": "#ffffff",
+            "title_size": 50,
+            "title_width": 12,
+            "heading_h1": false,
+            "text": "<p>Experience the tradition of Japanese natto fermentation with CRANE Nattokinase, featuring 6,000 FU of enzyme activity per serving. A timeless Japanese tradition, crafted for your daily wellness.</p><p></p>",
+            "richtext_color": "#ffffff",
+            "richtext_size": 16,
+            "enlarge_text": false,
+            "button_label": "Shop Nattokinase",
+            "button_text_color": "#232584",
+            "button_text_size": 16,
+            "button_color": "#ffffff",
+            "button_border_radius": 30,
+            "overlay_position": "position--left position--vcenter",
+            "overlay_position_mobile": "position--left-xs position--vcenter-xs"
+          }
+        }
+      },
+      "block_order": [
+        "7f0dfe1c-21d4-4e16-88b5-bdb78c91ff30",
+        "image_L6AFRq"
+      ],
+      "settings": {
+        "height": "fixed",
+        "height_desktop": 700,
+        "height_mobile": 600,
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false,
+        "slide_transition": "slide",
+        "slide_navigation": "dots",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_grid_core_values_hCrWBM": {
+      "type": "custom-grid-core-values",
+      "blocks": {
+        "feature_RhpBfc": {
+          "type": "feature",
+          "settings": {
+            "media_type": "icon",
+            "icon": "heart",
+            "title": "Made in our own factories",
+            "subtitle": "R&D · manufacture · inspect · sell"
+          }
+        },
+        "feature_dBaFqn": {
+          "type": "feature",
+          "settings": {
+            "media_type": "icon",
+            "icon": "lock",
+            "title": "ISO 9001 · GMP · Organic JAS",
+            "subtitle": "Third-party certified"
+          }
+        },
+        "feature_zg6bb6": {
+          "type": "feature",
+          "settings": {
+            "media_type": "icon",
+            "icon": "truck",
+            "title": "Free Shipping Orders Over $99",
+            "subtitle": "Carbon-neutral across the U.S."
+          }
+        },
+        "feature_YrWDTg": {
+          "type": "feature",
+          "settings": {
+            "media_type": "icon",
+            "icon": "star",
+            "title": "50+ years of expertise",
+            "subtitle": "Family-owned since 1974"
+          }
+        }
+      },
+      "block_order": [
+        "feature_RhpBfc",
+        "feature_dBaFqn",
+        "feature_zg6bb6",
+        "feature_YrWDTg"
+      ],
+      "name": "Custom Grid Core Values",
+      "settings": {
+        "columns": "4",
+        "columns_mobile": "2",
+        "column_gap": 20,
+        "max_width": 1300,
+        "icon_color": "#232584",
+        "title_color": "#1a1918",
+        "sub_title_color": "#a8a5a3",
+        "background_color": "#ffffff",
+        "border_color": "#e5e5e5",
+        "title_size": 14,
+        "sub_title_size": 12,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_horizontal": 24,
+        "title_size_mobile": 15,
+        "sub_title_size_mobile": 13,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20,
+        "padding_horizontal_mobile": 20
+      }
+    },
+    "custom_shop_by_collection_dhr3Ht": {
+      "type": "custom-shop-by-collection",
+      "blocks": {
+        "collection_g7rMib": {
+          "type": "collection",
+          "settings": {
+            "collection": "best-sellers",
+            "title": "Best Sellers",
+            "icon": "star"
+          }
+        },
+        "collection_XqdyA7": {
+          "type": "collection",
+          "settings": {
+            "collection": "wellness",
+            "title": "Wellness",
+            "icon": "heart"
+          }
+        },
+        "collection_MN8Xgf": {
+          "type": "collection",
+          "settings": {
+            "collection": "natural-beauty",
+            "title": "Beauty",
+            "icon": "spark"
+          }
+        },
+        "collection_gL6Y3J": {
+          "type": "collection",
+          "settings": {
+            "collection": "energy-focus",
+            "title": "Energy",
+            "icon": "bolt"
+          }
+        },
+        "collection_mikPjg": {
+          "type": "collection",
+          "settings": {
+            "collection": "vegan",
+            "title": "Plant Based",
+            "icon": "star"
+          }
+        },
+        "collection_NxjBUr": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": "Plant Based",
+            "icon": "star"
+          }
+        }
+      },
+      "block_order": [
+        "collection_g7rMib",
+        "collection_XqdyA7",
+        "collection_MN8Xgf",
+        "collection_gL6Y3J",
+        "collection_mikPjg",
+        "collection_NxjBUr"
+      ],
+      "name": "Shop by collection",
+      "settings": {
+        "subheading": "SHOP BY COLLECTION",
+        "heading": "Explore our collections",
+        "background_color": "#faf9f8",
+        "text_color": "#1e1d1c",
+        "accent_color": "#232584",
+        "border_color": "#d3d1cf",
+        "icon_background_color": "#f5f5fc",
+        "subheading_size": 12,
+        "heading_size": 40,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "padding_horizontal": 24,
+        "subheading_size_mb": 12,
+        "heading_size_mb": 25,
+        "padding_top_mb": 55,
+        "padding_bottom_mb": 10,
+        "padding_horizontal_mb": 20
+      }
+    },
+    "custom_product_grid_36E7PN": {
+      "type": "custom-product-grid",
+      "name": "Custom Product Grid",
+      "settings": {
+        "subheading": "BEAUTY",
+        "heading": "Beauty from within",
+        "background_color": "#faf9f8",
+        "subheading_color": "#232584",
+        "heading_color": "#222222",
+        "button_color": "#232584",
+        "button_text": "View all",
+        "collection": "crane",
+        "products_to_show": 12,
+        "columns_desktop": "4",
+        "products_gap": 20,
+        "subheading_size": 12,
+        "heading_size": 30,
+        "button_size": 16,
+        "section_padding_top": 64,
+        "section_padding_right": 0,
+        "section_padding_bottom": 24,
+        "section_padding_left": 0,
+        "section_margin_top": 0,
+        "section_margin_right": 0,
+        "section_margin_bottom": 0,
+        "section_margin_left": 0,
+        "subheading_size_mb": 12,
+        "heading_size_mb": 25,
+        "button_size_mb": 16,
+        "section_padding_top_mb": 35,
+        "section_padding_right_mb": 20,
+        "section_padding_bottom_mb": 25,
+        "section_padding_left_mb": 20,
+        "section_margin_top_mb": 0,
+        "section_margin_right_mb": 0,
+        "section_margin_bottom_mb": 0,
+        "section_margin_left_mb": 0
+      }
+    },
+    "custom_product_grid_JF9YdY": {
+      "type": "custom-product-grid",
+      "name": "Custom Product Grid",
+      "settings": {
+        "subheading": "MIILLMOIST",
+        "heading": "The 3-Step Skincare Regimen",
+        "background_color": "#faf9f8",
+        "subheading_color": "#232584",
+        "heading_color": "#222222",
+        "button_color": "#232584",
+        "button_text": "View all",
+        "collection": "millmoist",
+        "products_to_show": 12,
+        "columns_desktop": "4",
+        "products_gap": 20,
+        "subheading_size": 12,
+        "heading_size": 30,
+        "button_size": 16,
+        "section_padding_top": 64,
+        "section_padding_right": 0,
+        "section_padding_bottom": 24,
+        "section_padding_left": 0,
+        "section_margin_top": 0,
+        "section_margin_right": 0,
+        "section_margin_bottom": 0,
+        "section_margin_left": 0,
+        "subheading_size_mb": 12,
+        "heading_size_mb": 25,
+        "button_size_mb": 16,
+        "section_padding_top_mb": 35,
+        "section_padding_right_mb": 20,
+        "section_padding_bottom_mb": 25,
+        "section_padding_left_mb": 20,
+        "section_margin_top_mb": 0,
+        "section_margin_right_mb": 0,
+        "section_margin_bottom_mb": 0,
+        "section_margin_left_mb": 0
+      }
+    },
+    "custom_product_grid_mgEwJN": {
+      "type": "custom-product-grid",
+      "name": "Custom Product Grid",
+      "settings": {
+        "subheading": "UNDER $50",
+        "heading": "Fine Japan Local Brand",
+        "background_color": "#faf9f8",
+        "subheading_color": "#232584",
+        "heading_color": "#222222",
+        "button_color": "#232584",
+        "button_text": "View all",
+        "collection": "under-50",
+        "products_to_show": 10,
+        "columns_desktop": "5",
+        "products_gap": 20,
+        "subheading_size": 12,
+        "heading_size": 30,
+        "button_size": 16,
+        "section_padding_top": 64,
+        "section_padding_right": 0,
+        "section_padding_bottom": 24,
+        "section_padding_left": 0,
+        "section_margin_top": 0,
+        "section_margin_right": 0,
+        "section_margin_bottom": 0,
+        "section_margin_left": 0,
+        "subheading_size_mb": 12,
+        "heading_size_mb": 25,
+        "button_size_mb": 16,
+        "section_padding_top_mb": 35,
+        "section_padding_right_mb": 20,
+        "section_padding_bottom_mb": 25,
+        "section_padding_left_mb": 20,
+        "section_margin_top_mb": 0,
+        "section_margin_right_mb": 0,
+        "section_margin_bottom_mb": 0,
+        "section_margin_left_mb": 0
+      }
+    },
+    "custom_partners_infor_pUWUG8": {
+      "type": "custom-partners-infor",
+      "blocks": {
+        "brand_GAcneH": {
+          "type": "brand",
+          "settings": {
+            "title": "FINE JAPAN USA",
+            "subtitle": "THIS STORE",
+            "description": "Japanese beauty & wellness supplements for the U.S. — nattokinase, cica, collagen, hydrogen and more.",
+            "button_text": "Browse products",
+            "button_link": "https://www.finejapanusa.com",
+            "background_color": "#292a8f",
+            "text_color": "#ffffff",
+            "font_size": 22,
+            "sub_color": "#ffffff",
+            "sub_size": 12,
+            "des_color": "#ffffff",
+            "des_size": 14,
+            "button_color": "#ffffff",
+            "button_size": 14,
+            "font_weight": "400",
+            "font_size_mb": 22,
+            "sub_size_mb": 12,
+            "des_size_mb": 13,
+            "button_size_mb": 14
+          }
+        },
+        "brand_me6HD8": {
+          "type": "brand",
+          "settings": {
+            "title": "MillMOIST",
+            "subtitle": "SISTER BRAND",
+            "description": "features Mille-Feuille Moisturizing Technology with six key hydrating ingredients to strengthen the skin barrier, improve elasticity, and leave skin plump, smooth, and radiant.",
+            "button_text": "Shop MillMOIST",
+            "button_link": "shopify://collections/millmoist",
+            "background_color": "#ffffff",
+            "text_color": "#232584",
+            "font_size": 22,
+            "sub_color": "#232584",
+            "sub_size": 12,
+            "des_color": "#807d7b",
+            "des_size": 14,
+            "button_color": "#232584",
+            "button_size": 14,
+            "font_weight": "400",
+            "font_size_mb": 22,
+            "sub_size_mb": 12,
+            "des_size_mb": 13,
+            "button_size_mb": 14
+          }
+        },
+        "brand_pkTfMz": {
+          "type": "brand",
+          "settings": {
+            "title": "FINE JAPAN",
+            "subtitle": "GROUP FLAGSHIP",
+            "description": "The original Osaka lineup — liver care, protein, hatomugi and beauty staples, now in the U.S.",
+            "button_text": "Shop Fine Japan",
+            "button_link": "shopify://collections/under-50",
+            "background_color": "#ffffff",
+            "text_color": "#292a8f",
+            "font_size": 22,
+            "sub_color": "#232584",
+            "sub_size": 12,
+            "des_color": "#807d7b",
+            "des_size": 14,
+            "button_color": "#232584",
+            "button_size": 14,
+            "font_weight": "400",
+            "font_size_mb": 22,
+            "sub_size_mb": 12,
+            "des_size_mb": 13,
+            "button_size_mb": 14
+          }
+        }
+      },
+      "block_order": [
+        "brand_GAcneH",
+        "brand_me6HD8",
+        "brand_pkTfMz"
+      ],
+      "name": "Custom Partners Infor",
+      "settings": {
+        "eyebrow": "THE FINE FAMILY OF BRANDS",
+        "heading": "One maker, three ways to feel your best",
+        "background_color": "#faf9f8",
+        "eyebrow_color": "#232584",
+        "heading_color": "#171717",
+        "eyebrow_font_size": 12,
+        "heading_font_size": 40,
+        "section_padding_top": 80,
+        "section_padding_right": 0,
+        "section_padding_bottom": 40,
+        "section_padding_left": 0,
+        "section_margin_top": 0,
+        "section_margin_right": 0,
+        "section_margin_bottom": 0,
+        "section_margin_left": 0,
+        "eyebrow_font_size_mb": 12,
+        "heading_font_size_mb": 25,
+        "section_padding_top_mb": 50,
+        "section_padding_right_mb": 20,
+        "section_padding_bottom_mb": 50,
+        "section_padding_left_mb": 20,
+        "section_margin_top_mb": 0,
+        "section_margin_right_mb": 0,
+        "section_margin_bottom_mb": 0,
+        "section_margin_left_mb": 0
+      }
+    },
+    "custom_wellness_gUy3wR": {
+      "type": "custom-wellness",
+      "blocks": {
+        "info_box_tBRyE6": {
+          "type": "info_box",
+          "settings": {
+            "title": "1974",
+            "title_color": "#ffffff",
+            "title_size": 34,
+            "description": "Family-owned since",
+            "description_color": "#ffffff",
+            "description_size": 13,
+            "background_color": "#ffffff1a"
+          }
+        },
+        "info_box_Bxgz3x": {
+          "type": "info_box",
+          "settings": {
+            "title": "50+",
+            "title_color": "#ffffff",
+            "title_size": 34,
+            "description": "Years of research",
+            "description_color": "#ffffff",
+            "description_size": 13,
+            "background_color": "#ffffff1a"
+          }
+        },
+        "info_box_j7Y6LL": {
+          "type": "info_box",
+          "settings": {
+            "title": "3",
+            "title_color": "#ffffff",
+            "title_size": 34,
+            "description": "ISO 9001 · GMP · Organic JAS",
+            "description_color": "#ffffff",
+            "description_size": 13,
+            "background_color": "#ffffff1a"
+          }
+        },
+        "info_box_8bkqdx": {
+          "type": "info_box",
+          "settings": {
+            "title": "100%",
+            "title_color": "#ffffff",
+            "title_size": 34,
+            "description": "In-house manufacturing",
+            "description_color": "#ffffff",
+            "description_size": 13,
+            "background_color": "#ffffff1a"
+          }
+        }
+      },
+      "block_order": [
+        "info_box_tBRyE6",
+        "info_box_Bxgz3x",
+        "info_box_j7Y6LL",
+        "info_box_8bkqdx"
+      ],
+      "name": "Custom Wellness",
+      "settings": {
+        "background_color": "#292b91",
+        "subheading": "SHARING JAPANESE LONGEVITY SECRETS",
+        "subheading_color": "#ffffff",
+        "subheading_size": 12,
+        "heading": "50 years of wellness",
+        "heading_size": 40,
+        "heading_color": "#ffffff",
+        "description": "Family-owned since 1974, FINE has always put quality, efficacy and your longevity first. We use only organic and non-GMO, responsibly sourced ingredients with recyclable packaging — research backed by a national university in Japan, and in-house manufacturing held to the highest certifications available.",
+        "description_color": "#ffffff",
+        "description_size": 15,
+        "button_text": "Learn about FINE",
+        "button_link": "",
+        "button_color": "#292b91",
+        "button_background": "#ffffff",
+        "button_size": 14,
+        "padding_horizontal_desktop": 24,
+        "padding_vertical_desktop": 72,
+        "subheading_size_mb": 12,
+        "heading_size_mb": 30,
+        "padding_horizontal_mobile": 20,
+        "padding_vertical_mobile": 44
+      }
+    },
+    "166431068222089f00": {
+      "type": "featured-blog",
+      "settings": {
+        "sub_title": "FROM THE JOURNAL",
+        "sub_title_size": 12,
+        "sub_title_color": "#232584",
+        "title": "Wellness reading",
+        "title_size": 30,
+        "title_color": "#222222",
+        "button_text": "View all",
+        "button_size": 16,
+        "button_color": "#232584",
+        "blog": "blog",
+        "post_limit": 3,
+        "show_view_all": true,
+        "blog_show_author": false,
+        "blog_show_date": true,
+        "layout": "carousel",
+        "container_padding_x": 0,
+        "container_padding_y": 0,
+        "container_margin_top": 64,
+        "container_margin_bottom": 24,
+        "sub_title_size_mb": 12,
+        "title_size_mb": 25,
+        "container_padding_x_mobile": 20,
+        "container_padding_y_mobile": 0,
+        "container_margin_top_mobile": 64,
+        "container_margin_bottom_mobile": 24,
+        "blog_first_post_big": false,
+        "alternate_bg_color": false,
+        "height": "full",
+        "height_desktop": 700,
+        "height_mobile": 500,
+        "full_width": false,
+        "overlay_style_tint": true,
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "slide_transition": "slide"
+      }
+    },
+    "16643116219c5ae7b5": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "The Fine Way",
+        "title": "ONLY THE BEST",
+        "title_size": 28,
+        "title_width": 12,
+        "text": "<p>We use only ethically sourced certified organic or non-gmo whenever possible and most of our products are vegan, gluten free and sugar free.</p><p>We strive to make sure your diet needs are met while supplying you with the best products possible.</p>",
+        "button_label": "SHOP",
+        "button_link": "shopify://collections/all",
+        "text_alignment": "center",
+        "text_width": 50,
+        "button_style": "auto",
+        "image": "shopify://shop_images/certification_icons_fine.webp",
+        "image_width": 100,
+        "image_position": "right",
+        "media_size": "contain",
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "1664313551618884d5": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "THE FINE WAY",
+        "title": "FROM JAPAN, WITH CARE",
+        "title_size": 28,
+        "title_width": 12,
+        "text": "<p>FINE holds the highest nutraceutical, food, and cosmetic production certifications: ISO9001, GMP, and Organic JAS.</p><p>Wherever possible, our products are certified organic, and where it is not, we apply the highest standards in producing or obtaining quality pure ingredients.</p>",
+        "button_label": "LEARN MORE",
+        "button_link": "shopify://pages/about",
+        "text_alignment": "center",
+        "text_width": 50,
+        "button_style": "auto",
+        "image": "shopify://shop_images/12.png",
+        "image_width": 100,
+        "image_position": "left",
+        "media_size": "contain",
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "16643140178d8c8b08": {
+      "type": "featured-product",
+      "blocks": {
+        "80042389-7dc3-4a71-81ba-d7fc6dbb0019": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p><strong>NEW LOOK, SAME GREAT FORMULA</strong></p>"
+          }
+        },
+        "1664314016c47ae839-0": {
+          "type": "vendor_and_type",
+          "disabled": true,
+          "settings": {
+            "show_vendor": true,
+            "show_type": false
+          }
+        },
+        "1664314016c47ae839-1": {
+          "type": "title",
+          "settings": {}
+        },
+        "1664314016c47ae839-2": {
+          "type": "price",
+          "settings": {
+            "show_tax_and_shipping": false
+          }
+        },
+        "1664314016c47ae839-3": {
+          "type": "rating",
+          "settings": {}
+        },
+        "1664314016c47ae839-4": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_style": "underlined",
+            "show_realtime_availability": true
+          }
+        },
+        "1664314016c47ae839-5": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "enable_payment_button": false,
+            "show_gift_card_recipient": false
+          }
+        }
+      },
+      "block_order": [
+        "80042389-7dc3-4a71-81ba-d7fc6dbb0019",
+        "1664314016c47ae839-0",
+        "1664314016c47ae839-1",
+        "1664314016c47ae839-2",
+        "1664314016c47ae839-3",
+        "1664314016c47ae839-4",
+        "1664314016c47ae839-5"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "green-tea-coffee",
+        "show_backorder_text": true,
+        "slide_nav_style": "arrows",
+        "media_crop": "center",
+        "enable_zoom": true,
+        "zoom_cursor": "plus-light",
+        "enable_video_looping": false,
+        "highlight_selected_media": true
+      }
+    },
+    "16642272980d40b43e": {
+      "type": "accordions",
+      "blocks": {
+        "1664227298a2c20488-0": {
+          "type": "accordion",
+          "settings": {
+            "icon": "leaf",
+            "title": "Why Buy FINE?",
+            "text": "<p>We know the supplement industry is oversaturated with low quality products and can be overwhelming.&nbsp;</p><p>Even though we are not well known in the US, <strong>we have won numerous awards</strong> in Japan, China and Thailand as being some of the best beauty and wellness products available.&nbsp;</p><p>We have been doing all of our manufacturing and research in house for<strong> 50 years </strong>and only use the best ingredients possible.</p>",
+            "open": true
+          }
+        },
+        "1664227298a2c20488-1": {
+          "type": "accordion",
+          "settings": {
+            "icon": "leaf",
+            "title": "What's inside your products?",
+            "text": "<p>We promise you quality, consistency, and integrity in our products as it is our pleasure to help you live a healthy and fulfilling life.</p><p>FINE holds the highest nutraceutical, food, and cosmetic production certifications: ISO9001, GMP, and Organic JAS.</p><p>Wherever possible, our products are<strong> certified organic or non-gmo</strong>, and where it is not, we apply the highest standards in producing or obtaining <strong>quality pure ingredients</strong>. Passing certification is only the beginning qualification of the standards we require for ourselves. We are constantly testing for molds, pesticides, and toxic impurities, and formulating products that are considered by our clientele as among the finest foods and supplements available <strong>in the world.</strong></p>",
+            "open": false
+          }
+        },
+        "1664227298a2c20488-2": {
+          "type": "accordion",
+          "settings": {
+            "icon": "leaf",
+            "title": "Do they really work?",
+            "text": "<p>Yes! With 50 years of research and development working with a National University in Japan, we have fine tuned our products to ensure they are consistently show results.  Just read our reviews!</p>",
+            "open": false
+          }
+        },
+        "07f9b8a7-5567-4b51-882d-177b57f21cda": {
+          "type": "accordion",
+          "settings": {
+            "icon": "leaf",
+            "title": "Are the products Vegan, Gluten Free, Non-Gmo and will they fit my diet?",
+            "text": "<p>With the exception of our Collagen, all of our current products are plant based!  None contain sugar or gluten so we are confident our products meet your diet needs.  All of our products are non-gmo and organic when possibl.  We'd love to hear more from you about your needs and diet restrictions!</p>",
+            "open": false
+          }
+        },
+        "accordion_JLNGQq": {
+          "type": "accordion",
+          "settings": {
+            "icon": "leaf",
+            "title": "Is \"beauty from within\" backed by science?",
+            "text": "<p>All of our beauty from within products such as the Hyaluron & Collagen, Coix Seed Extract, Cica tablets, and Collagen with Ginseng have been intensively researched and tested for efficacy and quality.  We combine the best ingredients to help you naturally improve your skin, reduce signs of aging and revitalize your youthful appearance.</p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "1664227298a2c20488-0",
+        "1664227298a2c20488-1",
+        "1664227298a2c20488-2",
+        "07f9b8a7-5567-4b51-882d-177b57f21cda",
+        "accordion_JLNGQq"
+      ],
+      "settings": {
+        "sub_title": "YOU'VE GOT QUESTIONS",
+        "sub_title_size": 12,
+        "sub_title_color": "#232584",
+        "title": "We've got answers",
+        "title_size": 30,
+        "title_color": "#222222",
+        "button_text": "View all",
+        "button_size": 16,
+        "button_color": "#232584",
+        "alternate_bg_color": false,
+        "view_all_page": "shopify://pages/faqs",
+        "faq_title_size": 15,
+        "faq_richtext_size": 14,
+        "sub_title_size_mb": 12,
+        "title_size_mb": 25
+      }
+    },
+    "283e1b00-0891-443a-a56c-f05ddb6299a9": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Sharing Japanese Longevity Secrets",
+        "subheading_color": "#000000",
+        "title": "50 Years of Wellness",
+        "heading_color": "#212121",
+        "title_size": 48,
+        "title_width": 12,
+        "heading_h1": false,
+        "text": "<p>Family owned since 1974, FINE has always kept quality, efficacy and your longevity first.<br/>We use only organic and non-gmo, responsibly sourced ingredients with recyclable packaging. Our research is backed by a National University in Japan and our in house manufacturing has the highest certifications available. We use ancient wisdom and modern science to create beauty and wellness supplements that can boost your overall quality of life.</p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": false,
+        "full_width": false,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "1d2bfd58-e7bc-4998-9e92-70c876ec5833": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "/* CSS IN HEADER CUSTOM BY*/ /* by hao.nguyen fineusa.com */"
+      ],
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<style>\n  @import url(https://fonts.bunny.net/css?family=montserrat:400);\n</style>\n<style>\n  #_form_3_ {\n    font-size: 14px;\n    line-height: 1.6;\n    font-family: arial, helvetica, sans-serif;\n  }\n\n  #_form_3_ * {\n    outline: 0;\n  }\n\n  ._form_hide {\n    display: none;\n    visibility: hidden;\n  }\n\n  ._form_show {\n    display: block;\n    visibility: visible;\n  }\n\n  #_form_3_._form-top {\n    top: 0;\n  }\n\n  #_form_3_._form-bottom {\n    bottom: 0;\n  }\n\n  #_form_3_._form-left {\n    left: 0;\n  }\n\n  #_form_3_._form-right {\n    right: 0;\n  }\n\n  #_form_3_ input[type=\"text\"],\n  #_form_3_ input[type=\"tel\"],\n  #_form_3_ input[type=\"date\"],\n  #_form_3_ textarea {\n    padding: 6px;\n    height: auto;\n    border: #979797 1px solid;\n    border-radius: 4px;\n    color: #000 !important;\n    font-size: 14px;\n    -webkit-box-sizing: border-box;\n    -moz-box-sizing: border-box;\n    box-sizing: border-box;\n  }\n\n  #_form_3_ textarea {\n    resize: none;\n  }\n\n  #_form_3_ ._submit {\n    -webkit-appearance: none;\n    cursor: pointer;\n    font-family: arial, sans-serif;\n    font-size: 14px;\n    text-align: center;\n    /* background: #080707 ; */\n    /* border: 0 ; */\n    /* -moz-border-radius: 4px ;\n    -webkit-border-radius: 4px ; */\n    /* border-radius: 4px ; */\n    color: #fff ;\n    padding: 12px ;\n  }\n\n  #_form_3_ ._close-icon {\n    cursor: pointer;\n    background-image: url('https://d226aj4ao1t61q.cloudfront.net/esfkyjh1u_forms-close-dark.png');\n    background-repeat: no-repeat;\n    background-size: 14.2px 14.2px;\n    position: absolute;\n    display: block;\n    top: 11px;\n    right: 9px;\n    overflow: hidden;\n    width: 16.2px;\n    height: 16.2px;\n  }\n\n  #_form_3_ ._close-icon:before {\n    position: relative;\n  }\n\n  #_form_3_ ._form-body {\n    margin-bottom: 30px;\n  }\n\n  #_form_3_ ._form-image-left {\n    width: 150px;\n    float: left;\n  }\n\n  #_form_3_ ._form-content-right {\n    margin-left: 164px;\n  }\n\n  #_form_3_ ._form-branding {\n    color: #fff;\n    font-size: 10px;\n    clear: both;\n    text-align: left;\n    margin-top: 30px;\n    font-weight: 100;\n  }\n\n  #_form_3_ ._form-branding ._logo {\n    display: block;\n    width: 130px;\n    height: 14px;\n    margin-top: 6px;\n    background-image: url('https://d226aj4ao1t61q.cloudfront.net/hh9ujqgv5_aclogo_li.png');\n    background-size: 130px auto;\n    background-repeat: no-repeat;\n  }\n\n  #_form_3_ .form-sr-only {\n    position: absolute;\n    width: 1px;\n    height: 1px;\n    padding: 0;\n    margin: -1px;\n    overflow: hidden;\n    clip: rect(0, 0, 0, 0);\n    border: 0;\n  }\n\n  #_form_3_ ._form-label,\n  #_form_3_ ._form_element ._form-label {\n    font-weight: bold;\n    margin-bottom: 5px;\n    display: block;\n  }\n\n  #_form_3_._dark ._form-branding {\n    color: #333;\n  }\n\n  #_form_3_._dark ._form-branding ._logo {\n    background-image: url('https://d226aj4ao1t61q.cloudfront.net/jftq2c8s_aclogo_dk.png');\n  }\n\n  #_form_3_ ._form_element {\n    position: relative;\n    margin-bottom: 0px;\n    font-size: 0;\n    max-width: 100%;\n  }\n\n  #_form_3_ ._form_element * {\n    font-size: 14px;\n  }\n\n  #_form_3_ ._form_element._clear {\n    clear: both;\n    width: 100%;\n    float: none;\n  }\n\n  #_form_3_ ._form_element._clear:after {\n    clear: left;\n  }\n\n  #_form_3_ ._form_element input[type=\"text\"],\n  #_form_3_ ._form_element input[type=\"date\"],\n  #_form_3_ ._form_element select,\n  #_form_3_ ._form_element textarea:not(.g-recaptcha-response) {\n    display: block;\n    width: 100%;\n    -webkit-box-sizing: border-box;\n    -moz-box-sizing: border-box;\n    box-sizing: border-box;\n    font-family: inherit;\n  }\n\n  #_form_3_ ._field-wrapper {\n    position: relative;\n  }\n\n  #_form_3_ ._inline-style {\n    float: left;\n  }\n\n  #_form_3_ ._inline-style input[type=\"text\"] {\n    width: 150px;\n  }\n\n  #_form_3_ ._inline-style:not(._clear)+._inline-style:not(._clear) {\n    margin-left: 0px;\n  }\n\n  #_form_3_ ._form_element img._form-image {\n    max-width: 100%;\n  }\n\n  #_form_3_ ._form_element ._form-fieldset {\n    border: 0;\n    padding: 0.01em 0 0 0;\n    margin: 0;\n    min-width: 0;\n  }\n\n  #_form_3_ ._clear-element {\n    clear: left;\n  }\n\n  #_form_3_ ._full_width {\n    width: 100%;\n  }\n\n  #_form_3_ ._form_full_field {\n    display: block;\n    width: 100%;\n    margin-bottom: 10px;\n  }\n\n  #_form_3_ input[type=\"text\"]._has_error,\n  #_form_3_ textarea._has_error {\n    border: #f37c7b 1px solid;\n  }\n\n  #_form_3_ input[type=\"checkbox\"]._has_error {\n    outline: #f37c7b 1px solid;\n  }\n\n  #_form_3_ ._error {\n    display: block;\n    position: absolute;\n    font-size: 14px;\n    z-index: 10000001;\n  }\n\n  #_form_3_ ._error._above {\n    padding-bottom: 4px;\n    bottom: 39px;\n    right: 0;\n  }\n\n  #_form_3_ ._error._below {\n    padding-top: 8px;\n    top: 100%;\n    right: 0;\n  }\n\n  #_form_3_ ._error._above ._error-arrow {\n    bottom: -4px;\n    right: 15px;\n    border-left: 8px solid transparent;\n    border-right: 8px solid transparent;\n    border-top: 8px solid #fdd;\n  }\n\n  #_form_3_ ._error._below ._error-arrow {\n    top: 0;\n    right: 15px;\n    border-left: 8px solid transparent;\n    border-right: 8px solid transparent;\n    border-bottom: 8px solid #fdd;\n  }\n\n  #_form_3_ ._error-inner {\n    padding: 12px 12px 12px 36px;\n    background-color: #fdd;\n    background-image: url(\"data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M16 8C16 12.4183 12.4183 16 8 16C3.58172 16 0 12.4183 0 8C0 3.58172 3.58172 0 8 0C12.4183 0 16 3.58172 16 8ZM9 3V9H7V3H9ZM9 13V11H7V13H9Z' fill='%23CA0000'/%3E%3C/svg%3E\");\n    background-repeat: no-repeat;\n    background-position: 12px center;\n    font-size: 14px;\n    font-family: arial, sans-serif;\n    font-weight: 600;\n    line-height: 16px;\n    color: #000;\n    text-align: center;\n    text-decoration: none;\n    -webkit-border-radius: 4px;\n    -moz-border-radius: 4px;\n    border-radius: 4px;\n    box-shadow: 0px 1px 4px rgba(31, 33, 41, 0.298295);\n  }\n\n  #_form_3_ ._error-inner._form_error {\n    margin-bottom: 5px;\n    text-align: left;\n  }\n\n  #_form_3_ ._button-wrapper ._error-inner._form_error {\n    position: static;\n  }\n\n  #_form_3_ ._error-inner._no_arrow {\n    margin-bottom: 10px;\n  }\n\n  #_form_3_ ._error-arrow {\n    position: absolute;\n    width: 0;\n    height: 0;\n  }\n\n  #_form_3_ ._error-html {\n    margin-bottom: 10px;\n  }\n\n  .pika-single {\n    z-index: 10000001 !important;\n  }\n\n  #_form_3_ input[type=\"text\"].datetime_date {\n    width: 69%;\n    display: inline;\n  }\n\n  #_form_3_ select.datetime_time {\n    width: 29%;\n    display: inline;\n    height: 32px;\n  }\n\n  #_form_3_ input[type=\"date\"].datetime_date {\n    width: 69%;\n    display: inline-flex;\n  }\n\n  #_form_3_ input[type=\"time\"].datetime_time {\n    width: 29%;\n    display: inline-flex;\n  }\n\n  @media all and (min-width:320px) and (max-width:667px) {\n    ::-webkit-scrollbar {\n      display: none;\n    }\n\n    #_form_3_ {\n      margin: 0;\n      width: 100%;\n      min-width: 100%;\n      max-width: 100%;\n      box-sizing: border-box;\n    }\n\n    #_form_3_ * {\n      -webkit-box-sizing: border-box;\n      -moz-box-sizing: border-box;\n      box-sizing: border-box;\n      font-size: 1em;\n    }\n\n    #_form_3_ ._form-content {\n      margin: 0;\n      width: 100%;\n    }\n\n    #_form_3_ ._form-inner {\n      display: block;\n      min-width: 100%;\n    }\n\n    #_form_3_ ._form-title,\n    #_form_3_ ._inline-style {\n      /* margin-top: 0;\n      margin-right: 0;\n      margin-left: 0; */\n    }\n\n    #_form_3_ ._form-title {\n      font-size: 1.2em;\n    }\n\n    #_form_3_ ._form_element {\n      margin: 0 0 20px;\n      padding: 0;\n      width: 100%;\n    }\n\n    #_form_3_ ._form-element,\n    #_form_3_ ._inline-style,\n    #_form_3_ input[type=\"text\"],\n    #_form_3_ label,\n    #_form_3_ p,\n    #_form_3_ textarea:not(.g-recaptcha-response) {\n      float: none;\n      display: block;\n      width: 100%;\n    }\n\n    #_form_3_ ._row._checkbox-radio label {\n      display: inline;\n    }\n\n    #_form_3_ ._row,\n    #_form_3_ p,\n    #_form_3_ label {\n      margin-bottom: 0.7em;\n      width: 100%;\n    }\n\n    #_form_3_ ._row input[type=\"checkbox\"],\n    #_form_3_ ._row input[type=\"radio\"] {\n      margin: 0 !important;\n      vertical-align: middle !important;\n    }\n\n    #_form_3_ ._row input[type=\"checkbox\"]+span label {\n      display: inline;\n    }\n\n    #_form_3_ ._row span label {\n      margin: 0 !important;\n      width: initial !important;\n      vertical-align: middle !important;\n    }\n\n    #_form_3_ ._form-image {\n      max-width: 100%;\n      height: auto !important;\n    }\n\n    #_form_3_ input[type=\"text\"] {\n      padding-left: 10px;\n      padding-right: 10px;\n      font-size: 16px;\n      line-height: 1.3em;\n      -webkit-appearance: none;\n    }\n\n    #_form_3_ input[type=\"radio\"],\n    #_form_3_ input[type=\"checkbox\"] {\n      display: inline-block;\n      width: 1.3em;\n      height: 1.3em;\n      font-size: 1em;\n      margin: 0 0.3em 0 0;\n      vertical-align: baseline;\n    }\n\n    #_form_3_ button[type=\"submit\"] {\n      padding: 20px;\n      font-size: 1.5em;\n    }\n\n    #_form_3_ ._inline-style {\n      margin: 20px 0 0 !important;\n    }\n  }\n\n  #_form_3_ {\n    position: relative;\n    text-align: left;\n    /* margin: 25px auto 0;\n    padding: 20px; */\n    -webkit-box-sizing: border-box;\n    -moz-box-sizing: border-box;\n    box-sizing: border-box;\n    *zoom: 1;\n    /* background: #fff;\n    border: 0px solid #b0b0b0 !; */\n    /* -moz-border-radius: 0px ;\n    -webkit-border-radius: 0px; */\n    /* border-radius: 0px;\n    color: #000; */\n  }\n\n  #_form_3_._inline-form,\n  #_form_3_._inline-form ._form-content,\n  #_form_3_._inline-form input,\n  #_form_3_._inline-form ._submit {\n    font-family: \"Montserrat\", sans-serif;\n  }\n\n  #_form_3_ ._form-title {\n    font-size: 22px;\n    line-height: 22px;\n    font-weight: 600;\n    /* margin-bottom: 0; */\n  }\n\n  #_form_3_:before,\n  #_form_3_:after {\n    content: \" \";\n    display: table;\n  }\n\n  #_form_3_:after {\n    clear: both;\n  }\n\n  #_form_3_._inline-style {\n    width: auto;\n    display: inline-block;\n  }\n\n  #_form_3_._inline-style input[type=\"text\"],\n  #_form_3_._inline-style input[type=\"date\"] {\n    padding: 10px 12px;\n  }\n\n  #_form_3_._inline-style button._inline-style {\n    position: relative;\n    top: 27px;\n  }\n\n  #_form_3_._inline-style p {\n    margin: 0;\n  }\n\n  #_form_3_._inline-style ._button-wrapper {\n    position: relative;\n    margin: 0;\n  }\n\n  #_form_3_ ._form-thank-you {\n    position: relative;\n    left: 0;\n    right: 0;\n    text-align: center;\n    font-size: 18px;\n  }\n\n  @media all and (min-width:320px) and (max-width:667px) {\n    #_form_3_._inline-form._inline-style ._inline-style._button-wrapper {\n      margin-top: 20px !important;\n      margin-left: 0 !important;\n    }\n  }\n\n  #_form_3_ .iti.iti--allow-dropdown.iti--separate-dial-code {\n    width: 100%;\n  }\n\n  #_form_3_ .iti input {\n    width: 100%;\n    height: 32px;\n    /* border: #979797 1px solid;\n    border-radius: 4px; */\n  }\n\n  #_form_3_ .iti--separate-dial-code .iti__selected-flag {\n    background-color: #fff;\n    border-radius: 4px;\n  }\n\n  #_form_3_ .iti--separate-dial-code .iti__selected-flag:hover {\n    background-color: rgba(0, 0, 0, 0.05);\n  }\n\n  #_form_3_ .iti__country-list {\n    border-radius: 4px;\n    margin-top: 4px;\n    min-width: 460px;\n  }\n\n  #_form_3_ .iti__country-list--dropup {\n    margin-bottom: 4px;\n  }\n\n  #_form_3_ .phone-error-hidden {\n    display: none;\n  }\n\n  #_form_3_ .phone-error {\n    color: #e40e49;\n  }\n\n  #_form_3_ .phone-input-error {\n    border: 1px solid #e40e49 !important;\n  }\n</style>\n<div style=\"text-align: center;\">\n  <form method=\"POST\" action=\"https://fineusatrading.activehosted.com/proc.php\" id=\"_form_3_\"\n    class=\"_form _form_3 fg__form _inline-form _inline-style _dark\" novalidate data-styles-version=\"0\">\n    <input type=\"hidden\" name=\"u\" value=\"3\" />\n    <input type=\"hidden\" name=\"f\" value=\"3\" />\n    <input type=\"hidden\" name=\"s\" />\n    <input type=\"hidden\" name=\"c\" value=\"0\" />\n    <input type=\"hidden\" name=\"m\" value=\"0\" />\n    <input type=\"hidden\" name=\"act\" value=\"sub\" />\n    <input type=\"hidden\" name=\"v\" value=\"2\" />\n    <input type=\"hidden\" name=\"or\" value=\"9575e92ff5efb92c3dc61bc3e0fcaf31\" />\n    <div class=\"_form-content fg__form__container\">\n      <div class=\"_form_element _x05608123 _inline-style _clear\">\n        <div class=\"_form-title fg__form__heading\">\n          Subscribe &amp; Save 10%!\n        </div>\n        <div class=\"_html-code fg__form__content\">\n          <p>\n            And don't worry, we won't send you more emails than necessary to help you with your wellness journey.\n          </p>\n        </div>\n      </div>\n      <div class=\"fg__form__field\">\n        <div class=\"_form_element _x42368711 _inline-style fg__form__input fg__form__name\">\n          <label for=\"fullname\" class=\"_form-label\">\n            Full Name\n          </label>\n          <div class=\"_field-wrapper\">\n            <input type=\"text\" id=\"fullname\" name=\"fullname\" placeholder=\"Type your name\" />\n          </div>\n        </div>\n        <div class=\"_form_element _x31973436 _inline-style fg__form__input fg__form__email\">\n          <label for=\"email\" class=\"_form-label\">\n            Email*\n          </label>\n          <div class=\"_field-wrapper\">\n            <input type=\"text\" id=\"email\" name=\"email\" placeholder=\"Type your email\" required />\n          </div>\n        </div>\n        <div class=\"_button-wrapper _inline-style fg__form__input fg__form__submit\">\n          <button id=\"_form_3_submit\" class=\"_submit\" type=\"submit\">\n            Submit\n          </button>\n        </div>\n      </div>\n      <div class=\"_form_element _x86526845 _inline-style \">\n        <label for=\"ls\" class=\"_form-label fg__field__recaptcha\">\n          Please verify your request*\n        </label>\n        <div class=\"g-recaptcha\" data-sitekey=\"6LcwIw8TAAAAACP1ysM08EhCgzd6q5JAOUR1a0Go\">\n        </div>\n      </div>\n      <div class=\"_clear-element\">\n      </div>\n    </div>\n    <div class=\"_form-thank-you\" style=\"display:none;\">\n    </div>\n  </form>\n</div>\n<script type=\"text/javascript\">\n  window.cfields = [];\n  window._show_thank_you = function (id, message, trackcmp_url, email) {\n    var form = document.getElementById('_form_' + id + '_'), thank_you = form.querySelector('._form-thank-you');\n    form.querySelector('._form-content').style.display = 'none';\n    thank_you.innerHTML = message;\n    thank_you.style.display = 'block';\n    const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;\n    var visitorObject = window[vgoAlias];\n    if (email && typeof visitorObject !== 'undefined') {\n      visitorObject('setEmail', email);\n      visitorObject('update');\n    } else if (typeof (trackcmp_url) != 'undefined' && trackcmp_url) {\n      // Site tracking URL to use after inline form submission.\n      _load_script(trackcmp_url);\n    }\n    if (typeof window._form_callback !== 'undefined') window._form_callback(id);\n  };\n  window._show_error = function (id, message, html) {\n    var form = document.getElementById('_form_' + id + '_'), err = document.createElement('div'), button = form.querySelector('button'), old_error = form.querySelector('._form_error');\n    if (old_error) old_error.parentNode.removeChild(old_error);\n    err.innerHTML = message;\n    err.className = '_error-inner _form_error _no_arrow';\n    var wrapper = document.createElement('div');\n    wrapper.className = '_form-inner';\n    wrapper.appendChild(err);\n    button.parentNode.insertBefore(wrapper, button);\n    document.querySelector('[id^=\"_form\"][id$=\"_submit\"]').disabled = false;\n    if (html) {\n      var div = document.createElement('div');\n      div.className = '_error-html';\n      div.innerHTML = html;\n      err.appendChild(div);\n    }\n  };\n  window._load_script = function (url, callback, isSubmit) {\n    var head = document.querySelector('head'), script = document.createElement('script'), r = false;\n    script.type = 'text/javascript';\n    script.charset = 'utf-8';\n    script.src = url;\n    if (callback) {\n      script.onload = script.onreadystatechange = function () {\n        if (!r && (!this.readyState || this.readyState == 'complete')) {\n          r = true;\n          callback();\n        }\n      };\n    }\n    script.onerror = function () {\n      if (isSubmit) {\n        if (script.src.length > 10000) {\n          _show_error(\"3\", \"Sorry, your submission failed. Please shorten your responses and try again.\");\n        } else {\n          _show_error(\"3\", \"Sorry, your submission failed. Please try again.\");\n        }\n      }\n    }\n\n    head.appendChild(script);\n  };\n  (function () {\n    if (window.location.search.search(\"excludeform\") !== -1) return false;\n    var getCookie = function (name) {\n      var match = document.cookie.match(new RegExp('(^|; )' + name + '=([^;]+)'));\n      return match ? match[2] : null;\n    }\n    var setCookie = function (name, value) {\n      var now = new Date();\n      var time = now.getTime();\n      var expireTime = time + 1000 * 60 * 60 * 24 * 365;\n      now.setTime(expireTime);\n      document.cookie = name + '=' + value + '; expires=' + now + ';path=/; Secure; SameSite=Lax;';// cannot be HttpOnly\n    }\n    var addEvent = function (element, event, func) {\n      if (element.addEventListener) {\n        element.addEventListener(event, func);\n      } else {\n        var oldFunc = element['on' + event];\n        element['on' + event] = function () {\n          oldFunc.apply(this, arguments);\n          func.apply(this, arguments);\n        };\n      }\n    }\n    var _removed = false;\n    var form_to_submit = document.getElementById('_form_3_');\n    var allInputs = form_to_submit.querySelectorAll('input, select, textarea'), tooltips = [], submitted = false;\n\n    var getUrlParam = function (name) {\n      var params = new URLSearchParams(window.location.search);\n      return params.get(name) || false;\n    };\n\n    for (var i = 0; i < allInputs.length; i++) {\n      var regexStr = \"field\\\\[(\\\\d+)\\\\]\";\n      var results = new RegExp(regexStr).exec(allInputs[i].name);\n      if (results != undefined) {\n        allInputs[i].dataset.name = window.cfields[results[1]];\n      } else {\n        allInputs[i].dataset.name = allInputs[i].name;\n      }\n      var fieldVal = getUrlParam(allInputs[i].dataset.name);\n\n      if (fieldVal) {\n        if (allInputs[i].dataset.autofill === \"false\") {\n          continue;\n        }\n        if (allInputs[i].type == \"radio\" || allInputs[i].type == \"checkbox\") {\n          if (allInputs[i].value == fieldVal) {\n            allInputs[i].checked = true;\n          }\n        } else {\n          allInputs[i].value = fieldVal;\n        }\n      }\n    }\n\n    var remove_tooltips = function () {\n      for (var i = 0; i < tooltips.length; i++) {\n        tooltips[i].tip.parentNode.removeChild(tooltips[i].tip);\n      }\n      tooltips = [];\n    };\n    var remove_tooltip = function (elem) {\n      for (var i = 0; i < tooltips.length; i++) {\n        if (tooltips[i].elem === elem) {\n          tooltips[i].tip.parentNode.removeChild(tooltips[i].tip);\n          tooltips.splice(i, 1);\n          return;\n        }\n      }\n    };\n    var create_tooltip = function (elem, text) {\n      var tooltip = document.createElement('div'), arrow = document.createElement('div'), inner = document.createElement('div'), new_tooltip = {};\n      if (elem.type != 'radio' && elem.type != 'checkbox') {\n        tooltip.className = '_error';\n        arrow.className = '_error-arrow';\n        inner.className = '_error-inner';\n        inner.innerHTML = text;\n        tooltip.appendChild(arrow);\n        tooltip.appendChild(inner);\n        elem.parentNode.appendChild(tooltip);\n      } else {\n        tooltip.className = '_error-inner _no_arrow';\n        tooltip.innerHTML = text;\n        elem.parentNode.insertBefore(tooltip, elem);\n        new_tooltip.no_arrow = true;\n      }\n      new_tooltip.tip = tooltip;\n      new_tooltip.elem = elem;\n      tooltips.push(new_tooltip);\n      return new_tooltip;\n    };\n    var resize_tooltip = function (tooltip) {\n      var rect = tooltip.elem.getBoundingClientRect();\n      var doc = document.documentElement, scrollPosition = rect.top - ((window.pageYOffset || doc.scrollTop) - (doc.clientTop || 0));\n      if (scrollPosition < 40) {\n        tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _below';\n      } else {\n        tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _above';\n      }\n    };\n    var resize_tooltips = function () {\n      if (_removed) return;\n      for (var i = 0; i < tooltips.length; i++) {\n        if (!tooltips[i].no_arrow) resize_tooltip(tooltips[i]);\n      }\n    };\n    var validate_field = function (elem, remove) {\n      var tooltip = null, value = elem.value, no_error = true;\n      remove ? remove_tooltip(elem) : false;\n      if (elem.type != 'checkbox') elem.className = elem.className.replace(/ ?_has_error ?/g, '');\n      if (elem.getAttribute('required') !== null) {\n        if (elem.type == 'radio' || (elem.type == 'checkbox' && /any/.test(elem.className))) {\n          var elems = form_to_submit.elements[elem.name];\n          if (!(elems instanceof NodeList || elems instanceof HTMLCollection) || elems.length <= 1) {\n            no_error = elem.checked;\n          }\n          else {\n            no_error = false;\n            for (var i = 0; i < elems.length; i++) {\n              if (elems[i].checked) no_error = true;\n            }\n          }\n          if (!no_error) {\n            tooltip = create_tooltip(elem, \"Please select an option.\");\n          }\n        } else if (elem.type == 'checkbox') {\n          var elems = form_to_submit.elements[elem.name], found = false, err = [];\n          no_error = true;\n          for (var i = 0; i < elems.length; i++) {\n            if (elems[i].getAttribute('required') === null) continue;\n            if (!found && elems[i] !== elem) return true;\n            found = true;\n            elems[i].className = elems[i].className.replace(/ ?_has_error ?/g, '');\n            if (!elems[i].checked) {\n              no_error = false;\n              elems[i].className = elems[i].className + ' _has_error';\n              err.push(\"Checking %s is required\".replace(\"%s\", elems[i].value));\n            }\n          }\n          if (!no_error) {\n            tooltip = create_tooltip(elem, err.join('<br/>'));\n          }\n        } else if (elem.tagName == 'SELECT') {\n          var selected = true;\n          if (elem.multiple) {\n            selected = false;\n            for (var i = 0; i < elem.options.length; i++) {\n              if (elem.options[i].selected) {\n                selected = true;\n                break;\n              }\n            }\n          } else {\n            for (var i = 0; i < elem.options.length; i++) {\n              if (elem.options[i].selected && (!elem.options[i].value || (elem.options[i].value.match(/\\n/g)))) {\n                selected = false;\n              }\n            }\n          }\n          if (!selected) {\n            elem.className = elem.className + ' _has_error';\n            no_error = false;\n            tooltip = create_tooltip(elem, \"Please select an option.\");\n          }\n        } else if (value === undefined || value === null || value === '') {\n          elem.className = elem.className + ' _has_error';\n          no_error = false;\n          tooltip = create_tooltip(elem, \"This field is required.\");\n        }\n      }\n      if (no_error && (elem.id == 'field[]' || elem.id == 'ca[11][v]')) {\n        if (elem.className.includes('phone-input-error')) {\n          elem.className = elem.className + ' _has_error';\n          no_error = false;\n        }\n      }\n      if (no_error && elem.name == 'email') {\n        if (!value.match(/^[\\+_a-z0-9-'&=]+(\\.[\\+_a-z0-9-']+)*@[a-z0-9-]+(\\.[a-z0-9-]+)*(\\.[a-z]{2,})$/i)) {\n          elem.className = elem.className + ' _has_error';\n          no_error = false;\n          tooltip = create_tooltip(elem, \"Enter a valid email address.\");\n        }\n      }\n      if (no_error && /date_field/.test(elem.className)) {\n        if (!value.match(/^\\d\\d\\d\\d-\\d\\d-\\d\\d$/)) {\n          elem.className = elem.className + ' _has_error';\n          no_error = false;\n          tooltip = create_tooltip(elem, \"Enter a valid date.\");\n        }\n      }\n      tooltip ? resize_tooltip(tooltip) : false;\n      return no_error;\n    };\n    var needs_validate = function (el) {\n      if (el.getAttribute('required') !== null) {\n        return true\n      }\n      if (el.name === 'email' && el.value !== \"\") {\n        return true\n      }\n\n      if ((el.id == 'field[]' || el.id == 'ca[11][v]') && el.className.includes('phone-input-error')) {\n        return true\n      }\n\n      return false\n    };\n    var validate_form = function (e) {\n      var err = form_to_submit.querySelector('._form_error'), no_error = true;\n      if (!submitted) {\n        submitted = true;\n        for (var i = 0, len = allInputs.length; i < len; i++) {\n          var input = allInputs[i];\n          if (needs_validate(input)) {\n            if (input.type == 'tel') {\n              addEvent(input, 'blur', function () {\n                this.value = this.value.trim();\n                validate_field(this, true);\n              });\n            }\n            if (input.type == 'text' || input.type == 'number' || input.type == 'time') {\n              addEvent(input, 'blur', function () {\n                this.value = this.value.trim();\n                validate_field(this, true);\n              });\n              addEvent(input, 'input', function () {\n                validate_field(this, true);\n              });\n            } else if (input.type == 'radio' || input.type == 'checkbox') {\n              (function (el) {\n                var radios = form_to_submit.elements[el.name];\n                for (var i = 0; i < radios.length; i++) {\n                  addEvent(radios[i], 'click', function () {\n                    validate_field(el, true);\n                  });\n                }\n              })(input);\n            } else if (input.tagName == 'SELECT') {\n              addEvent(input, 'change', function () {\n                validate_field(this, true);\n              });\n            } else if (input.type == 'textarea') {\n              addEvent(input, 'input', function () {\n                validate_field(this, true);\n              });\n            }\n          }\n        }\n      }\n      remove_tooltips();\n      for (var i = 0, len = allInputs.length; i < len; i++) {\n        var elem = allInputs[i];\n        if (needs_validate(elem)) {\n          if (elem.tagName.toLowerCase() !== \"select\") {\n            elem.value = elem.value.trim();\n          }\n          validate_field(elem) ? true : no_error = false;\n        }\n      }\n      if (!no_error && e) {\n        e.preventDefault();\n      }\n      resize_tooltips();\n      return no_error;\n    };\n    addEvent(window, 'resize', resize_tooltips);\n    addEvent(window, 'scroll', resize_tooltips);\n\n    var hidePhoneInputError = function (inputId) {\n      var errorMessage = document.getElementById(\"error-msg-\" + inputId);\n      var input = document.getElementById(inputId);\n      errorMessage.classList.remove(\"phone-error\");\n      errorMessage.classList.add(\"phone-error-hidden\");\n      input.classList.remove(\"phone-input-error\");\n    };\n\n    var initializePhoneInput = function (input, defaultCountry) {\n      return window.intlTelInput(input, {\n        utilsScript: \"https://unpkg.com/intl-tel-input@17.0.18/build/js/utils.js\",\n        autoHideDialCode: false,\n        separateDialCode: true,\n        initialCountry: defaultCountry,\n        preferredCountries: []\n      });\n    }\n\n    var setPhoneInputEventListeners = function (inputId, input, iti) {\n      input.addEventListener('blur', function () {\n        var errorMessage = document.getElementById(\"error-msg-\" + inputId);\n        if (input.value.trim()) {\n          if (iti.isValidNumber()) {\n            iti.setNumber(iti.getNumber());\n            if (errorMessage.classList.contains(\"phone-error\")) {\n              hidePhoneInputError(inputId);\n            }\n          } else {\n            showPhoneInputError(inputId)\n          }\n        } else {\n          if (errorMessage.classList.contains(\"phone-error\")) {\n            hidePhoneInputError(inputId);\n          }\n        }\n      });\n\n      input.addEventListener(\"countrychange\", function () {\n        iti.setNumber('');\n      });\n\n      input.addEventListener(\"keydown\", function (e) {\n        var charCode = (e.which) ? e.which : e.keyCode;\n        if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 8) {\n          e.preventDefault();\n        }\n      });\n    };\n\n    var showPhoneInputError = function (inputId) {\n      var errorMessage = document.getElementById(\"error-msg-\" + inputId);\n      var input = document.getElementById(inputId);\n      errorMessage.classList.add(\"phone-error\");\n      errorMessage.classList.remove(\"phone-error-hidden\");\n      input.classList.add(\"phone-input-error\");\n    };\n\n\n    window['recaptcha_callback'] = function () {\n      // Get all recaptchas in the DOM (there may be more than one form on the page).\n      var recaptchas = document.getElementsByClassName(\"g-recaptcha\");\n      for (var i in recaptchas) {\n        // Set the recaptcha element ID, so the recaptcha can be applied to each element.\n        var recaptcha_id = \"recaptcha_\" + i;\n        recaptchas[i].id = recaptcha_id;\n        var el = document.getElementById(recaptcha_id);\n        if (el != null) {\n          var sitekey = el.getAttribute(\"data-sitekey\");\n          var stoken = el.getAttribute(\"data-stoken\");\n          grecaptcha.render(recaptcha_id, { \"sitekey\": sitekey, \"stoken\": stoken });\n        }\n      }\n    }; _load_script(\"https://www.google.com/recaptcha/api.js?onload=recaptcha_callback&render=explicit\");\n    var _form_serialize = function (form) { if (!form || form.nodeName !== \"FORM\") { return } var i, j, q = []; for (i = 0; i < form.elements.length; i++) { if (form.elements[i].name === \"\") { continue } switch (form.elements[i].nodeName) { case \"INPUT\": switch (form.elements[i].type) { case \"tel\": q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].previousSibling.querySelector('div.iti__selected-dial-code').innerText) + encodeURIComponent(\" \") + encodeURIComponent(form.elements[i].value)); break; case \"text\": case \"number\": case \"date\": case \"time\": case \"hidden\": case \"password\": case \"button\": case \"reset\": case \"submit\": q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].value)); break; case \"checkbox\": case \"radio\": if (form.elements[i].checked) { q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].value)) } break; case \"file\": break }break; case \"TEXTAREA\": q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].value)); break; case \"SELECT\": switch (form.elements[i].type) { case \"select-one\": q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].value)); break; case \"select-multiple\": for (j = 0; j < form.elements[i].options.length; j++) { if (form.elements[i].options[j].selected) { q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].options[j].value)) } } break }break; case \"BUTTON\": switch (form.elements[i].type) { case \"reset\": case \"submit\": case \"button\": q.push(form.elements[i].name + \"=\" + encodeURIComponent(form.elements[i].value)); break }break } } return q.join(\"&\") };\n    var form_submit = function (e) {\n      e.preventDefault();\n      if (validate_form()) {\n        // use this trick to get the submit button & disable it using plain javascript\n        document.querySelector('#_form_3_submit').disabled = true;\n        var serialized = _form_serialize(document.getElementById('_form_3_')).replace(/%0A/g, '\\\\n');\n        var err = form_to_submit.querySelector('._form_error');\n        err ? err.parentNode.removeChild(err) : false;\n        _load_script('https://fineusatrading.activehosted.com/proc.php?' + serialized + '&jsonp=true', null, true);\n      }\n      return false;\n    };\n    addEvent(form_to_submit, 'submit', form_submit);\n  })();\n\n</script>"
+      }
+    },
+    "6f213c1c-9e33-4cf1-ad5f-b260c6c9ccd2": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/ICONS_BANNER_FINE.jpg",
+        "height": "natural",
+        "height_desktop": 450,
+        "height_mobile": 400,
+        "background_color": "#000000",
+        "container_padding_x": 0,
+        "container_padding_y": 30,
+        "container_margin_top": 0,
+        "container_margin_bottom": 0,
+        "container_padding_x_mobile": 0,
+        "container_padding_y_mobile": 0,
+        "container_margin_top_mobile": 0,
+        "container_margin_bottom_mobile": 0,
+        "subheading": "",
+        "title": "",
+        "title_size": 20,
+        "title_width": 4,
+        "heading_h1": false,
+        "text": "",
+        "enlarge_text": true,
+        "button_label": "",
+        "image_link": "",
+        "overlay_position": "position--hcenter position--top",
+        "full_width": false,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false
+      }
+    },
+    "1664314005b2e3ef1b": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "THE FINE WAY",
+        "subheading_color": "#000000",
+        "title": "Award Winning Health Products",
+        "heading_color": "#212121",
+        "title_size": 48,
+        "title_width": 12,
+        "heading_h1": false,
+        "text": "<p>Fine USA is an award-winning health and beauty company that provides best-selling products globally. Our products are manufactured in beautiful Japan where the water is clean and the air is pure. Where quality is uncompromised, and people live a long vibrant life.</p>",
+        "image_width": 120,
+        "button_label": "SHOP NOW",
+        "button_link": "shopify://collections/all",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": false,
+        "full_width": false,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "16642276689e82b9cc": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/fine_usa_japan_based_health_supplements.jpg",
+        "height": "fixed",
+        "height_desktop": 450,
+        "height_mobile": 500,
+        "background_color": "#ffffff",
+        "container_padding_x": 24,
+        "container_padding_y": 20,
+        "container_margin_top": 0,
+        "container_margin_bottom": 0,
+        "container_padding_x_mobile": 16,
+        "container_padding_y_mobile": 16,
+        "container_margin_top_mobile": 0,
+        "container_margin_bottom_mobile": 0,
+        "subheading": "",
+        "title": "Our Founder's Story",
+        "title_size": 60,
+        "title_width": 12,
+        "heading_h1": false,
+        "text": "<p><em><strong>In 1974</strong></em> our founder, <em><strong>Yoshimasa Sasaki</strong></em>, was a pharmacist who saw a need in the supplement industry in Japan that was already sweeping America. He began to formulate and design our first product, Coix Seed Powder, <em><strong>in his home</strong></em>. Now, we sell <strong>$65 million</strong> of supplements per year <strong>all over the world</strong>.</p>",
+        "enlarge_text": false,
+        "button_label": "LEARN MORE",
+        "image_link": "shopify://pages/about",
+        "overlay_position": "position--hcenter position--vcenter",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": true
+      }
+    }
+  },
+  "order": [
+    "513067e4-b1c3-43ca-a473-8168341b494f",
+    "118198e9-bc6e-4973-b7d6-4fc4f5b90e9f",
+    "main",
+    "custom_grid_core_values_hCrWBM",
+    "custom_shop_by_collection_dhr3Ht",
+    "custom_product_grid_36E7PN",
+    "custom_product_grid_JF9YdY",
+    "custom_product_grid_mgEwJN",
+    "custom_partners_infor_pUWUG8",
+    "custom_wellness_gUy3wR",
+    "166431068222089f00",
+    "16643116219c5ae7b5",
+    "1664313551618884d5",
+    "16643140178d8c8b08",
+    "16642272980d40b43e",
+    "283e1b00-0891-443a-a56c-f05ddb6299a9",
+    "1d2bfd58-e7bc-4998-9e92-70c876ec5833",
+    "6f213c1c-9e33-4cf1-ad5f-b260c6c9ccd2",
+    "1664314005b2e3ef1b",
+    "16642276689e82b9cc"
+  ]
+}

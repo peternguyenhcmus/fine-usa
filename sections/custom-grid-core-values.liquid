@@ -1,0 +1,382 @@
+{% comment %} By hao.nguyen@fineusa.com {% endcomment %}
+
+{% comment %} Custom CSS  {% endcomment %}
+{{ 'custom-grid-core-values.css' | asset_url | stylesheet_tag }}
+
+<section
+  class="custom-column-grid"
+  style="
+    {% comment %} Desktop {% endcomment %}
+      --grid-columns: {{ section.settings.columns }};
+      --grid-columns-mobile: {{ section.settings.columns_mobile }};
+      --grid-gap: {{ section.settings.column_gap }}px;
+      --grid-max-width: {{ section.settings.max_width }}px;
+      --grid-padding-top: {{ section.settings.padding_top }}px;
+      --grid-padding-bottom: {{ section.settings.padding_bottom }}px;
+      --grid-padding-horizontal: {{ section.settings.padding_horizontal }}px;
+      --grid-bg: {{ section.settings.background_color }};
+      --grid-border-color: {{ section.settings.border_color }};
+
+      --icon-color: {{ section.settings.icon_color }};
+      --title-color: {{ section.settings.title_color }};
+      --title-size: {{ section.settings.title_size }}px;
+      --subtitle-color: {{ section.settings.sub_title_color }};
+      --subtitle-size: {{ section.settings.sub_title_size }}px;
+
+    {% comment %} Mobile {% endcomment %}
+      --grid-padding-top-mobile: {{ section.settings.padding_top_mobile }}px;
+      --grid-padding-bottom-mobile: {{ section.settings.padding_bottom_mobile }}px;
+      --grid-padding-horizontal-mobile: {{ section.settings.padding_horizontal_mobile }}px;
+
+      --title-size-mobile: {{ section.settings.title_size_mobile }}px;
+      --subtitle-size-mobile: {{ section.settings.sub_title_size_mobile }}px;
+  "
+>
+  <div class="custom-column-grid__container">
+    {% for block in section.blocks %}
+      <div
+        class="custom-column-grid__item"
+        {{ block.shopify_attributes }}
+      >
+        {% if block.settings.media_type == 'image' and block.settings.image != blank %}
+          <div class="custom-column-grid__icon">
+            {{
+              block.settings.image
+              | image_url: width: 100
+              | image_tag: loading: 'lazy', widths: '44, 66, 88', sizes: '44px', alt: block.settings.title
+            }}
+          </div>
+
+        {% elsif block.settings.media_type == 'icon' and block.settings.icon != blank %}
+          <div class="custom-column-grid__icon">
+            {% render 'icon', icon: block.settings.icon %}
+          </div>
+        {% endif %}
+
+        {% if block.settings.title != blank or block.settings.subtitle != blank %}
+          <div class="custom-column-grid__content">
+            {% if block.settings.title != blank %}
+              <div class="custom-column-grid__title">
+                {{ block.settings.title }}
+              </div>
+            {% endif %}
+
+            {% if block.settings.subtitle != blank %}
+              <div class="custom-column-grid__subtitle">
+                {{ block.settings.subtitle }}
+              </div>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Grid Core Values",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Desktop columns",
+      "options": [
+        {
+          "value": "1",
+          "label": "1 column"
+        },
+        {
+          "value": "2",
+          "label": "2 columns"
+        },
+        {
+          "value": "3",
+          "label": "3 columns"
+        },
+        {
+          "value": "4",
+          "label": "4 columns"
+        },
+        {
+          "value": "5",
+          "label": "5 columns"
+        },
+        {
+          "value": "6",
+          "label": "6 columns"
+        }
+      ],
+      "default": "4"
+    },
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "label": "Mobile columns",
+      "options": [
+        {
+          "value": "1",
+          "label": "1 column"
+        },
+        {
+          "value": "2",
+          "label": "2 columns"
+        }
+      ],
+      "default": "1"
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": "Column gap",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "label": "Maximum width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "unit": "px",
+      "default": 1200
+    },
+    {
+      "type": "color",
+      "id": "icon_color",
+      "label": "Icon color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#1a1918"
+    },
+    {
+      "type": "color",
+      "id": "sub_title_color",
+      "label": "Sub Title color",
+      "default": "#a8a5a3"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Bottom border",
+      "default": "#E5E5E5"
+    },
+    {
+      "type": "header",
+      "content": "Desktop"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Title size",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "sub_title_size",
+      "label": "Sub title size",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal",
+      "label": "Horizontal padding",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Mobile"
+    },
+    {
+      "type": "range",
+      "id": "title_size_mobile",
+      "label": "Title size",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "sub_title_size_mobile",
+      "label": "Sub title size",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal_mobile",
+      "label": "Horizontal padding",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        {
+          "type": "select",
+          "id": "media_type",
+          "label": "Media type",
+          "options": [
+            {
+              "value": "icon",
+              "label": "Icon"
+            },
+            {
+              "value": "image",
+              "label": "Image"
+            }
+          ],
+          "default": "icon"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Truck"
+            },
+            {
+              "value": "lock",
+              "label": "Lock"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            }
+          ],
+          "default": "truck",
+          "visible_if": "{{ block.settings.media_type == 'icon' }}"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "visible_if": "{{ block.settings.media_type == 'image' }}"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Feature title"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Feature description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Grid Core Values",
+      "blocks": [
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

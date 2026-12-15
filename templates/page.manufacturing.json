@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "16573913279d9d1ee2": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Manufacturing",
+        "title": "Made in Japan since 1974",
+        "title_size": 40,
+        "heading_h1": true,
+        "text": "<p>Our manufacturing department produces nutritional products under strict quality control standards. These standards are applied every step along the way, from the beginning raw materials to the end product. In addition, our products are passed under the ISO9001 (global quality standard), Organic JAS, and GMP certifications, insuring worldwide recognition of excellent quality control. It is our pleasure to provide safe high-quality products for the satisfaction of our customers.</p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": true,
+        "full_width": true,
+        "no_padding_bottom": false,
+        "color_scheme": "alt",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "1657391613a1a84641": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Key manufacturing capabilities in our factory.",
+        "title_size": 32,
+        "heading_h1": false,
+        "text": "<p>We hold the latest manufacturing machinery and equipment to accommodate all forms of products in our 20,000 square-meter factories.<br/>We are equipped with tablet, granule, hard capsule, softgel capsule, and liquid product manufacturing systems–and an additional line of new production machineries for other product forms.</p><p>Key manufacturing capabilities per month: Tablet machine: 200t, Fluid granulator: 200t, Powder mixing: 500t, Soft capsule filling line: 50 million capsules, Hard capsule filling line: 10 million capsules, Liquid filling line (50ml): 900,000 bottles, Liquid filling line (500ml): 300,000 bottles, Powder filling line (Cans): 1.25 million cans, Powder filling line: 800,000 bags, Capsule bottle filling line: 750,000 bags, Tablet filling line: 1.5 million bags, 4-sided sealing machine: 15 million sachets, Powder soup packaging (3-sided seal): 15 million sachets.</p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": true,
+        "full_width": true,
+        "no_padding_bottom": false,
+        "color_scheme": "alt",
+        "color_bg": "",
+        "color_text": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "16573913279d9d1ee2",
+    "1657391613a1a84641"
+  ]
+}

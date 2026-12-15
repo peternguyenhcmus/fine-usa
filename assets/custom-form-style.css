@@ -1,0 +1,174 @@
+    /* --- CONTAINER --- */
+    ._inline_29s4r_51 ._formContainer_29s4r_30 {
+        max-width: 520px !important;
+    }
+
+    ._gridItemContent_29s4r_261 {
+        border: 1px solid #e6e4e2;
+        border-radius: 16px;
+        box-shadow: 0 1px 3px #1a191814, 0 1px 2px #1a19180a;
+        background: #ffffff;
+    }
+
+    form._formFieldset_1196m_110 {
+        width: 450px;
+        gap: 18px !important;
+        flex-wrap: wrap;
+        flex-direction: row !important;
+    }
+
+    /* --- FIELD --- */
+
+    form._formFieldset_1196m_110 input {
+        background: #faf9f8 !important;
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    form ._selectToggleText_12thd_25, ._formFieldContainer_1mxsl_5 ._textArea_17mgw_1 {
+        font-size: 15px !important;
+        font-weight: 500 !important;
+    }
+    
+    form ._selectToggle_12thd_25, ._formFieldContainer_1mxsl_5{
+        background: #faf9f8 !important;
+    }
+
+    /* radio button */
+    ._textBody_2aowh_10._radioLegend_nw6va_18, ._label_12thd_10._textBody_2aowh_10, ._birthdayText_rzr7e_15 {
+        color: #2c2b2a !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+    }
+
+    ._horizontalLayout_nw6va_12 {
+        display: flex !important;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    
+    ._horizontalLayout_nw6va_12 ._textBody_2aowh_10{
+        color: #2c2b2a;
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    ._horizontalLayout_nw6va_12 ._radioField_nw6va_1 {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        font-size: 13px;
+        border: 1px solid #cfcdcb;
+        background: rgb(255, 255, 255);
+        color: #403d3c;
+    }
+
+    /* Your name, Company */
+    div._formFieldContainer_1mxsl_5:nth-child(3), 
+    div._formFieldContainer_1mxsl_5:nth-child(4) {
+        width: 48%;
+    }
+
+    /* Email */
+    div._formFieldContainer_1mxsl_5:nth-child(5), div._formFieldContainer_1mxsl_5:nth-child(6) {
+        width: 100%;
+    }
+
+    /* Product category, Format, Estimated first order */
+    ._selectContainer_12thd_6:nth-child(7),
+    ._selectContainer_12thd_6:nth-child(8),
+    ._selectContainer_12thd_6:nth-child(9) {
+        width: 48%;
+    }
+
+    /* Target launch */
+    ._formFieldset_1196m_110 div:nth-child(10) {
+        width: 48%;
+    }
+
+    ._dateFieldContainer_rzr7e_5 {
+        width: 100%;
+        display: flex !important;
+        flex-direction: row;
+    }
+
+    ._dateFieldContainer_rzr7e_5 ._formFieldContainer_1mxsl_5 {
+        width: 68px !important;
+    }
+
+     /* Project details */
+    ._formFieldset_1196m_110 div:nth-child(11) {
+        width: 100%;
+    }
+
+    /* submit button */
+    ._formFieldset_1196m_110 ._formSubmitButton_1196m_124 {
+        cursor: pointer;
+        background: #232584;
+        color: rgb(255, 255, 255);
+        border-width: medium;
+        border-style: none;
+        border-color: currentcolor;
+        border-image: none;
+        padding: 14px 28px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 15px;
+        box-shadow: 0 10px 24px rgba(35, 37, 132, 0.18);
+    }
+
+    ._formDisclaimer_1196m_56 {
+        text-align: left !important;
+        font-size: 13px !important;
+        padding-top: 10px !important;
+    }
+    
+@media screen and (max-width: 767px) {
+    form._formFieldset_1196m_110 {
+        width: 100% !important;
+    }
+
+    ._gridItemContent_29s4r_261 {
+        padding: 20px !important;
+    }
+
+    ._horizontalLayout_nw6va_12 {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch !important;
+        scrollbar-width: auto;
+    }
+
+    ._horizontalLayout_nw6va_12 ._radioField_nw6va_1 {
+        flex: 0 0 max-content;
+        scroll-snap-align: start;
+    }
+
+    /* Your name, Company */
+    div._formFieldContainer_1mxsl_5:nth-child(3), 
+    div._formFieldContainer_1mxsl_5:nth-child(4) {
+        width: 100%;
+    }
+
+    /* Product category, Format, Estimated first order */
+    ._selectContainer_12thd_6:nth-child(7),
+    ._selectContainer_12thd_6:nth-child(8),
+    ._selectContainer_12thd_6:nth-child(9) {
+        width: 100%;
+    }
+
+    ._dateFieldContainer_rzr7e_5 ._formFieldContainer_1mxsl_5 {
+        width: 31.5% !important;
+    }
+
+    /* Target launch */
+    ._formFieldset_1196m_110 div:nth-child(10) {
+        width: 100%;
+    }
+}

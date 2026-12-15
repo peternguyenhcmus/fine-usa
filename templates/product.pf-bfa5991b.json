@@ -1,0 +1,185 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "afa8a3e9-7bd6-4d9d-ac67-6b96af0e1d81": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
+      }
+    },
+    "pf-bfa5991b": {
+      "type": "pf-bfa5991b",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor_and_type": {
+          "type": "vendor_and_type",
+          "settings": {
+            "show_vendor": true,
+            "show_type": false
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_h1": true
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_tax_and_shipping": false
+          }
+        },
+        "judgeme_preview_badge_product_page_42745a26": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_style": "underlined",
+            "show_realtime_availability": true,
+            "show_size_chart": false,
+            "size_chart_variant": "Size",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "enable_payment_button": true,
+            "show_pickup_availability": true,
+            "enable_mobile_sticky_cart": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "c8e1e6a9-85ad-4183-9e2a-f2ee71e6c4b6": {
+          "type": "description",
+          "settings": {
+            "display": "standard",
+            "icon": "none"
+          }
+        },
+        "f15acb0d-1b4d-4826-926b-9bce588b62cc": {
+          "type": "accordion",
+          "settings": {
+            "icon": "box",
+            "title": "Product Info",
+            "content": "<p>{{ product.metafields.custom.product_info | metafield_tag }}</p>",
+            "page": "",
+            "open": false
+          }
+        },
+        "ccd2f40d-c916-43d5-b103-5307553b60a3": {
+          "type": "accordion",
+          "settings": {
+            "icon": "return",
+            "title": "Return & Refund",
+            "content": "<p>If you are not 100% satisfied with your purchase, you can return the product and get a full refund or exchange the product for another one, be it similar or not. ... Any product you return must be in the same condition you received it and in the original packaging.<br/><br/>Shipping is non-refundable and customer must pay their own shipping to return their item.</p>",
+            "page": "",
+            "open": false
+          }
+        },
+        "e5d556d6-9537-4d3e-9e02-bedf856e81b6": {
+          "type": "accordion",
+          "settings": {
+            "icon": "truck",
+            "title": "Shipping Info",
+            "content": "<p>Our fastest domestic shipping service, Priority Mail Express® delivers 7 days a week, 365 days a year (with limited exceptions). Overnight delivery is available to most U.S. addresses and PO Boxes™2 with a money-back guarantee.</p>",
+            "page": "",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "vendor_and_type",
+        "title",
+        "price",
+        "judgeme_preview_badge_product_page_42745a26",
+        "rating",
+        "variant_picker",
+        "buy_buttons",
+        "c8e1e6a9-85ad-4183-9e2a-f2ee71e6c4b6",
+        "f15acb0d-1b4d-4826-926b-9bce588b62cc",
+        "ccd2f40d-c916-43d5-b103-5307553b60a3",
+        "e5d556d6-9537-4d3e-9e02-bedf856e81b6"
+      ],
+      "disabled": true,
+      "settings": {
+        "media_style": "collage",
+        "sticky_behaviour": "top",
+        "full_width": true,
+        "show_backorder_text": true,
+        "slide_nav_style": "dots",
+        "media_crop": "center",
+        "enable_zoom": true,
+        "zoom_cursor": "plus-light",
+        "show_thumbnails": true,
+        "enable_video_looping": false,
+        "scroll_to_variant_media": false,
+        "highlight_selected_media": true,
+        "variant_media_grouping": false,
+        "variant_media_grouping_option": "Color,Colour,Couleur,Farbe"
+      }
+    },
+    "166508073272245ad5": {
+      "type": "apps",
+      "blocks": {
+        "6c9e8b11-9ebc-46c7-9a02-e1bbcf03cd6e": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "6c9e8b11-9ebc-46c7-9a02-e1bbcf03cd6e"
+      ],
+      "settings": {
+        "skip_container": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "show_product_recommendations": true,
+        "title": "You may also like",
+        "hide_swatches": false,
+        "show_vendor": false,
+        "grid": 3
+      }
+    },
+    "8c0ebdff-a3d1-43ee-bcd4-6c032b711d3e": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "no_margins": false,
+        "custom_liquid": "<div style=\"clear:both;\"></div><div id=\"opinew-reviews-product-page-code\" class=\"\">\n                <span id=\"opinew-plugin\" data-server-address=\"https://www.opinew.com\" data-opw-prodreviews=\"{{ product.metafields.opinew_metafields['product_plugin'] }}\" data-opinew-shop-id=\"{{ shop.id }}\" data-shop-url=\"{{shop.domain}}\" data-platform-product-id=\"{{product.id}}\">\n                 <span id=\"opinew_product_plugin_app\"></span>\n                </span></div>"
+      }
+    }
+  },
+  "order": [
+    "afa8a3e9-7bd6-4d9d-ac67-6b96af0e1d81",
+    "pf-bfa5991b",
+    "main",
+    "166508073272245ad5",
+    "product-recommendations",
+    "8c0ebdff-a3d1-43ee-bcd4-6c032b711d3e"
+  ]
+}

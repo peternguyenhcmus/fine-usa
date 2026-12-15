@@ -1,0 +1,128 @@
+/* by hao.nguyen@fineusa.com */
+
+.custom-wellness {
+  width: 100%;
+
+  background-color: var(--section-bg);
+  background-image: var(--section-bg-image);
+  object-fit: cover;
+  background-position: center;
+  background-size: 560px auto;
+  background-repeat: repeat;
+}
+
+.custom-wellness__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: var(--section-padding-y-desktop) var(--section-padding-x-desktop);
+}
+
+/* Left */
+
+.custom-wellness__subheading {
+  color: var(--subheading-color);
+  font-size: var(--subheading-size);
+  font-weight: 600;
+  margin-bottom: 14px;
+  letter-spacing: 0.16em;
+}
+
+.custom-wellness__heading {
+  color: var(--heading-color);
+  font-size: var(--heading-size);
+  font-weight: 600;
+  text-align: left;
+  margin: 0 0 18px;
+}
+
+.custom-wellness__description {
+
+  color: var(--description-color);
+  font-size: var(--description-size);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.custom-wellness__button {
+  color: var(--button-color);
+  font-size: var(--button-size);
+  font-weight: 600;
+  background-color: var(--button-bg);
+  padding: 13px 26px;
+  display: inline-block;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+/* Right */
+
+.custom-wellness__boxes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.custom-wellness__box {
+  padding: 22px 20px;
+  background-color: var(--box-bg);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.custom-wellness__box-title {
+  color: var(--box-title-color);
+  font-size: var(--box-title-size);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.custom-wellness__box-description {
+  color: var(--box-description-color);
+  font-size: var(--box-description-size);
+  line-height: 1.4;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 749px) {
+  .custom-wellness__container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: var(--section-padding-y-mobile) var(--section-padding-x-mobile);
+  }
+
+  .custom-wellness__boxes {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .custom-wellness__subheading {
+    font-size: var(--subheading-size-mb);
+  }
+
+  .custom-wellness__heading {
+    font-size: var(--heading-size-mb);
+    margin-bottom: 20px;
+  }
+
+  .custom-wellness__description {
+    font-size: 13px;
+    line-height: 20px;
+    margin-bottom: 24px;
+  }
+
+  .custom-wellness__box-title {
+    font-size: 25px;
+  }
+
+  .custom-wellness__box-description {
+    font-size: 12px;
+  }
+
+  .custom-wellness__box {
+    padding: 20px 15px;
+  }
+}

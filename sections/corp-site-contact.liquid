@@ -1,0 +1,437 @@
+{{ 'custom-corp-site-contact.css' | asset_url | stylesheet_tag }}
+
+<section
+  id="corp-contact-{{ section.id }}"
+  class="corp-contact"
+  style="
+    --contact-padding-top: {{ section.settings.padding_top }}px;
+    --contact-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --contact-padding-left: {{ section.settings.padding_left }}px;
+    --contact-padding-right: {{ section.settings.padding_right }}px;
+
+    --contact-padding-top-mobile: {{ section.settings.padding_top_mobile }}px;
+    --contact-padding-bottom-mobile: {{ section.settings.padding_bottom_mobile }}px;
+    --contact-padding-left-mobile: {{ section.settings.padding_left_mobile }}px;
+    --contact-padding-right-mobile: {{ section.settings.padding_right_mobile }}px;
+
+    --contact-column-gap: {{ section.settings.column_gap }}px;
+    --contact-info-gap: {{ section.settings.info_gap }}px;
+    --contact-details-gap: {{ section.settings.details_gap }}px;
+
+    --contact-eyebrow-size: {{ section.settings.eyebrow_size }}px;
+    --contact-heading-size: {{ section.settings.heading_size }}px;
+    --contact-heading-size-mobile: {{ section.settings.heading_size_mobile }}px;
+    --contact-description-size: {{ section.settings.description_size }}px;
+    --contact-description-size-mobile: {{ section.settings.description_size_mobile }}px;
+    --contact-detail-label-size: {{ section.settings.detail_label_size }}px;
+    --contact-detail-text-size: {{ section.settings.detail_text_size }}px;
+
+    --contact-container-width: {{ section.settings.container_width }}px;
+  "
+>
+  <div class="corp-contact__container">
+    <!-- CONTACT INFORMATION -->
+    <div class="corp-contact__info">
+      {% if section.settings.eyebrow != blank %}
+        <div class="corp-contact__eyebrow">
+          <span class="corp-contact__eyebrow-line"></span>
+          {{ section.settings.eyebrow }}
+        </div>
+      {% endif %}
+
+      {% if section.settings.heading != blank %}
+        <h2 class="corp-contact__heading">
+          {{ section.settings.heading }}
+        </h2>
+      {% endif %}
+
+      {% if section.settings.description != blank %}
+        <p class="corp-contact__description">
+          {{ section.settings.description }}
+        </p>
+      {% endif %}
+
+      <div class="corp-contact__details">
+        {% if section.settings.us_office != blank %}
+          <div class="corp-contact__item">
+            <span class="corp-contact__item-label">
+              {{ section.settings.us_office_label }}
+            </span>
+
+            <div class="corp-contact__item-content">
+              {{ section.settings.us_office }}
+            </div>
+          </div>
+        {% endif %}
+
+        {% if section.settings.email != blank %}
+          <div class="corp-contact__item">
+            <span class="corp-contact__item-label">
+              {{ section.settings.email_label }}
+            </span>
+
+            <a
+              class="corp-contact__item-link"
+              href="mailto:{{ section.settings.email }}"
+            >
+              {{ section.settings.email }}
+            </a>
+          </div>
+        {% endif %}
+
+        {% if section.settings.phone != blank %}
+          <div class="corp-contact__item">
+            <span class="corp-contact__item-label">
+              {{ section.settings.phone_label }}
+            </span>
+
+            <a
+              class="corp-contact__item-link"
+              href="tel:{{ section.settings.phone | remove: ' ' | remove: '-' | remove: '(' | remove: ')' }}"
+            >
+              {{ section.settings.phone }}
+            </a>
+          </div>
+        {% endif %}
+
+        {% if section.settings.headquarters != blank %}
+          <div class="corp-contact__item">
+            <span class="corp-contact__item-label">
+              {{ section.settings.headquarters_label }}
+            </span>
+
+            <div class="corp-contact__item-content">
+              {{ section.settings.headquarters }}
+            </div>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- CONTACT FORM APP  -->
+    {% assign app_index = 0 %}
+
+    {% for block in section.blocks %}
+      {% if block.type == '@app' %}
+        <div
+          class="corp-contact__app-form"
+          {{ block.shopify_attributes }}
+        >
+          {% render block %}
+        </div>
+        {% assign app_index = app_index | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Corp site contact",
+  "tag": "section",
+  "class": "section-corp-site-contact",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Contact information"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "CONTACT US"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Request a quote"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Tell us what you want to make or sell. Our team replies within 2 business days with next steps, and with samples or pricing where possible."
+    },
+    {
+      "type": "header",
+      "content": "US Office"
+    },
+    {
+      "type": "text",
+      "id": "us_office_label",
+      "label": "US Office label",
+      "default": "US OFFICE"
+    },
+    {
+      "type": "richtext",
+      "id": "us_office",
+      "label": "US Office information",
+      "default": "<p>Fine USA Trading, Inc.<br>2850 S Fairview St, Ste 101<br>Santa Ana, CA</p>"
+    },
+    {
+      "type": "header",
+      "content": "Email"
+    },
+    {
+      "type": "text",
+      "id": "email_label",
+      "label": "Email label",
+      "default": "EMAIL"
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "label": "Email address"
+    },
+    {
+      "type": "header",
+      "content": "Phone"
+    },
+    {
+      "type": "text",
+      "id": "phone_label",
+      "label": "Phone label",
+      "default": "PHONE"
+    },
+    {
+      "type": "text",
+      "id": "phone",
+      "label": "Phone number"
+    },
+    {
+      "type": "header",
+      "content": "Headquarters"
+    },
+    {
+      "type": "text",
+      "id": "headquarters_label",
+      "label": "Headquarters label",
+      "default": "HEADQUARTERS"
+    },
+    {
+      "type": "richtext",
+      "id": "headquarters",
+      "label": "Headquarters information",
+      "default": "<p>FINE JAPAN Co., Ltd.<br>Shin-Osaka Trust Tower 20F, 3-5-36 Miyahara,<br>Yodogawa-ku, Osaka 532-0003, Japan</p>"
+    },
+
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "default": 1160,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": "Column gap",
+      "min": 20,
+      "max": 120,
+      "step": 4,
+      "default": 64,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "info_gap",
+      "label": "Info gap",
+      "min": 8,
+      "max": 60,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "details_gap",
+      "label": "Contact details gap",
+      "min": 8,
+      "max": 40,
+      "step": 2,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 112,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 112,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_left",
+      "label": "Padding left",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_right",
+      "label": "Padding right",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Mobile padding top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 64,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Mobile padding bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 64,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_left_mobile",
+      "label": "Mobile padding left",
+      "min": 0,
+      "max": 60,
+      "step": 4,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_right_mobile",
+      "label": "Mobile padding right",
+      "min": 0,
+      "max": 60,
+      "step": 4,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_size",
+      "label": "Eyebrow size",
+      "min": 8,
+      "max": 20,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 72,
+      "step": 2,
+      "default": 46,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Mobile heading size",
+      "min": 24,
+      "max": 48,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "label": "Description size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "description_size_mobile",
+      "label": "Mobile description size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "detail_label_size",
+      "label": "Detail label size",
+      "min": 8,
+      "max": 16,
+      "step": 1,
+      "default": 11,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "detail_text_size",
+      "label": "Detail text size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Corp site contact"
+    }
+  ]
+}
+{% endschema %}

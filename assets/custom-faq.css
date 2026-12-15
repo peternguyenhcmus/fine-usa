@@ -1,0 +1,84 @@
+/* by hao.nguyen@fineusa.com */
+
+/* Desktop */
+.section-accordion .section-heading {
+    margin-bottom: 32px;
+  }
+
+.reading-width {
+    max-width: 800px;
+}
+
+.section-heading__container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;  
+}
+
+.section-heading__title {
+    color: var(--heading-color);
+    font-size: var(--heading-size);
+}
+
+.section-heading__sub-title {
+    color: var(--subheading-color);
+    font-size: var(--subheading-size);
+    font-weight: 600;
+    letter-spacing: 0.16em;
+}
+
+.container--large.faq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-container__item {
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #e5e5e5;
+    background-color: #fff;
+
+}
+
+.faq-container__item .cc-accordion-item {
+    border-bottom: none;
+}
+
+.faq-container__item .cc-accordion-item__title {
+    font-size: var(--faq-title-size);
+    font-weight: 600;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.faq-container__item .cc-accordion-item__title:after {
+    color: #232584;
+}
+
+.faq-container__item .cc-accordion-item__title:before, .faq-container__item .cc-accordion-item__title:after {
+    width: 16px;
+}
+
+.faq-container__item .cc-accordion-item__content {
+    font-size: var(--faq-content-size);
+    padding-top: 20px;
+    padding-bottom: 0;
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+    
+    .container--large.faq-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .section-heading__title {
+        font-size: var(--heading-size-mb);
+    }
+
+    .section-heading__sub-title {
+        font-size: var(--subheading-size-mb);
+    }
+}

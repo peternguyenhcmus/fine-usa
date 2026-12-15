@@ -1,0 +1,510 @@
+{{ 'custom-corp-site-about-us.css' | asset_url | stylesheet_tag }}
+
+<section
+  id="about-{{ section.id }}"
+  class="custom-about-section"
+  style="
+    --about-bg: {{ section.settings.background_color }};
+    --about-accent: {{ section.settings.accent_color }};
+    --about-heading-color: {{ section.settings.heading_color }};
+    --about-text-color: {{ section.settings.text_color }};
+    --about-timeline-title: {{ section.settings.timeline_title_color }};
+    --about-timeline-description: {{ section.settings.timeline_description_color }};
+    --about-timeline-border: {{ section.settings.timeline_border_color }};
+
+    --about-container-width: {{ section.settings.container_width }}px;
+    --about-column-gap: {{ section.settings.column_gap }}px;
+    --about-padding-top: {{ section.settings.padding_top }}px;
+    --about-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --about-padding-horizontal: {{ section.settings.padding_horizontal }}px;
+
+    --about-heading-size: {{ section.settings.heading_size }}px;
+    --about-label-size: {{ section.settings.label_size }}px;
+    --about-body-size: {{ section.settings.body_size }}px;
+    --about-year-size: {{ section.settings.timeline_year_size }}px;
+    --about-timeline-title-size: {{ section.settings.timeline_title_size }}px;
+    --about-timeline-description-size: {{ section.settings.timeline_description_size }}px;
+
+    --about-timeline-year-width: {{ section.settings.timeline_year_width }}px;
+    --about-timeline-gap: {{ section.settings.timeline_gap }}px;
+    --about-timeline-content-gap: {{ section.settings.timeline_content_gap }}px;
+    --about-timeline-line-offset: {{ section.settings.timeline_line_offset }}px;
+    --about-timeline-dot-size: {{ section.settings.timeline_dot_size }}px;
+
+    --about-mobile-padding-top: {{ section.settings.mobile_padding_top }}px;
+    --about-mobile-padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+    --about-mobile-padding-horizontal: {{ section.settings.mobile_padding_horizontal }}px;
+    --about-mobile-column-gap: {{ section.settings.mobile_column_gap }}px;
+    --about-mobile-heading-size: {{ section.settings.mobile_heading_size }}px;
+    --about-mobile-year-width: {{ section.settings.mobile_timeline_year_width }}px;
+  "
+>
+  <div class="custom-about-section__container">
+    <!-- Left: About content -->
+    <div class="custom-about-section__content">
+      {% if section.settings.label != blank %}
+        <div class="custom-about-section__label">
+          {% if section.settings.show_label_line %}
+            <span class="custom-about-section__label-line"></span>
+          {% endif %}
+          {{ section.settings.label }}
+        </div>
+      {% endif %}
+
+      {% if section.settings.heading != blank %}
+        <h2 class="custom-about-section__heading">
+          {{ section.settings.heading }}
+        </h2>
+      {% endif %}
+
+      {% if section.settings.paragraph_1 != blank %}
+        <div class="custom-about-section__text">
+          {{ section.settings.paragraph_1 }}
+        </div>
+      {% endif %}
+
+      {% if section.settings.paragraph_2 != blank %}
+        <div class="custom-about-section__text">
+          {{ section.settings.paragraph_2 }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Right: Timeline -->
+    <div class="custom-about-section__timeline">
+      {% for block in section.blocks %}
+        <div
+          class="custom-about-section__timeline-item"
+          {{ block.shopify_attributes }}
+        >
+          <span class="custom-about-section__timeline-dot"></span>
+
+          <span class="custom-about-section__timeline-year">
+            {{ block.settings.year }}
+          </span>
+
+          <div class="custom-about-section__timeline-content">
+            {% if block.settings.title != blank %}
+              <span class="custom-about-section__timeline-title">
+                {{ block.settings.title }}
+              </span>
+            {% endif %}
+
+            {% if block.settings.description != blank %}
+              <span class="custom-about-section__timeline-description">
+                {{ block.settings.description }}
+              </span>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Corp About Us Section",
+  "tag": "section",
+  "class": "section-about-about",
+  "settings": [
+    {
+      "type": "header",
+      "content": "About content"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Label",
+      "default": "ABOUT US"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_label_line",
+      "label": "Show label line",
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "One company, from research bench to your shelf."
+    },
+    {
+      "type": "richtext",
+      "id": "paragraph_1",
+      "label": "Paragraph 1",
+      "default": "<p>FINE JAPAN was founded in Osaka in 1974. It does research, manufacturing, inspection and sales in-house. Every FINE product is made in our own factories, so we control quality at each step.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "paragraph_2",
+      "label": "Paragraph 2",
+      "default": "<p>Fine USA Trading is the group's US arm, based in Southern California. We import and distribute FINE JAPAN supplements to US retailers, marketplaces and distributors. For brands that want their own product made in Japan, we are the US point of contact: one team in your time zone, from first brief to delivered goods.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "unit": "px",
+      "default": 1160
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": "Column gap",
+      "min": 20,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 72
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Section padding top",
+      "min": 0,
+      "max": 200,
+      "step": 8,
+      "unit": "px",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Section padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 8,
+      "unit": "px",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal",
+      "label": "Section padding horizontal",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#252525"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Paragraph color",
+      "default": "#444444"
+    },
+    {
+      "type": "color",
+      "id": "timeline_title_color",
+      "label": "Timeline title color",
+      "default": "#252525"
+    },
+    {
+      "type": "color",
+      "id": "timeline_description_color",
+      "label": "Timeline description color",
+      "default": "#777777"
+    },
+    {
+      "type": "color",
+      "id": "timeline_border_color",
+      "label": "Timeline line color",
+      "default": "#D8D8D8"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 72,
+      "step": 2,
+      "unit": "px",
+      "default": 46
+    },
+    {
+      "type": "range",
+      "id": "label_size",
+      "label": "Label size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Paragraph size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "timeline_year_size",
+      "label": "Timeline year size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "timeline_title_size",
+      "label": "Timeline title size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "timeline_description_size",
+      "label": "Timeline description size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 13
+    },
+    {
+      "type": "header",
+      "content": "Timeline layout"
+    },
+    {
+      "type": "range",
+      "id": "timeline_year_width",
+      "label": "Year column width",
+      "min": 40,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 72
+    },
+    {
+      "type": "range",
+      "id": "timeline_gap",
+      "label": "Timeline item gap",
+      "min": 10,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "timeline_content_gap",
+      "label": "Timeline column gap",
+      "min": 4,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "timeline_line_offset",
+      "label": "Timeline dot offset",
+      "min": 12,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "timeline_dot_size",
+      "label": "Timeline dot size",
+      "min": 6,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "Mobile layout"
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile padding top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile padding bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_horizontal",
+      "label": "Mobile padding horizontal",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "mobile_column_gap",
+      "label": "Mobile content gap",
+      "min": 20,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "mobile_heading_size",
+      "label": "Mobile heading size",
+      "min": 24,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_timeline_year_width",
+      "label": "Mobile year column width",
+      "min": 40,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    }
+  ],
+  "blocks": [
+    {
+      "type": "timeline_item",
+      "name": "Timeline item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "year",
+          "label": "Year",
+          "default": "1974"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "FINE begins in Osaka"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Health foods and natural supplements"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Corp About Us Section",
+      "blocks": [
+        {
+          "type": "timeline_item",
+          "settings": {
+            "year": "1974",
+            "title": "FINE begins in Osaka",
+            "description": "Health foods and natural supplements"
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "year": "1983",
+            "title": "Incorporated as Fine Chemical Laboratory",
+            "description": "Renamed FINE Co., Ltd. in 2002"
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "year": "2011",
+            "title": "Factory and office open in Hanoi, Vietnam",
+            "description": ""
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "year": "2016",
+            "title": "Harima Advanced Manufacturing Technology Center (HAMTC) completed",
+            "description": "Our core plant, with a public factory-tour corridor"
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "year": "2022",
+            "title": "HQ moves to Shin-Osaka Trust Tower",
+            "description": ""
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "year": "Today",
+            "title": "Fine USA Trading, Santa Ana, CA",
+            "description": "US import, distribution, wholesale and OEM coordination"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

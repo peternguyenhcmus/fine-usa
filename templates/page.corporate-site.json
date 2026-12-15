@@ -1,0 +1,858 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "corporate_site_hero": {
+      "type": "corp-site-hero-section",
+      "settings": {
+        "background_color": "#f9fafb",
+        "container_width": 1200,
+        "vertical_text": "日本の品質・アメリカへ",
+        "eyebrow": "US SUBSIDIARY OF FINE JAPAN CO., LTD.",
+        "heading": "Japanese wellness science,",
+        "heading_highlight": "built for America.",
+        "subtitle": "Fine USA Trading brings 50 years of Japanese supplement R&D and GMP manufacturing to the US market. Everything we sell is made in Japan, in FINE's own factories. As FINE's team in the US, we handle import, distribution and OEM projects for American partners.",
+        "button_label": "Request an OEM quote",
+        "button_link": "",
+        "button_arrow": true,
+        "secondary_button_label": "Explore Fine Japan products",
+        "secondary_button_link": "",
+        "profile_label": "MANUFACTURER PROFILE",
+        "company_name": "FINE JAPAN Co., Ltd.",
+        "company_japanese": "株式会社ファイン",
+        "gmp_enabled": true,
+        "gmp_text": "GMP",
+        "gmp_subtext": "SINCE 1974",
+        "info_label_1": "HQ",
+        "info_value_1": "Shin-Osaka Trust Tower, Osaka, Japan",
+        "info_label_2": "US office",
+        "info_value_2": "Santa Ana, California",
+        "info_label_3": "Factories",
+        "info_value_3": "3 in Hyogo, Japan · 1 in Hanoi, Vietnam",
+        "info_label_4": "R&D",
+        "info_value_4": "Fine Bioscience Research Center, at Osaka University",
+        "info_label_5": "Certified",
+        "info_value_5": "GMP · ISO 9001 · Organic JAS · FDA-registered",
+        "heading_size": 66,
+        "mobile_heading_size": 40,
+        "padding_top": 96,
+        "padding_bottom": 64,
+        "mobile_padding_top": 48,
+        "mobile_padding_bottom": 48,
+        "padding_horizontal": 0,
+        "mobile_padding_horizontal": 20,
+        "columns_gap": 64,
+        "heading_color": "#252525",
+        "text_color": "#666666",
+        "muted_color": "#888888",
+        "primary_color": "#232584",
+        "button_text_color": "#ffffff",
+        "card_background": "#ffffff",
+        "border_color": "#e6e4e2",
+        "stat_color": "#232584"
+      }
+    },
+    "corp_site_core_value_Lgf3bR": {
+      "type": "corp-site-core-value",
+      "blocks": {
+        "statistic_F6APK9": {
+          "type": "statistic",
+          "settings": {
+            "heading": "1974",
+            "subtitle": "Founded in Osaka, Japan",
+            "label": "52 years in health foods"
+          }
+        },
+        "statistic_hfkMT7": {
+          "type": "statistic",
+          "settings": {
+            "heading": "¥8.6B",
+            "subtitle": "Group revenue, FY ended Mar 2026",
+            "label": "Consolidated"
+          }
+        },
+        "statistic_EPLNdK": {
+          "type": "statistic",
+          "settings": {
+            "heading": "375",
+            "subtitle": "Employees across the group",
+            "label": "296 at FINE, Apr 2026"
+          }
+        },
+        "statistic_f8Y9iB": {
+          "type": "statistic",
+          "settings": {
+            "heading": "800+",
+            "subtitle": "Items made at our main plant",
+            "label": "HAMTC, Tatsuno, Hyogo"
+          }
+        },
+        "statistic_DxJApD": {
+          "type": "statistic",
+          "settings": {
+            "heading": "13×",
+            "subtitle": "Sachet-line capacity vs. conventional lines",
+            "label": "HAMTC automated line"
+          }
+        }
+      },
+      "block_order": [
+        "statistic_F6APK9",
+        "statistic_hfkMT7",
+        "statistic_EPLNdK",
+        "statistic_f8Y9iB",
+        "statistic_DxJApD"
+      ],
+      "name": "Corp Site Core Value",
+      "settings": {
+        "container_width": 1200,
+        "columns_desktop": 5,
+        "columns_mobile": 2,
+        "item_gap": 0,
+        "heading_size": 34,
+        "subtitle_size": 13,
+        "label_size": 13,
+        "heading_size_mobile": 26,
+        "subtitle_size_mobile": 12,
+        "label_size_mobile": 11,
+        "padding_top": 0,
+        "padding_right": 32,
+        "padding_bottom": 88,
+        "padding_left": 32,
+        "padding_top_mobile": 0,
+        "padding_right_mobile": 16,
+        "padding_bottom_mobile": 40,
+        "padding_left_mobile": 16,
+        "item_padding_top": 28,
+        "item_padding_right": 20,
+        "item_padding_bottom": 28,
+        "item_padding_left": 20,
+        "item_padding_top_mobile": 20,
+        "item_padding_right_mobile": 12,
+        "item_padding_bottom_mobile": 20,
+        "item_padding_left_mobile": 12,
+        "background_color": "#f9fafb",
+        "heading_color": "#232584",
+        "subtitle_color": "#4b5563",
+        "label_color": "#6b7280",
+        "border_color": "#e6e4e2"
+      }
+    },
+    "corp_site_about_us_GwHRc8": {
+      "type": "corp-site-about-us",
+      "blocks": {
+        "timeline_item_XLNzfG": {
+          "type": "timeline_item",
+          "settings": {
+            "year": "1974",
+            "title": "FINE begins in Osaka",
+            "description": "Health foods and natural supplements"
+          }
+        },
+        "timeline_item_V3tT7K": {
+          "type": "timeline_item",
+          "settings": {
+            "year": "1983",
+            "title": "Incorporated as Fine Chemical Laboratory",
+            "description": "Renamed FINE Co., Ltd. in 2002"
+          }
+        },
+        "timeline_item_Gm77RT": {
+          "type": "timeline_item",
+          "settings": {
+            "year": "2011",
+            "title": "Factory and office open in Hanoi, Vietnam",
+            "description": ""
+          }
+        },
+        "timeline_item_GGcUjj": {
+          "type": "timeline_item",
+          "settings": {
+            "year": "2016",
+            "title": "Harima Advanced Manufacturing Technology Center (HAMTC) completed",
+            "description": "Our core plant, with a public factory-tour corridor"
+          }
+        },
+        "timeline_item_8aikLr": {
+          "type": "timeline_item",
+          "settings": {
+            "year": "2022",
+            "title": "HQ moves to Shin-Osaka Trust Tower",
+            "description": ""
+          }
+        },
+        "timeline_item_jfg4XN": {
+          "type": "timeline_item",
+          "settings": {
+            "year": "Today",
+            "title": "Fine USA Trading, Santa Ana, CA",
+            "description": "US import, distribution, wholesale and OEM coordination"
+          }
+        }
+      },
+      "block_order": [
+        "timeline_item_XLNzfG",
+        "timeline_item_V3tT7K",
+        "timeline_item_Gm77RT",
+        "timeline_item_GGcUjj",
+        "timeline_item_8aikLr",
+        "timeline_item_jfg4XN"
+      ],
+      "name": "Corp About Us Section",
+      "settings": {
+        "label": "ABOUT US",
+        "show_label_line": true,
+        "heading": "One company, from research bench to your shelf.",
+        "paragraph_1": "<p>FINE JAPAN was founded in Osaka in 1974. It does research, manufacturing, inspection and sales in-house. Every FINE product is made in our own factories, so we control quality at each step.</p>",
+        "paragraph_2": "<p>Fine USA Trading is the group's US arm, based in Southern California. We import and distribute FINE JAPAN supplements to US retailers, marketplaces and distributors. For brands that want their own product made in Japan, we are the US point of contact: one team in your time zone, from first brief to delivered goods.</p>",
+        "container_width": 1200,
+        "column_gap": 72,
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "padding_horizontal": 0,
+        "background_color": "#ffffff",
+        "accent_color": "#232584",
+        "heading_color": "#252525",
+        "text_color": "#444444",
+        "timeline_title_color": "#252525",
+        "timeline_description_color": "#777777",
+        "timeline_border_color": "#d8d8d8",
+        "heading_size": 42,
+        "label_size": 12,
+        "body_size": 15,
+        "timeline_year_size": 15,
+        "timeline_title_size": 15,
+        "timeline_description_size": 13,
+        "timeline_year_width": 72,
+        "timeline_gap": 30,
+        "timeline_content_gap": 16,
+        "timeline_line_offset": 34,
+        "timeline_dot_size": 12,
+        "mobile_padding_top": 52,
+        "mobile_padding_bottom": 52,
+        "mobile_padding_horizontal": 20,
+        "mobile_column_gap": 40,
+        "mobile_heading_size": 32,
+        "mobile_timeline_year_width": 60
+      }
+    },
+    "corp_site_products_PfAEFh": {
+      "type": "corp-site-products",
+      "blocks": {
+        "filter_9q9YTi": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "All",
+            "filter_key": ""
+          }
+        },
+        "filter_xrXejp": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Beauty & collagen",
+            "filter_key": "Beauty & collagen"
+          }
+        },
+        "filter_PbVgAE": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Heart & circulation",
+            "filter_key": "Heart & circulation"
+          }
+        },
+        "filter_cxdpjQ": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Immune & vitality",
+            "filter_key": "Immune & vitality"
+          }
+        },
+        "filter_Rhb63m": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Daily nutrition",
+            "filter_key": "Daily nutrition"
+          }
+        },
+        "channel_p9Hmwy": {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Amazon"
+          }
+        },
+        "channel_XMAWT6": {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Weee!"
+          }
+        },
+        "channel_PrBPh7": {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Yami"
+          }
+        },
+        "channel_gbQXek": {
+          "type": "channel",
+          "settings": {
+            "channel_name": "eBay"
+          }
+        },
+        "channel_f3EWqC": {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Asian grocery & pharmacy retail"
+          }
+        }
+      },
+      "block_order": [
+        "filter_9q9YTi",
+        "filter_xrXejp",
+        "filter_PbVgAE",
+        "filter_cxdpjQ",
+        "filter_Rhb63m",
+        "channel_p9Hmwy",
+        "channel_XMAWT6",
+        "channel_PrBPh7",
+        "channel_gbQXek",
+        "channel_f3EWqC"
+      ],
+      "name": "Corp Site Products",
+      "settings": {
+        "eyebrow": "FINE JAPAN PRODUCTS",
+        "heading": "Made in Japan. Trusted by US shoppers.",
+        "description": "Our best-selling Japanese formulas, available to US retailers, distributors and marketplace partners.",
+        "distribution_label": "SOLD THROUGH",
+        "selected_collection": "products-in-corp-site-page",
+        "product_limit": 8,
+        "container_width": 1200,
+        "intro_width": 560,
+        "padding_top": 112,
+        "padding_bottom": 96,
+        "padding_horizontal": 0,
+        "heading_size": 42,
+        "eyebrow_size": 12,
+        "description_size": 15,
+        "filter_font_size": 15,
+        "distribution_font_size": 16,
+        "background_color": "#f3f3fb",
+        "text_color": "#4b5563",
+        "heading_color": "#111827",
+        "accent_color": "#232584",
+        "filter_border_color": "#d1d5db",
+        "filter_background_color": "#ffffff",
+        "filter_text_color": "#374151",
+        "filter_active_background": "#232584",
+        "filter_active_text": "#ffffff",
+        "distribution_label_color": "#6b7280",
+        "distribution_text_color": "#374151"
+      }
+    },
+    "corp_site_private_label_xc4Dr3": {
+      "type": "corp-site-private-label",
+      "blocks": {
+        "capability_YQCqTw": {
+          "type": "capability",
+          "settings": {
+            "title": "Tablets",
+            "description": "Custom shapes: round, triangle, heart. Sugar-coated."
+          }
+        },
+        "capability_jrAqDx": {
+          "type": "capability",
+          "settings": {
+            "title": "Capsules",
+            "description": "Hard and soft capsule filling"
+          }
+        },
+        "capability_aDmCBE": {
+          "type": "capability",
+          "settings": {
+            "title": "Powders & granules",
+            "description": "Mixed powders, sachets, stick packs"
+          }
+        },
+        "capability_giGBa9": {
+          "type": "capability",
+          "settings": {
+            "title": "Liquids & drinks",
+            "description": "Liquid stick packs, beverages"
+          }
+        },
+        "capability_yYjpDn": {
+          "type": "capability",
+          "settings": {
+            "title": "Extraction",
+            "description": "Botanical and functional extracts"
+          }
+        },
+        "capability_PWRYww": {
+          "type": "capability",
+          "settings": {
+            "title": "Packaging",
+            "description": "Bottles, pouches, blister packs, bulk bags"
+          }
+        },
+        "capability_7PbLM4": {
+          "type": "capability",
+          "settings": {
+            "title": "R&D",
+            "description": "New materials, safety and stability testing"
+          }
+        },
+        "capability_cxzgPj": {
+          "type": "capability",
+          "settings": {
+            "title": "Regulatory",
+            "description": "US label and claim review (FDA / DSHEA)"
+          }
+        },
+        "workflow_DPMTgH": {
+          "type": "workflow",
+          "settings": {
+            "number": "01",
+            "title": "Brief",
+            "description": "Tell us the product, target customer, volume and launch date."
+          }
+        },
+        "workflow_PEU6Yn": {
+          "type": "workflow",
+          "settings": {
+            "number": "02",
+            "title": "Formula & quote",
+            "description": "Our R&D team proposes a formula, format and price."
+          }
+        },
+        "workflow_ajHWJy": {
+          "type": "workflow",
+          "settings": {
+            "number": "03",
+            "title": "Samples",
+            "description": "You approve taste, texture, look and packaging."
+          }
+        },
+        "workflow_cdhMtV": {
+          "type": "workflow",
+          "settings": {
+            "number": "04",
+            "title": "Label review",
+            "description": "We check US labeling, claims and documentation."
+          }
+        },
+        "workflow_ACDk8C": {
+          "type": "workflow",
+          "settings": {
+            "number": "05",
+            "title": "Production",
+            "description": "A GMP run with QC testing and a batch record on every lot."
+          }
+        },
+        "workflow_8h9BW8": {
+          "type": "workflow",
+          "settings": {
+            "number": "06",
+            "title": "Import & delivery",
+            "description": "Fine USA clears customs and delivers to you, Amazon FBA or retail DCs."
+          }
+        }
+      },
+      "block_order": [
+        "capability_YQCqTw",
+        "capability_jrAqDx",
+        "capability_aDmCBE",
+        "capability_giGBa9",
+        "capability_yYjpDn",
+        "capability_PWRYww",
+        "capability_7PbLM4",
+        "capability_cxzgPj",
+        "workflow_DPMTgH",
+        "workflow_PEU6Yn",
+        "workflow_ajHWJy",
+        "workflow_cdhMtV",
+        "workflow_ACDk8C",
+        "workflow_8h9BW8"
+      ],
+      "name": "Corp Private Label",
+      "settings": {
+        "intro_label": "OEM & PRIVATE LABEL",
+        "heading": "Your formula. Made in Japan. Managed in the US.",
+        "intro_text": "<p>FINE develops and manufactures supplements and functional foods for other brands in its GMP-certified factories in Japan. Fine USA Trading runs the project for you on the US side, so you never have to manage a factory overseas.</p>",
+        "japan_label": "IN JAPAN · FINE JAPAN",
+        "japan_heading": "Made in Japan",
+        "japan_text": "Formulation, production and quality testing in FINE's own GMP-certified factories in Hyogo.",
+        "japan_list_1": "Japanese functional ingredients",
+        "japan_list_2": "\"Made in Japan\" on your label",
+        "japan_list_3": "Batch testing and records on every lot",
+        "us_label": "IN THE US · FINE USA TRADING",
+        "us_heading": "Coordinated in California",
+        "us_text": "Your US team for the whole project, from Santa Ana.",
+        "us_list_1": "Briefs, samples and pricing in English, on US hours",
+        "us_list_2": "US label and claim review, FDA-registered importer",
+        "us_list_3": "Import, customs and delivery to you, Amazon FBA or retail DCs",
+        "heading_size": 42,
+        "eyebrow_size": 12,
+        "description_size": 15,
+        "card_heading_size": 20,
+        "card_eyebrow_size": 11,
+        "card_description_size": 14,
+        "capability_columns": 4,
+        "workflow_label": "HOW A PROJECT RUNS",
+        "workflow_columns": 6,
+        "note": "Minimum order quantities and lead times are quoted per project, based on format and packaging.",
+        "button_text": "Start an OEM project",
+        "button_link": "",
+        "background_color": "#232584",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "primary_color": "#c6c7e6",
+        "secondary_color": "#afc8ea",
+        "muted_color": "#e6e6f4",
+        "us_card_background": "#ffffff",
+        "us_card_text": "#403d3c",
+        "border_color": "#ffffff",
+        "container_width": 1200,
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "padding_x": 32,
+        "column_gap": 48,
+        "card_radius": 12
+      }
+    },
+    "corp_site_quality_KFp6Ww": {
+      "type": "corp-site-quality",
+      "blocks": {
+        "facility_74VGxX": {
+          "type": "facility",
+          "settings": {
+            "label": "CORE PLANT · SINCE 2016",
+            "heading": "Harima Advanced Manufacturing Technology Center",
+            "description": "Robotic and automated lines for sachets and stick packs. More than 800 items manufactured. Visitors can watch production from a tour corridor.",
+            "location": "Tatsuno City, Hyogo, Japan"
+          }
+        },
+        "facility_BqYbDt": {
+          "type": "facility",
+          "settings": {
+            "label": "TABLETS · POWDERS · BEVERAGES",
+            "heading": "Kamigori Factory",
+            "description": "Tablets, granules, powders, bottling and a beverage line.",
+            "location": "Kamigori-cho, Ako-gun, Hyogo, Japan"
+          }
+        },
+        "facility_qXNCqp": {
+          "type": "facility",
+          "settings": {
+            "label": "CAPSULES",
+            "heading": "Kamigori Techno Factory",
+            "description": "Hard capsule filling and packaging.",
+            "location": "Kamigori-cho, Ako-gun, Hyogo, Japan"
+          }
+        },
+        "gallery_image_LgamCp": {
+          "type": "gallery_image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/image-manufacturi_3.png",
+            "gallery_tag": "Osaka"
+          }
+        },
+        "gallery_image_aftCn9": {
+          "type": "gallery_image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/image-manufacturi_6.png",
+            "gallery_tag": "LINK-Lab"
+          }
+        },
+        "gallery_image_8Gb4ri": {
+          "type": "gallery_image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/image-manufacturi_4.png",
+            "gallery_tag": "Lab"
+          }
+        },
+        "gallery_image_9R6jRQ": {
+          "type": "gallery_image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/image-manufacturi_2.png",
+            "gallery_tag": "Hyogo"
+          }
+        },
+        "gallery_image_VVFKW4": {
+          "type": "gallery_image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/image-manufacturi.png",
+            "gallery_tag": "Hyogo"
+          }
+        },
+        "gallery_image_jdBpEb": {
+          "type": "gallery_image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/image-manufacturi_5.png",
+            "gallery_tag": "With Osaka University"
+          }
+        },
+        "certification_EAnt8Q": {
+          "type": "certification",
+          "settings": {
+            "short_label": "GMP",
+            "description": "Dietary supplement GMP conformity"
+          }
+        },
+        "certification_49z6fB": {
+          "type": "certification",
+          "settings": {
+            "short_label": "ISO",
+            "description": "ISO 9001 quality management"
+          }
+        },
+        "certification_pWXfaT": {
+          "type": "certification",
+          "settings": {
+            "short_label": "JAS",
+            "description": "Organic JAS certified"
+          }
+        },
+        "certification_EXmUkG": {
+          "type": "certification",
+          "settings": {
+            "short_label": "FDA",
+            "description": "FDA-registered"
+          }
+        },
+        "certification_XK8fLF": {
+          "type": "certification",
+          "settings": {
+            "short_label": "Rx",
+            "description": "Licensed for quasi-drugs, cosmetics and pharmaceuticals (Japan)"
+          }
+        }
+      },
+      "block_order": [
+        "facility_74VGxX",
+        "facility_BqYbDt",
+        "facility_qXNCqp",
+        "gallery_image_LgamCp",
+        "gallery_image_aftCn9",
+        "gallery_image_8Gb4ri",
+        "gallery_image_9R6jRQ",
+        "gallery_image_VVFKW4",
+        "gallery_image_jdBpEb",
+        "certification_EAnt8Q",
+        "certification_49z6fB",
+        "certification_pWXfaT",
+        "certification_EXmUkG",
+        "certification_XK8fLF"
+      ],
+      "name": "Corp Site Quality",
+      "settings": {
+        "intro_label": "QUALITY & FACILITIES",
+        "heading": "We own the factories, so we own the quality.",
+        "description": "<p>FINE manufactures in its own plants, holds Japanese manufacturing licenses from food up to pharmaceuticals, and runs its own R&D center.</p>",
+        "image": "shopify://shop_images/image-manufacturi_2.png",
+        "mobile_image": "shopify://shop_images/image-manufacturi_2.png",
+        "image_position": "center center",
+        "banner_heading": "FINE manufacturing - Hyogo, Japan",
+        "banner_description": "FINE Bioscience research works alongside Osaka University. Tap a photo to enlarge.",
+        "certification": "GMP · ISO 9001 · Organic JAS",
+        "height_desktop": 450,
+        "height_mobile": 300,
+        "overlay_opacity": 55,
+        "banner_heading_size": 22,
+        "banner_heading_size_mobile": 16,
+        "banner_description_size": 14,
+        "banner_description_size_mobile": 12,
+        "certification_size": 14,
+        "certification_size_mobile": 12,
+        "banner_text_color": "#ffffff",
+        "intro_label_fine": "INSIDE FINE",
+        "heading_fine": "Research in Osaka, manufacturing in Hyogo",
+        "description_fine": "<p>FINE Bioscience research works alongside Osaka University. Tap a photo to enlarge.</p>",
+        "gallery_gap": 20,
+        "gallery_radius": 16,
+        "gallery_tag_size": 11,
+        "intro_label_size": 11,
+        "heading_size": 42,
+        "description_size": 15,
+        "facility_label_size": 11,
+        "card_heading": 20,
+        "card_description_size": 14,
+        "card_location_size": 13,
+        "card_columns": 3,
+        "card_gap": 20,
+        "certification_description_size": 13,
+        "background_color": "#ffffff",
+        "text_color": "#404040",
+        "heading_color": "#171717",
+        "accent_color": "#232584",
+        "label_color": "#232584",
+        "card_background": "#faf9f8",
+        "card_border": "#e6e4e2",
+        "card_heading_color": "#171717",
+        "card_text_color": "#4b5563",
+        "location_color": "#6b7280",
+        "badge_background": "#ffffff",
+        "badge_border": "#cfcdcb",
+        "badge_text_color": "#374151",
+        "badge_circle_background": "#eff6ff",
+        "badge_circle_text_color": "#232584",
+        "container_width": 1200,
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "padding_x": 0,
+        "card_radius": 12
+      }
+    },
+    "corp_site_partners_pBgXGQ": {
+      "type": "corp-site-partners",
+      "blocks": {
+        "partner_M3JFzH": {
+          "type": "partner",
+          "settings": {
+            "title": "Brands & startups",
+            "description": "Launch your own supplement, made in Japan by FINE. Our US team guides you from formula to finished goods at your door.",
+            "link_text": "Request an OEM quote →",
+            "link_url": ""
+          }
+        },
+        "partner_YVzi74": {
+          "type": "partner",
+          "settings": {
+            "title": "Retailers & pharmacies",
+            "description": "Carry FINE JAPAN products. Wholesale pricing, merchandising support and in-store events for Asian-American communities.",
+            "link_text": "Ask about wholesale →",
+            "link_url": ""
+          }
+        },
+        "partner_y8HqDx": {
+          "type": "partner",
+          "settings": {
+            "title": "Distributors & marketplaces",
+            "description": "Become an authorized FINE JAPAN distributor or online reseller in your region or channel.",
+            "link_text": "Apply to distribute →",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "partner_M3JFzH",
+        "partner_YVzi74",
+        "partner_y8HqDx"
+      ],
+      "name": "Corp Site Partners",
+      "settings": {
+        "eyebrow": "WORK WITH US",
+        "show_eyebrow_line": true,
+        "heading": "Three ways to partner.",
+        "background_color": "#f2f1ef",
+        "accent_color": "#232584",
+        "heading_color": "#1a1918",
+        "text_color": "#403d3c",
+        "link_color": "#232584",
+        "eyebrow_size": 12,
+        "heading_size": 42,
+        "card_heading_size": 20,
+        "description_size": 15,
+        "link_size": 15,
+        "heading_size_mobile": 32,
+        "card_heading_size_mobile": 18,
+        "container_width": 1200,
+        "padding_top": 104,
+        "padding_bottom": 104,
+        "padding_horizontal": 0,
+        "section_gap": 44,
+        "grid_gap": 32,
+        "card_min_width": 260,
+        "card_padding_top": 22,
+        "card_gap": 12,
+        "border_width": 2,
+        "padding_top_mobile": 52,
+        "padding_bottom_mobile": 52,
+        "padding_horizontal_mobile": 20,
+        "section_gap_mobile": 32,
+        "header_gap_mobile": 16,
+        "grid_gap_mobile": 32,
+        "card_padding_top_mobile": 22
+      }
+    },
+    "corp_site_contact_j7x9jP": {
+      "type": "corp-site-contact",
+      "blocks": {
+        "forms_inline_pRzeEc": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "1275405",
+            "text_color": "#202020",
+            "button_background_color": "#202020",
+            "button_label_color": "#ffffff",
+            "links_color": "#232584",
+            "errors_color": "#e02229",
+            "text_alignment": "center",
+            "form_alignment": "center",
+            "padding_top": 30,
+            "padding_bottom": 30,
+            "padding_right": 30,
+            "padding_left": 30
+          }
+        }
+      },
+      "block_order": [
+        "forms_inline_pRzeEc"
+      ],
+      "name": "Corp Site Contact",
+      "settings": {
+        "eyebrow": "CONTACT US",
+        "heading": "Request a quote",
+        "description": "Tell us what you want to make or sell. Our team replies within 2 business days with next steps, and with samples or pricing where possible.",
+        "us_office_label": "US OFFICE",
+        "us_office": "<p>Fine USA Trading, Inc.<br/>2850 S Fairview St, Ste 101<br/>Santa Ana, CA</p>",
+        "email_label": "EMAIL",
+        "email": "customercare@finejapanusa.com",
+        "phone_label": "PHONE",
+        "phone": "(888) 808-0168",
+        "headquarters_label": "HEADQUARTERS",
+        "headquarters": "<p>FINE JAPAN Co., Ltd.<br/>Shin-Osaka Trust Tower 20F, 3-5-36 Miyahara,<br/>Yodogawa-ku, Osaka 532-0003, Japan</p>",
+        "container_width": 1200,
+        "column_gap": 52,
+        "info_gap": 24,
+        "details_gap": 20,
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "padding_left": 32,
+        "padding_right": 32,
+        "padding_top_mobile": 52,
+        "padding_bottom_mobile": 64,
+        "padding_left_mobile": 20,
+        "padding_right_mobile": 20,
+        "eyebrow_size": 12,
+        "heading_size": 46,
+        "heading_size_mobile": 32,
+        "description_size": 16,
+        "description_size_mobile": 15,
+        "detail_label_size": 12,
+        "detail_text_size": 15
+      }
+    }
+  },
+  "order": [
+    "main",
+    "corporate_site_hero",
+    "corp_site_core_value_Lgf3bR",
+    "corp_site_about_us_GwHRc8",
+    "corp_site_products_PfAEFh",
+    "corp_site_private_label_xc4Dr3",
+    "corp_site_quality_KFp6Ww",
+    "corp_site_partners_pBgXGQ",
+    "corp_site_contact_j7x9jP"
+  ]
+}

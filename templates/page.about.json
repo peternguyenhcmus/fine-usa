@@ -1,0 +1,180 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "2f3da43d-0d34-4b79-95dc-523023a55852": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
+      }
+    },
+    "1657355616f9ea7010": {
+      "type": "image-with-text",
+      "settings": {
+        "subheading": "since 1974",
+        "title": "Combining Ancient Japanese Wisdom with Modern Science",
+        "title_size": 28,
+        "title_width": 12,
+        "text": "<p>Fine USA is a family owned, award-winning beauty and wellness company that provides best selling supplements globally. Our products, from research to manufacturing, are all done in-house for 50 years. Find out more about what we represent here.</p>",
+        "button_label": "Shop Now",
+        "button_link": "shopify://collections/all",
+        "text_alignment": "left",
+        "text_width": 41,
+        "button_style": "auto",
+        "image": "shopify://shop_images/fine_usa_about_us_happy_healthy.png",
+        "image_width": 100,
+        "image_position": "right",
+        "media_size": "cover",
+        "color_scheme": "custom",
+        "color_bg": "#464654",
+        "color_text": "#ffffff"
+      }
+    },
+    "1657355824e812e288": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "FINE USA Trading Inc.",
+        "title_size": 42,
+        "title_width": 12,
+        "heading_h1": true,
+        "text": "<p>FINE is an award winning nutraceutical company based in Osaka, Japan.</p><p><em>What is that?</em></p><p>A nutritional supplement company with the same certifications and standards for manufacturing as a pharmaceutical company. We maintain GMP and ISO9001 certifications. That means our in house system creates only the best quality products available.</p><p>We are proud to use only organic or non-gmo, responsibly and ethically sourced ingredients and our sustainable packaging is always recyclable.  Caring about your wellness <em>and</em> the wellness of our environment is our passion.</p><p>Our US office is based in Southern California where we strive to bring you only the best of what Fine Japan has to offer in beauty and wellness from within to promote longevity and improve quality of life.</p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": false,
+        "full_width": true,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "16573559523bdeaf9f": {
+      "type": "testimonials",
+      "blocks": {
+        "44df7346-169c-40e6-8e4c-c075a38f2695": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 0,
+            "title": "Nobutsuna Sasaki, President C.E.O of FINE JAPAN",
+            "text": "<p>When I was a child, the supplement industry was very small with overpriced products and was viewed as an industry that you couldn't trust.</p><p>Many customers bought supplements without the exact idea of what the product was or how effective it would be. The importance of the nutritional supplements gradually got more recognition in Europe and USA, and before it finally started to grow in Japan.</p><p>​Our company has a 50-year-old history which is quite long as a manufacturer in the supplements industry. Many companies have joined to this industry after the year 2000, including major companies, saturating the market with low quality products that don't always work.</p><p>Our mission has always been to have the best ingredients for consistently effective high quality supplements. Because looking and feeling your best should be easy. </p>",
+            "button_label": "",
+            "link": "",
+            "image1": "shopify://shop_images/CEO1.webp",
+            "image1_caption": "",
+            "image2_caption": "",
+            "layout": "left"
+          }
+        },
+        "1657355952cf6f38e8-0": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 0,
+            "title": "Yoshimasa Sasaki, Founder & Chairman",
+            "text": "<p>For 50 years at FINE we have created high-quality and efficient health and beauty supplements, using the best manufacturing technology with our meticulous extraction processes and blending facilities.</p><p>The company was started in the garage with just a single product, with our first big product being the Coix Seed Extract that we still make today. Since then we have branched out all over the world to share our Japanese longevity with the world. We promise you quality, consistency, and integrity in our products–it is our pleasure to help you live a healthy and fulfilling life.</p><p>FINE holds the highest nutraceutical, food, and cosmetic production certifications: ISO9001, GMP, and Organic JAS.</p><p>Wherever possible, our products are certified organic, and where it is not, we apply the highest standards in producing or obtaining quality pure ingredients. Passing certification is only the beginning qualification of the standards we require for ourselves. We are constantly testing for molds, pesticides, and toxic impurities, and formulating products that are considered by our clientele as among the finest foods and supplements available in the world.</p>",
+            "button_label": "",
+            "link": "",
+            "image1": "shopify://shop_images/CEO.webp",
+            "image1_caption": "",
+            "image2_caption": "",
+            "layout": "right"
+          }
+        }
+      },
+      "block_order": [
+        "44df7346-169c-40e6-8e4c-c075a38f2695",
+        "1657355952cf6f38e8-0"
+      ],
+      "settings": {
+        "title": "",
+        "button_style": "primary",
+        "alternate_bg_color": true
+      }
+    },
+    "16573558942ce12ee1": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "title": "Media with text",
+        "title_size": 28,
+        "title_width": 12,
+        "text": "<p>Use this text to share information about your store. Describe products, share announcements, or welcome customers to your store.</p>",
+        "button_label": "",
+        "button_link": "",
+        "text_alignment": "center",
+        "text_width": 50,
+        "button_style": "auto",
+        "image_width": 100,
+        "image_position": "right",
+        "media_size": "cover",
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "774d1df6-b255-4bfc-911e-6faf1a0e5bf7": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Best Sellers",
+        "collection": "best-sellers",
+        "layout": "rows",
+        "show_vendor": false,
+        "grid": 3,
+        "rows": 1,
+        "grid_mobile": "2",
+        "hide_swatches": false,
+        "alternate_bg_color": false,
+        "show_view_all": true
+      }
+    },
+    "165735677294d9ca9c": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/happy_healthy_at_fine_usa.jpg",
+        "height": "natural",
+        "height_desktop": 450,
+        "height_mobile": 400,
+        "subheading": "",
+        "title": "LOOK & FEEL YOUR BEST",
+        "title_size": 60,
+        "title_width": 12,
+        "heading_h1": false,
+        "text": "<p>BEAUTY & WELLNESS IS EASY WITH FINE USA</p>",
+        "enlarge_text": true,
+        "button_label": "",
+        "image_link": "",
+        "overlay_position": "position--hcenter position--vcenter",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "2f3da43d-0d34-4b79-95dc-523023a55852",
+    "1657355616f9ea7010",
+    "1657355824e812e288",
+    "16573559523bdeaf9f",
+    "16573558942ce12ee1",
+    "774d1df6-b255-4bfc-911e-6faf1a0e5bf7",
+    "165735677294d9ca9c"
+  ]
+}

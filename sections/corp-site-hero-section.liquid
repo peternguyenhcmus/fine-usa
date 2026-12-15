@@ -1,0 +1,600 @@
+{% comment %} by hao.nguyen@fineusa.com {% endcomment %}
+
+{{ 'custom-corp-site-hero-section.css' | asset_url | stylesheet_tag }}
+
+<section
+  id="hero-section-{{ section.id }}"
+  class="custom-hero-section"
+  style="
+    --hero-bg: {{ section.settings.background_color }};
+    --hero-heading-color: {{ section.settings.heading_color }};
+    --hero-text-color: {{ section.settings.text_color }};
+    --hero-muted-color: {{ section.settings.muted_color }};
+    --hero-primary-color: {{ section.settings.primary_color }};
+    --hero-button-text: {{ section.settings.button_text_color }};
+    --hero-card-bg: {{ section.settings.card_background }};
+    --hero-border-color: {{ section.settings.border_color }};
+    --hero-stat-color: {{ section.settings.stat_color }};
+
+    --hero-container-width: {{ section.settings.container_width }}px;
+    --hero-padding-top: {{ section.settings.padding_top }}px;
+    --hero-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --hero-padding-top-mobile: {{ section.settings.mobile_padding_top }}px;
+    --hero-padding-bottom-mobile: {{ section.settings.mobile_padding_bottom }}px;
+    --hero-padding-horizontal: {{ section.settings.padding_horizontal }}px;
+    --hero-mobile-padding-horizontal: {{ section.settings.mobile_padding_horizontal }}px;
+
+    --hero-heading-size: {{ section.settings.heading_size }}px;
+    --hero-heading-size-mobile: {{ section.settings.mobile_heading_size }}px;
+    --hero-columns-gap: {{ section.settings.columns_gap }}px;
+  "
+>
+  <!-- VERTICAL TEXT -->
+  {% if section.settings.vertical_text != blank %}
+    <div class="custom-hero-section__vertical-text">
+      {{ section.settings.vertical_text }}
+    </div>
+  {% endif %}
+
+  <!-- MAIN HERO CONTENT -->
+  <div class="custom-hero-section__container">
+    <div class="custom-hero-section__main">
+      <!-- LEFT CONTENT -->
+      <div class="custom-hero-section__content">
+        {% if section.settings.eyebrow != blank %}
+          <div class="custom-hero-section__eyebrow">
+            <span></span>
+            {{ section.settings.eyebrow }}
+          </div>
+        {% endif %}
+
+        {% if section.settings.heading != blank %}
+          <h1 class="custom-hero-section__heading">
+            {{ section.settings.heading }}
+            {% if section.settings.heading_highlight != blank %}
+              <span>{{ section.settings.heading_highlight }}</span>
+            {% endif %}
+          </h1>
+        {% endif %}
+
+        {% if section.settings.subtitle != blank %}
+          <div class="custom-hero-section__subtitle">
+            {{ section.settings.subtitle }}
+          </div>
+        {% endif %}
+
+        <!-- BUTTONS -->
+        <div class="custom-hero-section__buttons">
+          {% if section.settings.button_label != blank %}
+            <a
+              href="{{ section.settings.button_link | default: '#contact' }}"
+              class="custom-hero-section__button custom-hero-section__button--primary"
+            >
+              {{ section.settings.button_label }}
+              {% if section.settings.button_arrow %}
+                <span aria-hidden="true"> <i class="fa-solid fa-arrow-right"></i> </span>
+              {% endif %}
+            </a>
+          {% endif %}
+
+          {% if section.settings.secondary_button_label != blank %}
+            <a
+              href="{{ section.settings.secondary_button_link | default: '#products' }}"
+              class="custom-hero-section__button custom-hero-section__button--secondary"
+            >
+              {{ section.settings.secondary_button_label }}
+            </a>
+          {% endif %}
+        </div>
+      </div>
+
+      <!-- MANUFACTURER PROFILE CARD -->
+      <div class="custom-hero-section__card">
+        <div class="custom-hero-section__card-header">
+          <div class="custom-hero-section__company">
+            {% if section.settings.profile_label != blank %}
+              <span class="custom-hero-section__card-label">
+                {{ section.settings.profile_label }}
+              </span>
+            {% endif %}
+
+            {% if section.settings.company_name != blank %}
+              <h2>{{ section.settings.company_name }}</h2>
+            {% endif %}
+
+            {% if section.settings.company_japanese != blank %}
+              <span class="custom-hero-section__company-jp">
+                {{ section.settings.company_japanese }}
+              </span>
+            {% endif %}
+          </div>
+
+          {% if section.settings.gmp_enabled %}
+            <div class="custom-hero-section__gmp">
+              <span>{{ section.settings.gmp_text }}</span>
+              <small>{{ section.settings.gmp_subtext }}</small>
+            </div>
+          {% endif %}
+        </div>
+
+        <!-- COMPANY INFORMATION -->
+        <div class="custom-hero-section__info">
+          {% for i in (1..5) %}
+            {% assign label_key = 'info_label_' | append: i %}
+            {% assign value_key = 'info_value_' | append: i %}
+
+            {% assign info_label = section.settings[label_key] %}
+            {% assign info_value = section.settings[value_key] %}
+
+            {% if info_label != blank or info_value != blank %}
+              <div class="custom-hero-section__info-row">
+                <span class="custom-hero-section__info-label">
+                  {{ info_label }}
+                </span>
+                <span class="custom-hero-section__info-value">
+                  {{ info_value }}
+                </span>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATISTICS -->
+  {% if section.blocks.size > 0 %}
+    <div class="custom-hero-section__stats-container">
+      <div class="custom-hero-section__stats">
+        {% for block in section.blocks %}
+          <div
+            class="custom-hero-section__stat"
+            {{ block.shopify_attributes }}
+          >
+            <span class="custom-hero-section__stat-number">
+              {{ block.settings.number }}
+            </span>
+
+            <span class="custom-hero-section__stat-title">
+              {{ block.settings.title }}
+            </span>
+
+            {% if block.settings.description != blank %}
+              <span class="custom-hero-section__stat-description">
+                {{ block.settings.description }}
+              </span>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Corp Hero Section",
+  "tag": "section",
+  "class": "section-custom-hero",
+  "settings": [
+    {
+      "type": "header",
+      "content": "General Settings"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#F9FAFB"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container width",
+      "min": 900,
+      "max": 1400,
+      "step": 20,
+      "default": 1160,
+      "unit": "px"
+    },
+    {
+      "type": "text",
+      "id": "vertical_text",
+      "label": "Vertical Japanese text",
+      "default": "日本の品質・アメリカへ"
+    },
+    {
+      "type": "header",
+      "content": "Left Content"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "US SUBSIDIARY OF FINE JAPAN CO., LTD."
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Japanese wellness science,"
+    },
+    {
+      "type": "text",
+      "id": "heading_highlight",
+      "label": "Heading highlight",
+      "default": "built for America."
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Fine USA Trading brings 50 years of Japanese supplement R&D and GMP manufacturing to the US market. Everything we sell is made in Japan, in FINE's own factories. As FINE's team in the US, we handle import, distribution and OEM projects for American partners."
+    },
+    {
+      "type": "header",
+      "content": "Primary Button"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Request an OEM quote"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "button_arrow",
+      "label": "Show arrow",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Secondary Button"
+    },
+    {
+      "type": "text",
+      "id": "secondary_button_label",
+      "label": "Button label",
+      "default": "Explore Fine Japan products"
+    },
+    {
+      "type": "url",
+      "id": "secondary_button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Manufacturer Profile"
+    },
+    {
+      "type": "text",
+      "id": "profile_label",
+      "label": "Profile label",
+      "default": "MANUFACTURER PROFILE"
+    },
+    {
+      "type": "text",
+      "id": "company_name",
+      "label": "Company name",
+      "default": "FINE JAPAN Co., Ltd."
+    },
+    {
+      "type": "text",
+      "id": "company_japanese",
+      "label": "Japanese company name",
+      "default": "株式会社ファイン"
+    },
+    {
+      "type": "checkbox",
+      "id": "gmp_enabled",
+      "label": "Show GMP badge",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "gmp_text",
+      "label": "GMP text",
+      "default": "GMP"
+    },
+    {
+      "type": "text",
+      "id": "gmp_subtext",
+      "label": "GMP subtext",
+      "default": "SINCE 1974"
+    },
+    {
+      "type": "header",
+      "content": "Company Information"
+    },
+    {
+      "type": "text",
+      "id": "info_label_1",
+      "label": "Row 1 label",
+      "default": "HQ"
+    },
+    {
+      "type": "text",
+      "id": "info_value_1",
+      "label": "Row 1 value",
+      "default": "Shin-Osaka Trust Tower, Osaka, Japan"
+    },
+    {
+      "type": "text",
+      "id": "info_label_2",
+      "label": "Row 2 label",
+      "default": "US office"
+    },
+    {
+      "type": "text",
+      "id": "info_value_2",
+      "label": "Row 2 value",
+      "default": "Santa Ana, California"
+    },
+    {
+      "type": "text",
+      "id": "info_label_3",
+      "label": "Row 3 label",
+      "default": "Factories"
+    },
+    {
+      "type": "text",
+      "id": "info_value_3",
+      "label": "Row 3 value",
+      "default": "3 in Hyogo, Japan · 1 in Hanoi, Vietnam"
+    },
+    {
+      "type": "text",
+      "id": "info_label_4",
+      "label": "Row 4 label",
+      "default": "R&D"
+    },
+    {
+      "type": "text",
+      "id": "info_value_4",
+      "label": "Row 4 value",
+      "default": "Fine Bioscience Research Center, at Osaka University"
+    },
+    {
+      "type": "text",
+      "id": "info_label_5",
+      "label": "Row 5 label",
+      "default": "Certified"
+    },
+    {
+      "type": "text",
+      "id": "info_value_5",
+      "label": "Row 5 value",
+      "default": "GMP · ISO 9001 · Organic JAS · FDA-registered"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Desktop heading size",
+      "min": 40,
+      "max": 90,
+      "step": 1,
+      "default": 76,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_heading_size",
+      "label": "Mobile heading size",
+      "min": 28,
+      "max": 56,
+      "step": 1,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Layout Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Desktop padding top",
+      "min": 40,
+      "max": 160,
+      "step": 4,
+      "default": 96,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Desktop padding bottom",
+      "min": 20,
+      "max": 140,
+      "step": 4,
+      "default": 64,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile padding top",
+      "min": 20,
+      "max": 100,
+      "step": 4,
+      "default": 56,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile padding bottom",
+      "min": 20,
+      "max": 100,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal",
+      "label": "Section padding horizontal",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_horizontal",
+      "label": "Mobile padding horizontal",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "columns_gap",
+      "label": "Columns gap",
+      "min": 20,
+      "max": 100,
+      "step": 4,
+      "default": 64,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#252525"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Body text color",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "muted_color",
+      "label": "Muted text color",
+      "default": "#888888"
+    },
+    {
+      "type": "color",
+      "id": "primary_color",
+      "label": "Primary color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Card background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border color",
+      "default": "#E6E4E2"
+    },
+    {
+      "type": "color",
+      "id": "stat_color",
+      "label": "Statistics number color",
+      "default": "#232584"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Statistic",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number",
+          "default": "1974"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Founded in Osaka, Japan"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Description",
+          "default": "52 years in health foods"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 5,
+  "presets": [
+    {
+      "name": "Hero Section",
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "number": "1974",
+            "title": "Founded in Osaka, Japan",
+            "description": "52 years in health foods"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "number": "¥8.6B",
+            "title": "Group revenue, FY ended Mar 2026",
+            "description": "consolidated"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "number": "375",
+            "title": "Employees across the group",
+            "description": "296 at FINE, Apr 2026"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "number": "800+",
+            "title": "Items made at our main plant",
+            "description": "HAMTC, Tatsuno, Hyogo"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "number": "13×",
+            "title": "Sachet-line capacity vs. conventional lines",
+            "description": "HAMTC automated line"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

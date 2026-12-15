@@ -1,0 +1,133 @@
+ 
+/* by hao.nguyen@fineusa.com */
+
+/* ========================================= CUSTOM about SECTION ========================================= */
+ .custom-about-section {
+	 background: var(--about-bg, #ffffff);
+	 width: 100%;
+}
+ .custom-about-section, .custom-about-section * {
+	 box-sizing: border-box;
+}
+/* ========================================= MAIN CONTAINER ========================================= */
+ .custom-about-section__container {
+	 max-width: var(--about-container-width, 1160px);
+	 margin: 0 auto;
+	 padding: var(--about-padding-top, 112px) var(--about-padding-horizontal, 32px) var(--about-padding-bottom, 112px);
+	 display: grid;
+	 grid-template-columns: repeat( auto-fit, minmax(min(100%, 400px), 1fr) );
+	 gap: var(--about-column-gap, 72px);
+}
+/* ========================================= LEFT CONTENT ========================================= */
+ .custom-about-section__content {
+	 display: flex;
+	 flex-direction: column;
+	 gap: 24px;
+}
+/* Label */
+ .custom-about-section__label {
+	 display: flex;
+	 align-items: center;
+	 gap: 12px;
+	 font-size: var(--about-label-size, 12px);
+	 font-weight: 600;
+	 letter-spacing: 0.18em;
+	 color: var(--about-accent, #232584);
+}
+ .custom-about-section__label-line {
+	 display: block;
+	 width: 24px;
+	 height: 1px;
+	 flex-shrink: 0;
+	 background: var(--about-accent, #232584);
+}
+/* Heading */
+ .custom-about-section__heading {
+	 margin: 0;
+	 font-weight: 600;
+	 font-size: var(--about-heading-size, 46px);
+	 line-height: 1.2;
+	 color: var(--about-heading-color, #252525);
+	 text-wrap: balance;
+	 text-align: left !important;
+}
+/* Paragraph */
+ .custom-about-section__text {
+	 margin: 0;
+	 font-size: var(--about-body-size, 16px);
+	 line-height: 1.8;
+	 color: var(--about-text-color, #444444);
+	 text-wrap: pretty;
+	 font-weight: 500;
+}
+ .custom-about-section__text p {
+	 margin: 0;
+}
+/* ========================================= TIMELINE ========================================= */
+ .custom-about-section__timeline {
+	 position: relative;
+	 padding-left: var(--about-timeline-line-offset, 34px);
+	 border-left: 1px solid var(--about-timeline-border, #d8d8d8);
+	 display: flex;
+	 flex-direction: column;
+	 gap: var(--about-timeline-gap, 30px);
+}
+/* Timeline item */
+ .custom-about-section__timeline-item {
+	 position: relative;
+	 display: grid;
+	 grid-template-columns: var(--about-timeline-year-width, 72px) 1fr;
+	 gap: var(--about-timeline-content-gap, 16px);
+}
+/* Timeline dot */
+ .custom-about-section__timeline-dot {
+	 position: absolute;
+	 left: calc( -1 * var(--about-timeline-line-offset, 34px) - var(--about-timeline-dot-size, 11px) / 2 );
+	 top: 5px;
+	 width: var(--about-timeline-dot-size, 11px);
+	 height: var(--about-timeline-dot-size, 11px);
+	 border-radius: 50%;
+	 border: 2px solid var(--about-accent, #232584);
+	 background: var(--about-bg, #ffffff);
+}
+/* Year */
+ .custom-about-section__timeline-year {
+	 font-weight: 600;
+	 font-size: var(--about-year-size, 15px);
+	 letter-spacing: 0.04em;
+	 color: var(--about-accent, #232584);
+}
+/* Timeline content */
+ .custom-about-section__timeline-content {
+	 display: flex;
+	 flex-direction: column;
+	 gap: 4px;
+}
+/* Timeline title */
+ .custom-about-section__timeline-title {
+	 color: var(--about-timeline-title, #252525);
+	 font-size: var(--about-timeline-title-size, 15px);
+	 line-height: 1.5;
+	 font-weight: 500;
+}
+/* Timeline description */
+ .custom-about-section__timeline-description {
+	 font-size: var(--about-timeline-description-size, 13px);
+	 line-height: 1.5;
+	 color: var(--about-timeline-description, #777777);
+}
+/* ========================================= MOBILE ========================================= */
+ @media screen and (max-width: 767px) {
+	 .custom-about-section__container {
+		 grid-template-columns: 1fr;
+		 gap: var(--about-mobile-column-gap, 40px);
+		 padding: var(--about-mobile-padding-top, 60px) var(--about-mobile-padding-horizontal, 20px) var(--about-mobile-padding-bottom, 60px);
+	}
+	 .custom-about-section__heading {
+		 font-size: var(--about-mobile-heading-size, 32px);
+	}
+	 .custom-about-section__timeline-item {
+		 grid-template-columns: var(--about-mobile-year-width, 60px) 1fr;
+	}
+}
+ 

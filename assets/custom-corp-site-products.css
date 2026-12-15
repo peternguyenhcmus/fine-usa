@@ -1,0 +1,174 @@
+ 
+/* by hao.nguyen@fineusa.com */
+
+/* ========================================= CORP SITE PRODUCTS ========================================= */
+ .corp-site-products {
+	 width: 100%;
+	 background: var(--corp-products-bg, #eff6ff);
+	 color: var(--corp-products-text, #4b5563);
+}
+/* Container */
+ .corp-site-products__container {
+	 max-width: var(--corp-products-max-width, 1160px);
+	 margin: 0 auto;
+	 padding: var(--corp-products-padding-top, 112px) var(--corp-products-padding-horizontal, 32px) var(--corp-products-padding-bottom, 96px);
+	 display: flex;
+	 flex-direction: column;
+	 gap: 40px;
+}
+/* ========================================= INTRO CONTENT ========================================= */
+ .corp-site-products__intro {
+	 display: flex;
+	 flex-direction: column;
+	 gap: 20px;
+	 max-width: var(--corp-products-intro-width, 560px);
+}
+/* Eyebrow */
+ .corp-site-products__eyebrow {
+	 display: flex;
+	 align-items: center;
+	 gap: 12px;
+	 font-family: var(--font-display);
+	 font-size: var(--corp-products-eyebrow-size, 12px);
+	 font-weight: 600;
+	 letter-spacing: 0.18em;
+	 color: var(--corp-products-accent, #232584);
+}
+/* Eyebrow line */
+ .corp-site-products__eyebrow-line {
+	 flex-shrink: 0;
+	 width: 24px;
+	 height: 1px;
+	 background: var(--corp-products-accent, #232584);
+}
+/* Heading */
+ .corp-site-products__heading {
+	 margin: 0;
+	 font-family: var(--font-display);
+	 font-weight: 600;
+	 font-size: clamp( 32px, 4vw, var(--corp-products-heading-size, 46px) );
+	 line-height: 1.2;
+	 color: var(--corp-products-heading, #111827);
+	 text-wrap: balance;
+	 text-align: left !important;
+}
+/* Description */
+ .corp-site-products__description {
+	 margin: 0;
+	 font-size: var(--corp-products-description-size, 16px);
+	 line-height: 1.75;
+	 color: var(--corp-products-text, #4b5563);
+	 text-wrap: pretty;
+	 font-weight: 500;
+}
+/* ========================================= PRODUCT CATEGORY FILTERS ========================================= */
+ .corp-site-products__filters {
+	 display: flex;
+	 flex-wrap: wrap;
+	 gap: 8px;
+}
+ .corp-site-products__filter {
+	 appearance: none;
+	 cursor: pointer;
+	 padding: 8px 18px;
+	 border-radius: 999px;
+	 font-family: inherit;
+	 font-size: var(--corp-products-filter-size, 13px);
+	 font-weight: 500;
+	 line-height: 1.4;
+	 border: 1px solid var(--corp-products-filter-border, #d1d5db);
+	 background: var(--corp-products-filter-bg, #ffffff);
+	 color: var(--corp-products-filter-text, #374151);
+	 transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+/* Active filter */
+ .corp-site-products__filter.is-active {
+	 border-color: var(--corp-products-filter-active-bg, #232584);
+	 background: var(--corp-products-filter-active-bg, #232584);
+	 color: var(--corp-products-filter-active-text, #ffffff);
+}
+/* Filter hover */
+ .corp-site-products__filter:hover {
+	 border-color: var(--corp-products-accent, #232584);
+}
+/* ========================================= PRODUCT COLLECTION GRID ========================================= */
+ .corp-site-products__grid {
+	 display: grid;
+	 grid-template-columns: repeat(4, minmax(0, 1fr));
+	 gap: 20px;
+	 width: 100%;
+}
+/* ========================================= DISTRIBUTION CHANNELS ========================================= */
+ .corp-site-products__distribution {
+	 display: flex;
+	 align-items: baseline;
+	 flex-wrap: wrap;
+	 gap: 28px;
+	 padding-top: 8px;
+}
+/* Sold through label */
+ .corp-site-products__distribution-label {
+	 font-family: var(--font-display);
+	 font-size: 11px;
+	 font-weight: 600;
+	 letter-spacing: 0.18em;
+	 color: var(--corp-products-distribution-label, #6b7280);
+}
+/* Channel name */
+ .corp-site-products__distribution-item {
+	 font-family: var(--font-display);
+	 font-size: var(--corp-products-distribution-size, 18px);
+	 font-weight: 600;
+	 color: var(--corp-products-distribution-text, #374151);
+}
+/* ========================================= TABLET ========================================= */
+ @media screen and (max-width: 989px) {
+	 .corp-site-products__grid {
+		 grid-template-columns: repeat(3, minmax(0, 1fr));
+		 gap: 16px;
+	}
+}
+/* ========================================= MOBILE ========================================= */
+ @media screen and (max-width: 767px) {
+	 .corp-site-products__container {
+		 padding: 50px 20px 48px;
+		 gap: 32px;
+	}
+	 .corp-site-products__intro {
+		 gap: 20px;
+	}
+	 .corp-site-products__heading {
+		 font-size: clamp( 30px, 8vw, var(--corp-products-heading-size, 46px) );
+	}
+	 .corp-site-products__filters {
+		 gap: 8px;
+	}
+	 .corp-site-products__filter {
+		 padding: 8px 14px;
+	}
+	 .corp-site-products__grid {
+		display: flex;
+        flex-wrap: nowrap;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: auto;
+	}
+
+	.corp-site-products__product {
+		flex: 0 0 75%;
+		scroll-snap-align: start;
+	}
+
+	 .corp-site-products__distribution {
+		 gap: 16px 20px;
+	}
+	 .corp-site-products__distribution-item {
+		 font-size: 16px;
+	}
+}
+
+
+
+ 

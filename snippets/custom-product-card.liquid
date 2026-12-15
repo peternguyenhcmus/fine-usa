@@ -1,0 +1,93 @@
+{{ 'custom-product-card.css' | asset_url | stylesheet_tag }}
+
+{% assign first_variant = product.variants[0] %}
+{% assign second_image = product.images[1] %}
+
+<div class="product-card">
+  {% comment %} Product Ribbon {% endcomment %}
+
+  {% if product.tags != blank %}
+    <span class="product-card__badge">
+      {{ product.tags | first }}
+    </span>
+  {% endif %}
+
+  {% comment %} Product Image {% endcomment %}
+  {% if product.featured_image %}
+    <div class="product-card__image">
+      <a href="{{ product.url }}">
+        {% comment %} Primary Image {% endcomment %}
+        {{
+          product.featured_image
+          | image_url: width: 800
+          | image_tag:
+            loading: 'lazy',
+            alt: product.featured_image.alt,
+            class: 'product-card__img product-card__img--primary'
+        }}
+
+        {% comment %} Secondary Image (Hover) {% endcomment %}
+        {% if second_image %}
+          {{
+            second_image
+            | image_url: width: 800
+            | image_tag: loading: 'lazy', alt: second_image.alt, class: 'product-card__img product-card__img--secondary'
+          }}
+        {% endif %}
+      </a>
+    </div>
+  {% endif %}
+
+  {% comment %} Product Content {% endcomment %}
+  <div class="product-card__content">
+    {% if product.collections.first %}
+      <div class="product-card__category">
+        {{ product.collections.first.title }}
+      </div>
+    {% endif %}
+
+    <h3 class="product-card__title">
+      <a href="{{ product.url }}">
+        {{ product.title }}
+      </a>
+    </h3>
+
+    {% comment %} Product Price {% endcomment %}
+    <div class="product-card__price-button">
+      <div class="product-card__price">
+        {% if first_variant.compare_at_price > first_variant.price %}
+          <span class="product-price">
+            {{ first_variant.price | money }}
+          </span>
+
+          <span class="compare-price">
+            {{ first_variant.compare_at_price | money }}
+          </span>
+        {% else %}
+          <span class="product-price">
+            {{ first_variant.price | money }}
+          </span>
+        {% endif %}
+      </div>
+
+      {% comment %} Product Add to cart Button {% endcomment %}
+      <form method="post" action="{{ routes.cart_add_url }}" class="add-form">
+        <input type="hidden" name="id" value="{{ first_variant.id }}">
+        <input type="hidden" name="quantity" value="1">
+        <button
+          type="submit"
+          class="product-card__add-button"
+          {% unless first_variant.available %}
+            disabled
+          {% endunless %}
+        >
+          {% if first_variant.available %}
+            <i class="fa-solid fa-plus"></i> Add
+          {% else %}
+            Sold out
+          {% endif %}
+        </button>
+      </form>
+    </div>
+  </div>
+</div>

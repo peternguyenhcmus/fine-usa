@@ -1,0 +1,168 @@
+ 
+/* by hao.nguyen@fineusa.com */
+
+/* ========================================================= CORP SITE STATISTICS Section: corp-site-core-value ========================================================= */
+ .corp-site-core-value {
+	 width: 100%;
+	 background-color: var(--corp-site-core-value-bg, #ffffff);
+	 padding: var(--corp-site-core-value-section-padding-top, 0px) var(--corp-site-core-value-section-padding-right, 32px) var(--corp-site-core-value-section-padding-bottom, 88px) var(--corp-site-core-value-section-padding-left, 32px);
+}
+ .corp-site-core-value__container {
+	 width: 100%;
+	 max-width: var(--corp-site-core-value-container-width, 1200px);
+	 margin-left: auto;
+	 margin-right: auto;
+}
+/* ========================================================= GRID ========================================================= */
+ .corp-site-core-value__grid {
+	 display: grid;
+	 grid-template-columns: repeat( var(--corp-site-core-value-columns, 5), minmax(0, 1fr) );
+	 gap: var(--corp-site-core-value-gap, 0px);
+	 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	 border-bottom: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= STATISTIC ITEM ========================================================= */
+ .corp-site-core-value__item {
+	 display: flex;
+	 flex-direction: column;
+	 gap: 6px;
+	 min-width: 0;
+	 padding: var(--corp-site-core-value-item-padding-top, 28px) var(--corp-site-core-value-item-padding-right, 20px) var(--corp-site-core-value-item-padding-bottom, 28px) var(--corp-site-core-value-item-padding-left, 20px);
+	 border-right: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= HEADING / VALUE ========================================================= */
+ .corp-site-core-value__heading {
+	 font-family: var(--font-display, inherit);
+	 font-size: var(--corp-site-core-value-heading-size, 40px);
+	 font-weight: 600;
+	 line-height: 1.1;
+	 color: var(--corp-site-core-value-heading-color, #232584);
+	 overflow-wrap: break-word;
+}
+/* ========================================================= SUBTITLE ========================================================= */
+ .corp-site-core-value__subtitle {
+	 font-size: var(--corp-site-core-value-subtitle-size, 13px);
+	 line-height: 1.45;
+	 color: var(--corp-site-core-value-subtitle-color, #4b5563);
+	 overflow-wrap: break-word;
+	 font-weight: 500;
+}
+/* ========================================================= LABEL ========================================================= */
+ .corp-site-core-value__label {
+	 font-size: var(--corp-site-core-value-label-size, 11px);
+	 line-height: 1.45;
+	 letter-spacing: 0.04em;
+	 color: var(--corp-site-core-value-label-color, #6b7280);
+	 overflow-wrap: break-word;
+}
+/* ========================================================= DESKTOP COLUMN BORDER - 2 COLUMNS ========================================================= */
+ .corp-site-core-value__grid--desktop-2 .corp-site-core-value__item:nth-child(2n) {
+	 border-right: none;
+}
+ .corp-site-core-value__grid--desktop-2 .corp-site-core-value__item:nth-child(n + 3) {
+	 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= DESKTOP COLUMN BORDER - 3 COLUMNS ========================================================= */
+ .corp-site-core-value__grid--desktop-3 .corp-site-core-value__item:nth-child(3n) {
+	 border-right: none;
+}
+ .corp-site-core-value__grid--desktop-3 .corp-site-core-value__item:nth-child(n + 4) {
+	 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= DESKTOP COLUMN BORDER - 4 COLUMNS ========================================================= */
+ .corp-site-core-value__grid--desktop-4 .corp-site-core-value__item:nth-child(4n) {
+	 border-right: none;
+}
+ .corp-site-core-value__grid--desktop-4 .corp-site-core-value__item:nth-child(n + 5) {
+	 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= DESKTOP COLUMN BORDER - 5 COLUMNS ========================================================= */
+ .corp-site-core-value__grid--desktop-5 .corp-site-core-value__item:nth-child(5n) {
+	 border-right: none;
+}
+ .corp-site-core-value__grid--desktop-5 .corp-site-core-value__item:nth-child(n + 6) {
+	 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= DESKTOP COLUMN BORDER - 6 COLUMNS ========================================================= */
+ .corp-site-core-value__grid--desktop-6 .corp-site-core-value__item:nth-child(6n) {
+	 border-right: none;
+}
+ .corp-site-core-value__grid--desktop-6 .corp-site-core-value__item:nth-child(n + 7) {
+	 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+}
+/* ========================================================= TABLET ========================================================= */
+ @media screen and (max-width: 990px) {
+	 .corp-site-core-value__grid {
+		 grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	/* Reset desktop borders */
+	 .corp-site-core-value__grid .corp-site-core-value__item {
+		 border-right: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+		 border-top: none;
+	}
+	/* 3-column vertical borders */
+	 .corp-site-core-value__grid .corp-site-core-value__item:nth-child(3n) {
+		 border-right: none;
+	}
+	/* 3-column horizontal borders */
+	 .corp-site-core-value__grid .corp-site-core-value__item:nth-child(n + 4) {
+		 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	}
+}
+/* ========================================================= MOBILE ========================================================= */
+ @media screen and (max-width: 767px) {
+	 .corp-site-core-value {
+		 padding: var(--corp-site-core-value-section-padding-top-mobile, 0px) var(--corp-site-core-value-section-padding-right-mobile, 16px) var(--corp-site-core-value-section-padding-bottom-mobile, 40px) var(--corp-site-core-value-section-padding-left-mobile, 16px);
+	}
+	/* Grid columns */
+	 .corp-site-core-value__grid {
+		 grid-template-columns: repeat( var(--corp-site-core-value-columns-mobile, 2), minmax(0, 1fr) );
+	}
+	/* Reset tablet borders */
+	 .corp-site-core-value__grid .corp-site-core-value__item {
+		 border-right: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+		 border-top: none;
+	}
+	/* ======================================================= MOBILE - 1 COLUMN ======================================================= */
+	 .corp-site-core-value__grid--mobile-1 .corp-site-core-value__item {
+		 border-right: none;
+	}
+	 .corp-site-core-value__grid--mobile-1 .corp-site-core-value__item:not(:first-child) {
+		 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	}
+	/* ======================================================= MOBILE - 2 COLUMNS ======================================================= */
+	 .corp-site-core-value__grid--mobile-2 .corp-site-core-value__item:nth-child(2n) {
+		 border-right: none;
+	}
+	 .corp-site-core-value__grid--mobile-2 .corp-site-core-value__item:nth-child(2n + 1) {
+		 border-right: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	}
+	 .corp-site-core-value__grid--mobile-2 .corp-site-core-value__item:nth-child(n + 3) {
+		 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	}
+	/* ======================================================= MOBILE - 3 COLUMNS ======================================================= */
+	 .corp-site-core-value__grid--mobile-3 .corp-site-core-value__item:nth-child(3n) {
+		 border-right: none;
+	}
+	 .corp-site-core-value__grid--mobile-3 .corp-site-core-value__item:nth-child(3n + 1), .corp-site-core-value__grid--mobile-3 .corp-site-core-value__item:nth-child(3n + 2) {
+		 border-right: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	}
+	 .corp-site-core-value__grid--mobile-3 .corp-site-core-value__item:nth-child(n + 4) {
+		 border-top: 1px solid var(--corp-site-core-value-border, #e6e4e2);
+	}
+	/* ======================================================= MOBILE TYPOGRAPHY ======================================================= */
+	 .corp-site-core-value__heading {
+		 font-size: var(--corp-site-core-value-heading-size-mobile, 30px);
+	}
+	 .corp-site-core-value__subtitle {
+		 font-size: var(--corp-site-core-value-subtitle-size-mobile, 12px);
+	}
+	 .corp-site-core-value__label {
+		 font-size: var(--corp-site-core-value-label-size-mobile, 10px);
+	}
+	/* ======================================================= MOBILE ITEM PADDING ======================================================= */
+	 .corp-site-core-value__item {
+		 padding: var(--corp-site-core-value-item-padding-top-mobile, 20px) var(--corp-site-core-value-item-padding-right-mobile, 12px) var(--corp-site-core-value-item-padding-bottom-mobile, 20px) var(--corp-site-core-value-item-padding-left-mobile, 12px);
+	}
+}
+ 

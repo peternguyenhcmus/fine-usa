@@ -1,0 +1,110 @@
+/* by hao.nguyen@fineusa.com */
+ .fine-family {
+     background-color: var(--section-bg);
+}
+ .fine-family__container {
+     max-width: 1200px;
+     padding: var(--section-padding-top) var(--section-padding-right) var(--section-padding-bottom) var(--section-padding-left);
+     margin: var(--section-margin-top) auto var(--section-margin-bottom) auto;
+}
+ .fine-family__eyebrow {
+     color: var(--eyebrow-color);
+     font-size: var(--eyebrow-size);
+     text-align: center;
+     letter-spacing: 0.16em;
+     margin-bottom: 10px;
+}
+ .fine-family__heading {
+     margin-bottom: 32px;
+     color: var(--heading-color);
+     font-size: var(--heading-size);
+     text-align: center;
+}
+ .fine-family__grid {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 20px;
+}
+ .fine-family__box {
+     display: flex;
+     flex-direction: column;
+     gap: 12px;
+     padding: 30px 28px;
+     background-color: var(--box-bg);
+     border: 1px solid #e5e5e5;
+     border-radius: 16px;
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+     cursor: pointer;
+}
+ .fine-family__box:hover {
+     box-shadow: 0 4px 12px rgba(26, 25, 24, 0.08);
+     transform: translateY(-3px);
+}
+ .fine-family__title {
+     color: var(--box-color);
+     font-size: var(--box-font-size);
+     font-weight: 700;
+     letter-spacing: 1px;
+     text-align: left;
+}
+ .fine-family__subtitle {
+     color: var(--sub-color);
+     font-size: var(--sub-font-size);
+     font-weight: 600;
+     opacity: 0.9;
+     letter-spacing: 0.16em;
+}
+ .fine-family__description {
+     color: var(--des-color);
+     font-size: var(--des-font-size);
+     font-weight: 400;
+     flex: 1 1 0%;
+}
+ .fine-family__button {
+     color: var(--button-color);
+     font-size: var(--button-font-size);
+     text-decoration: none;
+     font-weight: 600;
+     display: inline-flex;
+     align-items: center;
+     gap: 10px;
+     width: fit-content;
+}
+ @media screen and (max-width: 767px) {
+     .fine-family__container {
+         padding: var(--section-padding-top-mb) var(--section-padding-right-mb) var(--section-padding-bottom-mb) var(--section-padding-left-mb);
+         margin: var(--section-margin-top-mb) var(--section-margin-right-mb) var(--section-margin-bottom-mb) var(--section-margin-left-mb);
+    }
+     .fine-family__eyebrow {
+         font-size: var(--eyebrow-size-mb);
+         letter-spacing: 2px;
+         text-align: left !important;
+    }
+     .fine-family__heading {
+         font-size: var(--heading-size-mb);
+         text-align: left !important;
+
+    }
+     .fine-family__grid {
+         grid-template-columns: 1fr;
+         gap: 20px;
+    }
+     .fine-family__box {
+         min-height: auto;
+         padding: 36px 28px;
+    }
+     .fine-family__title {
+         font-size: var(--box-font-size-mb);
+    }
+     .fine-family__subtitle {
+         font-size: var(--sub-font-size-mb);
+    }
+     .fine-family__description {
+         font-size: var(--des-font-size-mb);
+         font-weight: 500;
+    }
+     .fine-family__button {
+         font-size: var(--button-font-size-mb);
+    }
+}
+ 

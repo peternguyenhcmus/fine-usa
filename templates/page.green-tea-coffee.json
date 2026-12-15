@@ -1,0 +1,311 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "4688cde5-808c-41d2-acf6-0d5c8bd083f0": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "You're in luck!",
+        "title": "20% OFF W/ CODE: GREENTHINGS",
+        "title_size": 48,
+        "heading_h1": false,
+        "text": "<p><strong>UNTIL MARCH 21ST, 2023</strong></p><p><strong>ONLY FOR </strong></p><p><a href=\"/products/fine-japan-aojiru-japanese-green-banana-flavor-chia-seeds-100-g-2-5-g-40-sachets\" target=\"_blank\" title=\"Green Barley and Chia Seeds | Japanese Aojiru Drink Packets | (2.5g ✕ 40 Packets)\"><strong>GREEN BARLEY AND CHIA SEEDS</strong></a></p><p><strong>AND</strong></p><p><a href=\"/products/green-tea-coffee\" title=\"GREEN TEA & COFFEE\"><strong>GREEN TEA & COFFEE</strong></a></p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": false,
+        "full_width": false,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "2a9c7526-5d30-4fbf-ac4b-c0e2919210c5": {
+      "type": "featured-product",
+      "blocks": {
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-0": {
+          "type": "vendor_and_type",
+          "settings": {
+            "show_vendor": true,
+            "show_type": false
+          }
+        },
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-1": {
+          "type": "title",
+          "settings": {}
+        },
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-2": {
+          "type": "price",
+          "settings": {}
+        },
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-3": {
+          "type": "rating",
+          "settings": {}
+        },
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-4": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_style": "underlined",
+            "show_realtime_availability": true
+          }
+        },
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-5": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "enable_payment_button": false
+          }
+        }
+      },
+      "block_order": [
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-0",
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-1",
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-2",
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-3",
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-4",
+        "template--17473937703205__2a9c7526-5d30-4fbf-ac4b-c0e2919210c5-1679010167d49e7fa7-5"
+      ],
+      "settings": {
+        "product": "green-juice-powder-aojiru-japanese-chia-seeds",
+        "show_backorder_text": true,
+        "slide_nav_style": "arrows",
+        "media_crop": "center",
+        "enable_zoom": true,
+        "zoom_cursor": "plus-light",
+        "enable_video_looping": false,
+        "highlight_selected_media": true
+      }
+    },
+    "9c878b6c-4bf3-4f36-814e-42fc4060cb45": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/A_Content_FINE_GREEN_BARLEY_AND_CHIA.jpg",
+        "height": "natural",
+        "height_desktop": 450,
+        "height_mobile": 400,
+        "subheading": "",
+        "title": "",
+        "title_size": 60,
+        "heading_h1": false,
+        "text": "",
+        "enlarge_text": true,
+        "button_label": "",
+        "image_link": "shopify://products/green-juice-powder-aojiru-japanese-chia-seeds",
+        "overlay_position": "position--hcenter position--vcenter",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false
+      }
+    },
+    "44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5": {
+      "type": "featured-product",
+      "blocks": {
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-0": {
+          "type": "vendor_and_type",
+          "settings": {
+            "show_vendor": true,
+            "show_type": false
+          }
+        },
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-1": {
+          "type": "title",
+          "settings": {}
+        },
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-2": {
+          "type": "price",
+          "settings": {}
+        },
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-3": {
+          "type": "rating",
+          "settings": {}
+        },
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-4": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_style": "underlined",
+            "show_realtime_availability": true
+          }
+        },
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-5": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "enable_payment_button": false
+          }
+        }
+      },
+      "block_order": [
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-0",
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-1",
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-2",
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-3",
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-4",
+        "template--17473937703205__44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5-167330136788eb95bc-5"
+      ],
+      "settings": {
+        "product": "green-tea-coffee",
+        "show_backorder_text": true,
+        "slide_nav_style": "arrows",
+        "media_crop": "center",
+        "enable_zoom": true,
+        "zoom_cursor": "plus-light",
+        "enable_video_looping": false,
+        "highlight_selected_media": true
+      }
+    },
+    "28988dc4-e07c-4688-82c3-849a059a3b90": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/Green_tea_and_coffee_infographic.png",
+        "height": "natural",
+        "height_desktop": 450,
+        "height_mobile": 400,
+        "subheading": "",
+        "title": "",
+        "title_size": 60,
+        "heading_h1": false,
+        "text": "",
+        "enlarge_text": true,
+        "button_label": "ADD TO CART",
+        "image_link": "",
+        "overlay_position": "position--hcenter position--bottom",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false
+      }
+    },
+    "f9014ceb-bd61-4b1a-815c-541d1b3736c2": {
+      "type": "text-columns-with-images",
+      "blocks": {
+        "template--17473937703205__f9014ceb-bd61-4b1a-815c-541d1b3736c2-1673301593f2917d20-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/4.png",
+            "image_width": 700,
+            "title": "CATECHIN",
+            "text": "<p>Catechins are the standard green tea flavonoids. Improves metabolism and help fat breakdown. Prevents cell damage. Protects brain and heart health. Aids in prevention of cancer.</p>",
+            "button_label": "",
+            "link": ""
+          }
+        },
+        "template--17473937703205__f9014ceb-bd61-4b1a-815c-541d1b3736c2-1673301593f2917d20-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/5.png",
+            "image_width": 700,
+            "title": "CHLOROGENIC ACID",
+            "text": "<p>Chlorogenic acid (CGA), an important biologically active dietary polyphenol, is a major component of coffee. The wide range of potential health benefits of CGA, including its anti-diabetic, anti-carcinogenic, anti-inflammatory and anti-obesity impacts.</p>",
+            "button_label": "",
+            "link": ""
+          }
+        },
+        "template--17473937703205__f9014ceb-bd61-4b1a-815c-541d1b3736c2-1673301593f2917d20-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/6.png",
+            "image_width": 700,
+            "title": "CAFFEINE",
+            "text": "<p>Due to its stimulating effects, caffeine has been linked to health benefits like enhanced alertness, improved athletic performance, elevated mood, and increased metabolism</p>",
+            "button_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--17473937703205__f9014ceb-bd61-4b1a-815c-541d1b3736c2-1673301593f2917d20-0",
+        "template--17473937703205__f9014ceb-bd61-4b1a-815c-541d1b3736c2-1673301593f2917d20-1",
+        "template--17473937703205__f9014ceb-bd61-4b1a-815c-541d1b3736c2-1673301593f2917d20-2"
+      ],
+      "settings": {
+        "title": "Unique formula for maximum benefits",
+        "text_alignment": "left",
+        "button_style": "primary",
+        "media_shape": "natural",
+        "alternate_bg_color": false,
+        "full_width": false
+      }
+    },
+    "890c5c9a-2857-464f-9fd8-c9df917b328c": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/GT_Coffee.png",
+        "height": "natural",
+        "height_desktop": 450,
+        "height_mobile": 400,
+        "subheading": "",
+        "title": "Enjoy hot or iced",
+        "title_size": 60,
+        "heading_h1": false,
+        "text": "<p>Easy to-go packets</p>",
+        "enlarge_text": true,
+        "button_label": "",
+        "image_link": "",
+        "overlay_position": "position--hcenter position--top",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false
+      }
+    },
+    "b1bba98c-5691-44c2-ab81-c90044719f1c": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "no_margins": false,
+        "custom_liquid": ""
+      }
+    },
+    "fd83fe8f-a8cf-44f4-9267-a47e8b612c71": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "Blog posts",
+        "blog": "blog",
+        "post_limit": 3,
+        "show_view_all": true,
+        "blog_show_author": false,
+        "blog_show_date": true,
+        "layout": "slideshow",
+        "blog_first_post_big": false,
+        "alternate_bg_color": false,
+        "height": "full",
+        "height_desktop": 700,
+        "height_mobile": 500,
+        "full_width": false,
+        "overlay_style_tint": false,
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "slide_transition": "slide"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "4688cde5-808c-41d2-acf6-0d5c8bd083f0",
+    "2a9c7526-5d30-4fbf-ac4b-c0e2919210c5",
+    "9c878b6c-4bf3-4f36-814e-42fc4060cb45",
+    "44ff2602-6c2b-4cc7-b6fc-7a4e586ccdb5",
+    "28988dc4-e07c-4688-82c3-849a059a3b90",
+    "f9014ceb-bd61-4b1a-815c-541d1b3736c2",
+    "890c5c9a-2857-464f-9fd8-c9df917b328c",
+    "b1bba98c-5691-44c2-ab81-c90044719f1c",
+    "fd83fe8f-a8cf-44f4-9267-a47e8b612c71"
+  ]
+}

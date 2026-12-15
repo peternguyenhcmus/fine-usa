@@ -1,0 +1,709 @@
+{{ 'custom-corp-site-private-label.css' | asset_url | stylesheet_tag }}
+
+<section
+  id="corp-private-label-{{ section.id }}"
+  class="corp-private-label"
+  style="
+    --cpl-bg: {{ section.settings.background_color }};
+    --cpl-heading-size: {{ section.settings.heading_size }}px;
+    --cpl-eyebrow-size: {{ section.settings.eyebrow_size }}px;
+    --cpl-description-size: {{ section.settings.description_size }}px;
+    --cpl-text: {{ section.settings.text_color }};
+    --cpl-heading: {{ section.settings.heading_color }};
+    --cpl-primary: {{ section.settings.primary_color }};
+    --cpl-secondary: {{ section.settings.secondary_color }};
+    --cpl-muted: {{ section.settings.muted_color }};
+    --cpl-card-bg: {{ section.settings.us_card_background }};
+    --cpl-card-text: {{ section.settings.us_card_text }};
+    --cpl-card-heading-size: {{ section.settings.card_heading_size }}px;
+    --cpl-card-eyebrow-size: {{ section.settings.card_eyebrow_size }}px;
+    --cpl-card-description-size: {{ section.settings.card_description_size }}px;
+    --cpl-border: {{ section.settings.border_color }};
+    --cpl-container: {{ section.settings.container_width }}px;
+    --cpl-padding-top: {{ section.settings.padding_top }}px;
+    --cpl-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --cpl-padding-x: {{ section.settings.padding_x }}px;
+    --cpl-gap: {{ section.settings.column_gap }}px;
+    --cpl-card-radius: {{ section.settings.card_radius }}px;
+    --cpl-grid-columns: {{ section.settings.capability_columns }};
+    --cpl-workflow-columns: {{ section.settings.workflow_columns }};
+  "
+>
+  <div class="corp-private-label__container">
+    <!-- INTRO + JAPAN / US CARDS -->
+    <div class="corp-private-label__intro-grid">
+      <!-- INTRO CONTENT -->
+      <div class="corp-private-label__intro-content">
+        {% if section.settings.intro_label != blank %}
+          <div class="corp-private-label__eyebrow">
+            <span class="corp-private-label__eyebrow-line"></span>
+            {{ section.settings.intro_label }}
+          </div>
+        {% endif %}
+
+        {% if section.settings.heading != blank %}
+          <h2 class="corp-private-label__heading">
+            {{ section.settings.heading }}
+          </h2>
+        {% endif %}
+
+        {% if section.settings.intro_text != blank %}
+          <div class="corp-private-label__intro-text">
+            {{ section.settings.intro_text }}
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- JAPAN / US CARDS -->
+      <div class="corp-private-label__partner-grid">
+        <!-- JAPAN CARD -->
+        <div class="corp-private-label__partner-card corp-private-label__partner-card--japan">
+          {% if section.settings.japan_label != blank %}
+            <span class="corp-private-label__partner-eyebrow">
+              {{ section.settings.japan_label }}
+            </span>
+          {% endif %}
+
+          {% if section.settings.japan_heading != blank %}
+            <h3 class="corp-private-label__partner-heading">
+              {{ section.settings.japan_heading }}
+            </h3>
+          {% endif %}
+
+          {% if section.settings.japan_text != blank %}
+            <div class="corp-private-label__partner-text">
+              {{ section.settings.japan_text }}
+            </div>
+          {% endif %}
+
+          <ul class="corp-private-label__partner-list">
+            {% for i in (1..3) %}
+              {% assign item_key = 'japan_list_' | append: i %}
+              {% assign item = section.settings[item_key] %}
+
+              {% if item != blank %}
+                <li>{{ item }}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </div>
+
+        <!-- US CARD -->
+        <div class="corp-private-label__partner-card corp-private-label__partner-card--us">
+          {% if section.settings.us_label != blank %}
+            <span class="corp-private-label__partner-eyebrow">
+              {{ section.settings.us_label }}
+            </span>
+          {% endif %}
+
+          {% if section.settings.us_heading != blank %}
+            <h3 class="corp-private-label__partner-heading">
+              {{ section.settings.us_heading }}
+            </h3>
+          {% endif %}
+
+          {% if section.settings.us_text != blank %}
+            <div class="corp-private-label__partner-text">
+              {{ section.settings.us_text }}
+            </div>
+          {% endif %}
+
+          <ul class="corp-private-label__partner-list">
+            {% for i in (1..3) %}
+              {% assign item_key = 'us_list_' | append: i %}
+              {% assign item = section.settings[item_key] %}
+
+              {% if item != blank %}
+                <li>{{ item }}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- MANUFACTURING CAPABILITIES -->
+    {% if section.blocks.size > 0 %}
+      <div class="corp-private-label__capabilities">
+        {% for block in section.blocks %}
+          {% if block.type == 'capability' %}
+            <div
+              class="corp-private-label__capability-item"
+              {{ block.shopify_attributes }}
+            >
+              {% if block.settings.title != blank %}
+                <span class="corp-private-label__capability-title">
+                  {{ block.settings.title }}
+                </span>
+              {% endif %}
+
+              {% if block.settings.description != blank %}
+                <span class="corp-private-label__capability-description">
+                  {{ block.settings.description }}
+                </span>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- PROJECT WORKFLOW -->
+    <div class="corp-private-label__workflow">
+      {% if section.settings.workflow_label != blank %}
+        <div class="corp-private-label__eyebrow">
+          <span class="corp-private-label__eyebrow-line"></span>
+          {{ section.settings.workflow_label }}
+        </div>
+      {% endif %}
+
+      <div class="corp-private-label__workflow-grid">
+        {% for block in section.blocks %}
+          {% if block.type == 'workflow' %}
+            <div
+              class="corp-private-label__workflow-item"
+              {{ block.shopify_attributes }}
+            >
+              {% if block.settings.number != blank %}
+                <span class="corp-private-label__workflow-number">
+                  {{ block.settings.number }}
+                </span>
+              {% endif %}
+
+              {% if block.settings.title != blank %}
+                <span class="corp-private-label__workflow-title">
+                  {{ block.settings.title }}
+                </span>
+              {% endif %}
+
+              {% if block.settings.description != blank %}
+                <span class="corp-private-label__workflow-description">
+                  {{ block.settings.description }}
+                </span>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      {% if section.settings.note != blank %}
+        <p class="corp-private-label__note">
+          {{ section.settings.note }}
+        </p>
+      {% endif %}
+
+      {% if section.settings.button_text != blank %}
+        <div class="corp-private-label__button-wrap">
+          <a
+            href="{{ section.settings.button_link }}"
+            class="corp-private-label__button"
+          >
+            {{ section.settings.button_text }}<i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Corp Private Label",
+  "tag": "section",
+  "class": "section-corp-private-label",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Intro"
+    },
+    {
+      "type": "text",
+      "id": "intro_label",
+      "label": "Intro label",
+      "default": "OEM & PRIVATE LABEL"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your formula. Made in Japan. Managed in the US."
+    },
+    {
+      "type": "richtext",
+      "id": "intro_text",
+      "label": "Intro text",
+      "default": "<p>FINE develops and manufactures supplements and functional foods for other brands in its GMP-certified factories in Japan. Fine USA Trading runs the project for you on the US side, so you never have to manage a factory overseas.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Japan Card"
+    },
+    {
+      "type": "text",
+      "id": "japan_label",
+      "label": "Japan label",
+      "default": "IN JAPAN · FINE JAPAN"
+    },
+    {
+      "type": "text",
+      "id": "japan_heading",
+      "label": "Japan heading",
+      "default": "Made in Japan"
+    },
+    {
+      "type": "textarea",
+      "id": "japan_text",
+      "label": "Japan description",
+      "default": "Formulation, production and quality testing in FINE's own GMP-certified factories in Hyogo."
+    },
+    {
+      "type": "text",
+      "id": "japan_list_1",
+      "label": "Japan list item 1",
+      "default": "Japanese functional ingredients"
+    },
+    {
+      "type": "text",
+      "id": "japan_list_2",
+      "label": "Japan list item 2",
+      "default": "\"Made in Japan\" on your label"
+    },
+    {
+      "type": "text",
+      "id": "japan_list_3",
+      "label": "Japan list item 3",
+      "default": "Batch testing and records on every lot"
+    },
+    {
+      "type": "header",
+      "content": "US Card"
+    },
+    {
+      "type": "text",
+      "id": "us_label",
+      "label": "US label",
+      "default": "IN THE US · FINE USA TRADING"
+    },
+    {
+      "type": "text",
+      "id": "us_heading",
+      "label": "US heading",
+      "default": "Coordinated in California"
+    },
+    {
+      "type": "textarea",
+      "id": "us_text",
+      "label": "US description",
+      "default": "Your US team for the whole project, from Santa Ana."
+    },
+    {
+      "type": "text",
+      "id": "us_list_1",
+      "label": "US list item 1",
+      "default": "Briefs, samples and pricing in English, on US hours"
+    },
+    {
+      "type": "text",
+      "id": "us_list_2",
+      "label": "US list item 2",
+      "default": "US label and claim review, FDA-registered importer"
+    },
+    {
+      "type": "text",
+      "id": "us_list_3",
+      "label": "US list item 3",
+      "default": "Import, customs and delivery to you, Amazon FBA or retail DCs"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 72,
+      "step": 2,
+      "unit": "px",
+      "default": 46
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_size",
+      "label": "Eyebrow size",
+      "min": 8,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "label": "Description size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Card Typography"
+    },
+    {
+      "type": "range",
+      "id": "card_heading_size",
+      "label": "Card heading size",
+      "min": 0,
+      "max": 72,
+      "step": 2,
+      "unit": "px",
+      "default": 46
+    },
+    {
+      "type": "range",
+      "id": "card_eyebrow_size",
+      "label": "Card eyebrow size",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "card_description_size",
+      "label": "Card description size",
+      "min": 0,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Manufacturing Capabilities"
+    },
+    {
+      "type": "range",
+      "id": "capability_columns",
+      "label": "Capabilities columns",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "header",
+      "content": "Workflow"
+    },
+    {
+      "type": "text",
+      "id": "workflow_label",
+      "label": "Workflow label",
+      "default": "HOW A PROJECT RUNS"
+    },
+    {
+      "type": "range",
+      "id": "workflow_columns",
+      "label": "Workflow columns",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 6
+    },
+    {
+      "type": "textarea",
+      "id": "note",
+      "label": "Workflow note",
+      "default": "Minimum order quantities and lead times are quoted per project, based on format and packaging."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Start an OEM project →"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Section background",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Section text",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "primary_color",
+      "label": "Primary accent",
+      "default": "#C7D9F5"
+    },
+    {
+      "type": "color",
+      "id": "secondary_color",
+      "label": "Secondary accent",
+      "default": "#AFC8EA"
+    },
+    {
+      "type": "color",
+      "id": "muted_color",
+      "label": "Muted text",
+      "default": "#DCE6F5"
+    },
+    {
+      "type": "color",
+      "id": "us_card_background",
+      "label": "US card background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "us_card_text",
+      "label": "US card text",
+      "default": "#404040"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border color",
+      "default": "#FFFFFF"
+    },
+
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "default": 1160
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Section padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Section padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_x",
+      "label": "Container horizontal padding",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": "Column gap",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "card_radius",
+      "label": "Card border radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "default": 12
+    }
+  ],
+  "blocks": [
+    {
+      "type": "capability",
+      "name": "Capability",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Tablets"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Custom shapes: round, triangle, heart. Sugar-coated."
+        }
+      ]
+    },
+    {
+      "type": "workflow",
+      "name": "Workflow step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Step number",
+          "default": "01"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Step title",
+          "default": "Brief"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Step description",
+          "default": "Tell us the product, target customer, volume and launch date."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Corp Private Label",
+      "blocks": [
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Tablets",
+            "description": "Custom shapes: round, triangle, heart. Sugar-coated."
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Capsules",
+            "description": "Hard and soft capsule filling"
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Powders & granules",
+            "description": "Mixed powders, sachets, stick packs"
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Liquids & drinks",
+            "description": "Liquid stick packs, beverages"
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Extraction",
+            "description": "Botanical and functional extracts"
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Packaging",
+            "description": "Bottles, pouches, blister packs, bulk bags"
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "R&D",
+            "description": "New materials, safety and stability testing"
+          }
+        },
+        {
+          "type": "capability",
+          "settings": {
+            "title": "Regulatory",
+            "description": "US label and claim review (FDA / DSHEA)"
+          }
+        },
+        {
+          "type": "workflow",
+          "settings": {
+            "number": "01",
+            "title": "Brief",
+            "description": "Tell us the product, target customer, volume and launch date."
+          }
+        },
+        {
+          "type": "workflow",
+          "settings": {
+            "number": "02",
+            "title": "Formula & quote",
+            "description": "Our R&D team proposes a formula, format and price."
+          }
+        },
+        {
+          "type": "workflow",
+          "settings": {
+            "number": "03",
+            "title": "Samples",
+            "description": "You approve taste, texture, look and packaging."
+          }
+        },
+        {
+          "type": "workflow",
+          "settings": {
+            "number": "04",
+            "title": "Label review",
+            "description": "We check US labeling, claims and documentation."
+          }
+        },
+        {
+          "type": "workflow",
+          "settings": {
+            "number": "05",
+            "title": "Production",
+            "description": "A GMP run with QC testing and a batch record on every lot."
+          }
+        },
+        {
+          "type": "workflow",
+          "settings": {
+            "number": "06",
+            "title": "Import & delivery",
+            "description": "Fine USA clears customs and delivers to you, Amazon FBA or retail DCs."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

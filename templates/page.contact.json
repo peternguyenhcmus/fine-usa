@@ -1,0 +1,151 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1657345397c666a6ca": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/contact.png",
+        "height": "full",
+        "height_desktop": 450,
+        "height_mobile": 400,
+        "subheading": "",
+        "title": "Contact Us",
+        "title_size": 42,
+        "heading_h1": false,
+        "text": "<p>Send us an email using the contact form below and we will respond as soon as possible.</p>",
+        "enlarge_text": true,
+        "button_label": "",
+        "image_link": "",
+        "overlay_position": "position--hcenter position--vcenter",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": true
+      }
+    },
+    "dae639c1-e896-49be-8c06-8a03d4ca8b79": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
+      }
+    },
+    "9be4a567-eed3-451b-8e30-c050fe999b92": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "since 1974",
+        "title": "We'd Love To Hear From You!",
+        "title_size": 48,
+        "heading_h1": true,
+        "text": "<p>Ask questions, get product info, pro tips and more directly from a real person.</p><p></p><p>Tag us on social media and we'll repost and follow you back!</p><p>#wellnessmadeeasy | @fineusawellness</p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": false,
+        "full_width": false,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "16573460332a4b9afe": {
+      "type": "image-with-text",
+      "settings": {
+        "subheading": "@fineusawellness on social",
+        "title": "Questions?",
+        "title_size": 42,
+        "text": "<p>Tel: 888-388-8785</p><p>E: info@fineusatrading.com</p><p>Instagram <a href=\"http://www.instagram.com/fineusatrading\" title=\"http://www.instagram.com/fineusatrading\">@FineUSAWellness</a></p>",
+        "button_label": "",
+        "button_link": "",
+        "text_alignment": "center",
+        "text_width": 50,
+        "button_style": "auto",
+        "image": "shopify://shop_images/Shopify_social_share_image_1.jpg",
+        "image_width": 100,
+        "image_position": "right",
+        "media_size": "contain",
+        "color_scheme": "alt",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "main": {
+      "type": "main-contact",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "165734554824d8038e": {
+      "type": "map",
+      "settings": {
+        "heading": "Our SoCal Location",
+        "address": "<p>2850 S Fairview St</p><p>Santa Ana, CA, 92704</p><p><a href=\"mailto:info@fineusa.us\" target=\"_self\">info@fineusatrading.com</a> </p><p><a href=\"http://www.instagram.com/fineusatrading\" target=\"_blank\" title=\"http://www.instagram.com/fineusatrading\"><strong>@fineusawellness on Instagram</strong></a></p><p></p><p>Customer Support:​ 888-388-8785</p>",
+        "button": "Directions",
+        "text_alignment": "left",
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": "",
+        "map_address": "2850 S Fairview St, Santa Ana, CA, 92704",
+        "api_key": "",
+        "map_style": "silver",
+        "image": "shopify://shop_images/map_of_fine_usa_santa_ana.png"
+      }
+    },
+    "23dedbaf-1113-47e5-b232-1382ac1223da": {
+      "type": "collection-list",
+      "blocks": {
+        "template--14515224281185__23dedbaf-1113-47e5-b232-1382ac1223da-1664921379b97efeb3-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "energy-focus"
+          }
+        },
+        "template--14515224281185__23dedbaf-1113-47e5-b232-1382ac1223da-1664921379b97efeb3-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "vegan"
+          }
+        },
+        "template--14515224281185__23dedbaf-1113-47e5-b232-1382ac1223da-1664921379b97efeb3-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "wellness"
+          }
+        }
+      },
+      "block_order": [
+        "template--14515224281185__23dedbaf-1113-47e5-b232-1382ac1223da-1664921379b97efeb3-0",
+        "template--14515224281185__23dedbaf-1113-47e5-b232-1382ac1223da-1664921379b97efeb3-1",
+        "template--14515224281185__23dedbaf-1113-47e5-b232-1382ac1223da-1664921379b97efeb3-2"
+      ],
+      "settings": {
+        "title": "Shop by Need",
+        "layout": "rows",
+        "grid": 3,
+        "grid_mobile": "2",
+        "show_view_all": true,
+        "alternate_bg_color": false
+      }
+    }
+  },
+  "order": [
+    "1657345397c666a6ca",
+    "dae639c1-e896-49be-8c06-8a03d4ca8b79",
+    "9be4a567-eed3-451b-8e30-c050fe999b92",
+    "16573460332a4b9afe",
+    "main",
+    "165734554824d8038e",
+    "23dedbaf-1113-47e5-b232-1382ac1223da"
+  ]
+}

@@ -1,0 +1,884 @@
+{{ 'custom-corp-site-quality.css' | asset_url | stylesheet_tag }}
+
+<section
+  id="corp-site-quality-{{ section.id }}"
+  class="corp-site-quality"
+  style="
+    --csq-bg: {{ section.settings.background_color }};
+    --csq-text: {{ section.settings.text_color }};
+    --csq-heading: {{ section.settings.heading_color }};
+    --csq-accent: {{ section.settings.accent_color }};
+    --csq-label: {{ section.settings.label_color }};
+    --csq-heading-size: {{ section.settings.heading_size }}px;
+    --csq-intro-label-size: {{ section.settings.intro_label_size }}px;
+    --csq-description-size: {{ section.settings.description_size }}px;
+
+    --csq-banner-height-desktop: {{ section.settings.height_desktop }}px;
+    --csq-banner-text-color: {{ section.settings.banner_text_color }};
+    --csq-banner-image-position: {{ section.settings.image_position }};
+    --csq-banner-heading-size: {{ section.settings.banner_heading_size }}px;
+    --csq-banner-description-size: {{ section.settings.banner_description_size }}px;
+    --csq-banner-certification-size: {{ section.settings.certification_size }}px;
+    --csq-banner-height-mobile: {{ section.settings.height_mobile }}px;
+    --csq-banner-heading-size-mobie: {{ section.settings.banner_heading_size_mobile }}px;
+    --csq-banner-description-size-mobile: {{ section.settings.banner_description_size_mobile }}px;
+    --csq-banner-certification-size-mobile: {{ section.settings.certification_size_mobile }}px;
+
+    --csq-card-bg: {{ section.settings.card_background }};
+    --csq-card-border: {{ section.settings.card_border }};
+    --csq-card-heading: {{ section.settings.card_heading_color }};
+    --csq-card-text: {{ section.settings.card_text_color }};
+    --csq-card-heading-size: {{ section.settings.card_heading }}px;
+    --csq-card-description-size: {{ section.settings.card_description_size }}px;
+    --csq-facility-label-size: {{ section.settings.facility_label_size }}px;
+    --csq-location: {{ section.settings.location_color }};
+    --csq-card-location-size: {{ section.settings.card_location_size }}px;
+    --csq-certification-description-size: {{ section.settings.certification_description_size }}px;
+    --csq-badge-bg: {{ section.settings.badge_background }};
+    --csq-badge-border: {{ section.settings.badge_border }};
+    --csq-badge-text: {{ section.settings.badge_text_color }};
+    --csq-badge-circle: {{ section.settings.badge_circle_background }};
+    --csq-badge-circle-text: {{ section.settings.badge_circle_text_color }};
+    --csq-container: {{ section.settings.container_width }}px;
+    --csq-padding-top: {{ section.settings.padding_top }}px;
+    --csq-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --csq-padding-x: {{ section.settings.padding_x }}px;
+    --csq-card-radius: {{ section.settings.card_radius }}px;
+    --csq-card-gap: {{ section.settings.card_gap }}px;
+    --csq-card-columns: {{ section.settings.card_columns }};
+  "
+>
+  <div class="corp-site-quality__container">
+    <!-- INTRO -->
+    <div class="corp-site-quality__intro">
+      {% if section.settings.intro_label != blank %}
+        <div class="corp-site-quality__eyebrow">
+          <span class="corp-site-quality__eyebrow-line"></span>
+          {{ section.settings.intro_label }}
+        </div>
+      {% endif %}
+
+      {% if section.settings.heading != blank %}
+        <h2 class="corp-site-quality__heading">
+          {{ section.settings.heading }}
+        </h2>
+      {% endif %}
+
+      {% if section.settings.description != blank %}
+        <div class="corp-site-quality__description">
+          {{ section.settings.description }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- BANNER -->
+    <div id="ManufacturingBanner" class="manufacturing-banner">
+      {% if section.settings.image != blank %}
+        <div class="manufacturing-banner__image">
+          <picture>
+            {% if section.settings.mobile_image != blank %}
+              <source
+                media="(max-width: 749px)"
+                srcset="{{ section.settings.mobile_image | image_url: width: 1200 }}"
+              >
+            {% endif %}
+
+            <img
+              src="{{ section.settings.image | image_url: width: 2400 }}"
+              alt="{{ section.settings.image.alt | escape }}"
+              loading="lazy"
+              width="{{ section.settings.image.width }}"
+              height="{{ section.settings.image.height }}"
+            >
+          </picture>
+        </div>
+      {% endif %}
+
+      <div
+        class="manufacturing-banner__overlay"
+        style="
+          background: linear-gradient(
+            to top,
+            rgba(0, 0, 0, {{ section.settings.overlay_opacity | divided_by: 100.0 }}) 0%,
+            rgba(0, 0, 0, 0) 65%
+          );
+        "
+      ></div>
+
+      <div class="manufacturing-banner__container">
+        <div class="manufacturing-banner__content">
+          <div class="manufacturing-banner__left">
+            {% if section.settings.banner_heading != blank %}
+              <h2 class="manufacturing-banner__heading">
+                {{ section.settings.banner_heading }}
+              </h2>
+            {% endif %}
+
+            {% if section.settings.banner_description != blank %}
+              <p class="manufacturing-banner__description">
+                {{ section.settings.banner_description }}
+              </p>
+            {% endif %}
+          </div>
+
+          {% if section.settings.certification != blank %}
+            <div class="manufacturing-banner__certification">
+              {{ section.settings.certification }}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+
+    <!-- FACILITY CARDS -->
+    <div class="corp-site-quality__facilities">
+      {% for block in section.blocks %}
+        {% if block.type == 'facility' %}
+          <div
+            class="corp-site-quality__facility-card"
+            {{ block.shopify_attributes }}
+          >
+            {% if block.settings.label != blank %}
+              <span class="corp-site-quality__facility-label">
+                {{ block.settings.label }}
+              </span>
+            {% endif %}
+
+            {% if block.settings.heading != blank %}
+              <h3 class="corp-site-quality__facility-heading">
+                {{ block.settings.heading }}
+              </h3>
+            {% endif %}
+
+            {% if block.settings.description != blank %}
+              <div class="corp-site-quality__facility-description">
+                {{ block.settings.description }}
+              </div>
+            {% endif %}
+
+            {% if block.settings.location != blank %}
+              <span class="corp-site-quality__facility-location">
+                {{ block.settings.location }}
+              </span>
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <!-- INSIDE FINE -->
+    <div class="corp-site-quality-fine__intro">
+      <div class="corp-site-quality-fine__left">
+        {% if section.settings.intro_label_fine != blank %}
+          <div class="corp-site-quality__eyebrow">
+            <span class="corp-site-quality__eyebrow-line"></span>
+            {{ section.settings.intro_label_fine }}
+          </div>
+        {% endif %}
+        {% if section.settings.heading_fine != blank %}
+          <h2 class="corp-site-quality__fine-heading">
+            {{ section.settings.heading_fine }}
+          </h2>
+        {% endif %}
+      </div>
+
+      <div class="corp-site-quality-fine__right">
+        {% if section.settings.description_fine != blank %}
+          <div class="corp-site-quality__fine-description">
+            {{ section.settings.description_fine }}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <div
+      class="corp-site-quality__gallery"
+      style="
+        --gallery-gap: {{ section.settings.gallery_gap }}px;
+        --gallery-radius: {{ section.settings.gallery_radius }}px;
+        --gallery-tag-size: {{ section.settings.gallery_tag_size }}px;
+      "
+    >
+      {% for block in section.blocks %}
+        {% if block.type == 'gallery_image' %}
+          <div class="corp-site-quality__gallery-item" {{ block.shopify_attributes }}>
+            {% if block.settings.gallery_image != blank %}
+              {{
+                block.settings.gallery_image
+                | image_url: width: 1600
+                | image_tag: loading: 'lazy', alt: block.settings.gallery_image.alt
+              }}
+            {% endif %}
+
+            {% if block.settings.gallery_tag != blank %}
+              <span class="corp-site-quality__gallery-tag">
+                {{ block.settings.gallery_tag | escape }}
+              </span>
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div class="corp-site-quality__certifications">
+      {% for block in section.blocks %}
+        {% if block.type == 'certification' %}
+          <div
+            class="corp-site-quality__certification"
+            {{ block.shopify_attributes }}
+          >
+            {% if block.settings.short_label != blank %}
+              <span class="corp-site-quality__certification-icon">
+                {{ block.settings.short_label }}
+              </span>
+            {% endif %}
+
+            {% if block.settings.description != blank %}
+              <span class="corp-site-quality__certification-text">
+                {{ block.settings.description }}
+              </span>
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Corp Site Quality",
+  "tag": "section",
+  "class": "section-corp-site-quality",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Intro"
+    },
+    {
+      "type": "text",
+      "id": "intro_label",
+      "label": "Intro label",
+      "default": "QUALITY & FACILITIES"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "We own the factories, so we own the quality."
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>FINE manufactures in its own plants, holds Japanese manufacturing licenses from food up to pharmaceuticals, and runs its own R&D center.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Banner"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Desktop image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile image"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image position",
+      "options": [
+        {
+          "value": "center center",
+          "label": "Center"
+        },
+        {
+          "value": "center top",
+          "label": "Top"
+        },
+        {
+          "value": "center bottom",
+          "label": "Bottom"
+        },
+        {
+          "value": "left center",
+          "label": "Left"
+        },
+        {
+          "value": "right center",
+          "label": "Right"
+        }
+      ],
+      "default": "center center"
+    },
+    {
+      "type": "text",
+      "id": "banner_heading",
+      "label": "Banner Heading",
+      "default": "FINE manufacturing - Hyogo, Japan"
+    },
+    {
+      "type": "textarea",
+      "id": "banner_description",
+      "label": "Banner Description",
+      "default": "Three own facilities. Capsules, tablets, powders, liquids, jelly sticks and soups."
+    },
+    {
+      "type": "text",
+      "id": "certification",
+      "label": "Certification text",
+      "default": "GMP · ISO 9001 · Organic JAS"
+    },
+    {
+      "type": "header",
+      "content": "Layout Banner"
+    },
+    {
+      "type": "range",
+      "id": "height_desktop",
+      "label": "Desktop height",
+      "min": 300,
+      "max": 900,
+      "step": 50,
+      "default": 500,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "height_mobile",
+      "label": "Mobile height",
+      "min": 250,
+      "max": 700,
+      "step": 50,
+      "default": 400,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Bottom overlay opacity",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "default": 35,
+      "unit": "%"
+    },
+    {
+      "type": "header",
+      "content": "Banner Typography"
+    },
+    {
+      "type": "range",
+      "id": "banner_heading_size",
+      "label": "Desktop heading size",
+      "min": 16,
+      "max": 60,
+      "step": 2,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "banner_heading_size_mobile",
+      "label": "Mobile heading size",
+      "min": 16,
+      "max": 40,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "banner_description_size",
+      "label": "Desktop description size",
+      "min": 12,
+      "max": 30,
+      "step": 2,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "banner_description_size_mobile",
+      "label": "Mobile description size",
+      "min": 12,
+      "max": 24,
+      "step": 2,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "certification_size",
+      "label": "Desktop certification size",
+      "min": 12,
+      "max": 30,
+      "step": 2,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "certification_size_mobile",
+      "label": "Mobile certification size",
+      "min": 12,
+      "max": 24,
+      "step": 2,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "color",
+      "id": "banner_text_color",
+      "label": "Text color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "text",
+      "id": "intro_label_fine",
+      "label": "Intro label",
+      "default": "INSIDE FINE"
+    },
+    {
+      "type": "text",
+      "id": "heading_fine",
+      "label": "Heading",
+      "default": "Research in Osaka, manufacturing in Hyogo"
+    },
+    {
+      "type": "richtext",
+      "id": "description_fine",
+      "label": "Description"
+    },
+    {
+      "type": "header",
+      "content": "Image Gallery"
+    },
+    {
+      "type": "range",
+      "id": "gallery_gap",
+      "label": "Gallery gap",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "gallery_radius",
+      "label": "Gallery border radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "gallery_tag_size",
+      "label": "Gallery tag font size",
+      "min": 8,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "intro_label_size",
+      "label": "Intro Label Size",
+      "min": 8,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 11
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading Size",
+      "min": 20,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "label": "Description Size",
+      "min": 12,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Facility Cards"
+    },
+    {
+      "type": "range",
+      "id": "facility_label_size",
+      "label": "Facility Label Size",
+      "min": 8,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 11
+    },
+    {
+      "type": "range",
+      "id": "card_heading",
+      "label": "Card Heading Size",
+      "min": 14,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 21
+    },
+    {
+      "type": "range",
+      "id": "card_description_size",
+      "label": "Card Description Size",
+      "min": 12,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "card_location_size",
+      "label": "Card Location Size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "card_columns",
+      "label": "Desktop columns",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "card_gap",
+      "label": "Card gap",
+      "min": 0,
+      "max": 60,
+      "step": 4,
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Certifications"
+    },
+    {
+      "type": "range",
+      "id": "certification_description_size",
+      "label": "Certification Description Size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Section background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Section text",
+      "default": "#404040"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Main heading",
+      "default": "#171717"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "label_color",
+      "label": "Intro label color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Facility card background",
+      "default": "#F9FAFB"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Facility card border",
+      "default": "#E5E7EB"
+    },
+    {
+      "type": "color",
+      "id": "card_heading_color",
+      "label": "Facility heading color",
+      "default": "#171717"
+    },
+    {
+      "type": "color",
+      "id": "card_text_color",
+      "label": "Facility description color",
+      "default": "#4B5563"
+    },
+    {
+      "type": "color",
+      "id": "location_color",
+      "label": "Facility location color",
+      "default": "#6B7280"
+    },
+    {
+      "type": "color",
+      "id": "badge_background",
+      "label": "Certification badge background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "badge_border",
+      "label": "Certification badge border",
+      "default": "#D1D5DB"
+    },
+    {
+      "type": "color",
+      "id": "badge_text_color",
+      "label": "Certification badge text",
+      "default": "#374151"
+    },
+    {
+      "type": "color",
+      "id": "badge_circle_background",
+      "label": "Certification circle background",
+      "default": "#EFF6FF"
+    },
+    {
+      "type": "color",
+      "id": "badge_circle_text_color",
+      "label": "Certification circle text",
+      "default": "#232584"
+    },
+
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "default": 1160
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_x",
+      "label": "Horizontal padding",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "card_radius",
+      "label": "Card border radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "default": 12
+    }
+  ],
+  "blocks": [
+    {
+      "type": "facility",
+      "name": "Facility card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Facility label",
+          "default": "CORE PLANT · SINCE 2016"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Facility heading",
+          "default": "Harima Advanced Manufacturing Technology Center"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Facility description",
+          "default": "Robotic and automated lines for sachets and stick packs. More than 800 items manufactured. Visitors can watch production from a tour corridor."
+        },
+        {
+          "type": "text",
+          "id": "location",
+          "label": "Facility location",
+          "default": "Tatsuno City, Hyogo, Japan"
+        }
+      ]
+    },
+    {
+      "type": "certification",
+      "name": "Certification badge",
+      "settings": [
+        {
+          "type": "text",
+          "id": "short_label",
+          "label": "Badge abbreviation",
+          "default": "GMP"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Badge description",
+          "default": "Dietary supplement GMP conformity"
+        }
+      ]
+    },
+    {
+      "type": "gallery_image",
+      "name": "Inside Fine Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "gallery_image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "gallery_tag",
+          "label": "Tag text",
+          "default": "Lab"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Corp Site Quality",
+      "blocks": [
+        {
+          "type": "facility",
+          "settings": {
+            "label": "CORE PLANT · SINCE 2016",
+            "heading": "Harima Advanced Manufacturing Technology Center",
+            "description": "Robotic and automated lines for sachets and stick packs. More than 800 items manufactured. Visitors can watch production from a tour corridor.",
+            "location": "Tatsuno City, Hyogo, Japan"
+          }
+        },
+        {
+          "type": "facility",
+          "settings": {
+            "label": "TABLETS · POWDERS · BEVERAGES",
+            "heading": "Kamigori Factory",
+            "description": "Tablets, granules, powders, bottling and a beverage line.",
+            "location": "Kamigori-cho, Ako-gun, Hyogo, Japan"
+          }
+        },
+        {
+          "type": "facility",
+          "settings": {
+            "label": "CAPSULES",
+            "heading": "Kamigori Techno Factory",
+            "description": "Hard capsule filling and packaging.",
+            "location": "Kamigori-cho, Ako-gun, Hyogo, Japan"
+          }
+        },
+        {
+          "type": "certification",
+          "settings": {
+            "short_label": "GMP",
+            "description": "Dietary supplement GMP conformity"
+          }
+        },
+        {
+          "type": "certification",
+          "settings": {
+            "short_label": "ISO",
+            "description": "ISO 9001 quality managements"
+          }
+        },
+        {
+          "type": "certification",
+          "settings": {
+            "short_label": "JAS",
+            "description": "Organic JAS certified"
+          }
+        },
+        {
+          "type": "certification",
+          "settings": {
+            "short_label": "FDA",
+            "description": "FDA-registered"
+          }
+        },
+        {
+          "type": "certification",
+          "settings": {
+            "short_label": "Rx",
+            "description": "Licensed for quasi-drugs, cosmetics and pharmaceuticals (Japan)"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

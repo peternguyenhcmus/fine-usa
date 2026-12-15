@@ -1,0 +1,147 @@
+/*** CUSTOM STYLE THEME ***/
+
+/* BUTTON STYLE */
+.custom-button {
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+  text-decoration: none;
+}
+
+.custom-button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.custom-button:hover::after {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  /* max widht 1200px */
+  .fg-container {
+    max-width: 1200px !important;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .section-spacing {
+    padding-top: 64px;
+    padding-bottom: 24px;
+  }
+}
+
+/* FORM SUBCRIBE SALE - HOME PAGE */
+.fg__form {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 1200px !important;
+  margin-top: 20px;
+  margin-bottom: 50px;
+  padding: 48px;
+  background-color: #f3f3fb !important;
+  border-radius: 24px !important;
+  padding-bottom: 28px;
+} 
+
+/* - input container */
+.fg__form__container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.fg__form__input,
+.fg__form__input input, .fg__form__submit button {
+  width: 100% !important;
+}
+
+.fg__form__heading {
+  color: #232584;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.fg__form__content {
+  font-size: 14px;
+}
+
+.fg__form__field {
+  display: flex;
+  align-items: end;
+  gap: 20px;
+}
+
+.fg__form__field ._form-label {
+  display: none !important;
+}
+
+.fg__form__input input, .fg__form__input button {
+  border: 1.5px solid #c6c7e6 !important;
+  border-radius: 100px !important;
+  padding: 10px 20px !important;
+  font-size: 15px !important;
+  font-weight: 500;
+}
+
+
+/* - field name, email, btn submit */
+.fg__form__name, .fg__form__email {
+  width: 40% !important;
+}
+
+.fg__form__submit {
+  width: 20% !important;
+  display: flex;
+  align-items: end;
+}
+
+.fg__form__submit button {
+  font-size: 16px !important;
+  font-weight: 600 !important; 
+  height: 49px !important;
+  background-color: #232584;
+}
+
+.fg__form__submit button:hover {
+  background-color: #1b1c66 !important;
+}
+
+.fg__field__recaptcha{
+  font-size: 14px;
+  font-weight: 500 !important;
+  text-transform: capitalize;
+  margin-bottom: 10px !important;
+}
+
+@media screen and (max-width: 767px) {
+  .fg__form {
+    margin: 0px auto 64px !important;
+    padding: 0px 24px;
+    width: 100% !important;
+  } 
+
+  .fg__form__field {
+    flex-direction: column;
+    align-items: start;
+    gap: 0;
+  }
+
+  .fg__form__input, .fg__form__input input, .fg__form__submit button {
+      width: 100% !important;
+  }
+
+  .fg__form__heading {
+    margin-bottom: 15px;
+  }
+
+  #shopify-section-template--28139369005349__1d2bfd58-e7bc-4998-9e92-70c876ec5833 {
+    padding: 0 20px;
+  }
+}

@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "14c6aa05-7a08-4bfe-9e4c-bbd2b95d932b": {
+      "type": "slideshow",
+      "blocks": {
+        "template--14559084904545__14c6aa05-7a08-4bfe-9e4c-bbd2b95d932b-1673298817481fb2d7-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Beauty_Wellness_Banner.webp",
+            "mobile_image": "shopify://shop_images/Beauty_Wellness_Banner.webp",
+            "slide_link": "",
+            "subheading": "",
+            "title": "",
+            "title_size": 60,
+            "heading_h1": false,
+            "text": "",
+            "enlarge_text": true,
+            "button_label": "",
+            "overlay_position": "position--hcenter position--vcenter"
+          }
+        }
+      },
+      "block_order": [
+        "template--14559084904545__14c6aa05-7a08-4bfe-9e4c-bbd2b95d932b-1673298817481fb2d7-2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "height_desktop": 620,
+        "height_mobile": 580,
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": false,
+        "slide_transition": "slide",
+        "slide_navigation": "dots",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "1664475244d1c0b2ef": {
+      "type": "collection-list",
+      "blocks": {
+        "1664475244c04a5b0b-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "energy-focus"
+          }
+        },
+        "1664475244c04a5b0b-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "natural-beauty"
+          }
+        },
+        "1664475244c04a5b0b-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "vegan"
+          }
+        },
+        "4bc4b698-1c15-4752-b626-5ae7a09f2222": {
+          "type": "collection",
+          "settings": {
+            "collection": "wellness"
+          }
+        }
+      },
+      "block_order": [
+        "1664475244c04a5b0b-0",
+        "1664475244c04a5b0b-1",
+        "1664475244c04a5b0b-2",
+        "4bc4b698-1c15-4752-b626-5ae7a09f2222"
+      ],
+      "settings": {
+        "title": "Shop By Need",
+        "layout": "rows",
+        "grid": 4,
+        "grid_mobile": "2",
+        "show_view_all": true,
+        "alternate_bg_color": false
+      }
+    },
+    "27aba50f-9eb0-4b14-9df9-05cea6d75376": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<style>\n #_form_3_ { font-size:14px; line-height:1.6; font-family:arial, helvetica, sans-serif; margin:0; }\n #_form_3_ * { outline:0; }\n ._form_hide { display:none; visibility:hidden; }\n ._form_show { display:block; visibility:visible; }\n #_form_3_._form-top { top:0; }\n #_form_3_._form-bottom { bottom:0; }\n #_form_3_._form-left { left:0; }\n #_form_3_._form-right { right:0; }\n #_form_3_ input[type=\"text\"],#_form_3_ input[type=\"tel\"],#_form_3_ input[type=\"date\"],#_form_3_ textarea { padding:6px; height:auto; border:#979797 1px solid; border-radius:4px; color:#000 !important; font-size:14px; -webkit-box-sizing:border-box; -moz-box-sizing:border-box; box-sizing:border-box; }\n #_form_3_ textarea { resize:none; }\n #_form_3_ ._submit { -webkit-appearance:none; cursor:pointer; font-family:arial, sans-serif; font-size:14px; text-align:center; background:#080707 !important; border:0 !important; -moz-border-radius:4px !important; -webkit-border-radius:4px !important; border-radius:4px !important; color:#fff !important; padding:12px !important; }\n #_form_3_ ._close-icon { cursor:pointer; background-image:url('https://d226aj4ao1t61q.cloudfront.net/esfkyjh1u_forms-close-dark.png'); background-repeat:no-repeat; background-size:14.2px 14.2px; position:absolute; display:block; top:11px; right:9px; overflow:hidden; width:16.2px; height:16.2px; }\n #_form_3_ ._close-icon:before { position:relative; }\n #_form_3_ ._form-body { margin-bottom:30px; }\n #_form_3_ ._form-image-left { width:150px; float:left; }\n #_form_3_ ._form-content-right { margin-left:164px; }\n #_form_3_ ._form-branding { color:#fff; font-size:10px; clear:both; text-align:left; margin-top:30px; font-weight:100; }\n #_form_3_ ._form-branding ._logo { display:block; width:130px; height:14px; margin-top:6px; background-image:url('https://d226aj4ao1t61q.cloudfront.net/hh9ujqgv5_aclogo_li.png'); background-size:130px auto; background-repeat:no-repeat; }\n #_form_3_ .form-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0, 0, 0, 0); border:0; }\n #_form_3_ ._form-label,#_form_3_ ._form_element ._form-label { font-weight:bold; margin-bottom:5px; display:block; }\n #_form_3_._dark ._form-branding { color:#333; }\n #_form_3_._dark ._form-branding ._logo { background-image:url('https://d226aj4ao1t61q.cloudfront.net/jftq2c8s_aclogo_dk.png'); }\n #_form_3_ ._form_element { position:relative; margin-bottom:10px; font-size:0; max-width:100%; }\n #_form_3_ ._form_element * { font-size:14px; }\n #_form_3_ ._form_element._clear { clear:both; width:100%; float:none; }\n #_form_3_ ._form_element._clear:after { clear:left; }\n #_form_3_ ._form_element input[type=\"text\"],#_form_3_ ._form_element input[type=\"date\"],#_form_3_ ._form_element select,#_form_3_ ._form_element textarea:not(.g-recaptcha-response) { display:block; width:100%; -webkit-box-sizing:border-box; -moz-box-sizing:border-box; box-sizing:border-box; font-family:inherit; }\n #_form_3_ ._field-wrapper { position:relative; }\n #_form_3_ ._inline-style { float:left; }\n #_form_3_ ._inline-style input[type=\"text\"] { width:150px; }\n #_form_3_ ._inline-style:not(._clear) + ._inline-style:not(._clear) { margin-left:20px; }\n #_form_3_ ._form_element img._form-image { max-width:100%; }\n #_form_3_ ._form_element ._form-fieldset { border:0; padding:0.01em 0 0 0; margin:0; min-width:0; }\n #_form_3_ ._clear-element { clear:left; }\n #_form_3_ ._full_width { width:100%; }\n #_form_3_ ._form_full_field { display:block; width:100%; margin-bottom:10px; }\n #_form_3_ input[type=\"text\"]._has_error,#_form_3_ textarea._has_error { border:#f37c7b 1px solid; }\n #_form_3_ input[type=\"checkbox\"]._has_error { outline:#f37c7b 1px solid; }\n #_form_3_ ._error { display:block; position:absolute; font-size:14px; z-index:10000001; }\n #_form_3_ ._error._above { padding-bottom:4px; bottom:39px; right:0; }\n #_form_3_ ._error._below { padding-top:4px; top:100%; right:0; }\n #_form_3_ ._error._above ._error-arrow { bottom:0; right:15px; border-left:5px solid transparent; border-right:5px solid transparent; border-top:5px solid #f37c7b; }\n #_form_3_ ._error._below ._error-arrow { top:0; right:15px; border-left:5px solid transparent; border-right:5px solid transparent; border-bottom:5px solid #f37c7b; }\n #_form_3_ ._error-inner { padding:8px 12px; background-color:#f37c7b; font-size:14px; font-family:arial, sans-serif; color:#fff; text-align:center; text-decoration:none; -webkit-border-radius:4px; -moz-border-radius:4px; border-radius:4px; }\n #_form_3_ ._error-inner._form_error { margin-bottom:5px; text-align:left; }\n #_form_3_ ._button-wrapper ._error-inner._form_error { position:static; }\n #_form_3_ ._error-inner._no_arrow { margin-bottom:10px; }\n #_form_3_ ._error-arrow { position:absolute; width:0; height:0; }\n #_form_3_ ._error-html { margin-bottom:10px; }\n .pika-single { z-index:10000001 !important; }\n #_form_3_ input[type=\"text\"].datetime_date { width:69%; display:inline; }\n #_form_3_ select.datetime_time { width:29%; display:inline; height:32px; }\n #_form_3_ input[type=\"date\"].datetime_date { width:69%; display:inline-flex; }\n #_form_3_ input[type=\"time\"].datetime_time { width:29%; display:inline-flex; }\n @media all and (min-width:320px) and (max-width:667px) { ::-webkit-scrollbar { display:none; }\n #_form_3_ { margin:0; width:100%; min-width:100%; max-width:100%; box-sizing:border-box; }\n #_form_3_ * { -webkit-box-sizing:border-box; -moz-box-sizing:border-box; box-sizing:border-box; font-size:1em; }\n #_form_3_ ._form-content { margin:0; width:100%; }\n #_form_3_ ._form-inner { display:block; min-width:100%; }\n #_form_3_ ._form-title,#_form_3_ ._inline-style { margin-top:0; margin-right:0; margin-left:0; }\n #_form_3_ ._form-title { font-size:1.2em; }\n #_form_3_ ._form_element { margin:0 0 20px; padding:0; width:100%; }\n #_form_3_ ._form-element,#_form_3_ ._inline-style,#_form_3_ input[type=\"text\"],#_form_3_ label,#_form_3_ p,#_form_3_ textarea:not(.g-recaptcha-response) { float:none; display:block; width:100%; }\n #_form_3_ ._row._checkbox-radio label { display:inline; }\n #_form_3_ ._row,#_form_3_ p,#_form_3_ label { margin-bottom:0.7em; width:100%; }\n #_form_3_ ._row input[type=\"checkbox\"],#_form_3_ ._row input[type=\"radio\"] { margin:0 !important; vertical-align:middle !important; }\n #_form_3_ ._row input[type=\"checkbox\"] + span label { display:inline; }\n #_form_3_ ._row span label { margin:0 !important; width:initial !important; vertical-align:middle !important; }\n #_form_3_ ._form-image { max-width:100%; height:auto !important; }\n #_form_3_ input[type=\"text\"] { padding-left:10px; padding-right:10px; font-size:16px; line-height:1.3em; -webkit-appearance:none; }\n #_form_3_ input[type=\"radio\"],#_form_3_ input[type=\"checkbox\"] { display:inline-block; width:1.3em; height:1.3em; font-size:1em; margin:0 0.3em 0 0; vertical-align:baseline; }\n #_form_3_ button[type=\"submit\"] { padding:20px; font-size:1.5em; }\n #_form_3_ ._inline-style { margin:20px 0 0 !important; }\n }\n #_form_3_ { position:relative; text-align:left; margin:25px auto 0; padding:20px; -webkit-box-sizing:border-box; -moz-box-sizing:border-box; box-sizing:border-box; *zoom:1; background:#fff !important; border:0px solid #b0b0b0 !important; -moz-border-radius:0px !important; -webkit-border-radius:0px !important; border-radius:0px !important; color:#000 !important; }\n #_form_3_._inline-form,#_form_3_._inline-form ._form-content,#_form_3_._inline-form input,#_form_3_._inline-form ._submit { font-family:arial, helvetica, sans; }\n #_form_3_ ._form-title { font-size:22px; line-height:22px; font-weight:600; margin-bottom:0; }\n #_form_3_:before,#_form_3_:after { content:\" \"; display:table; }\n #_form_3_:after { clear:both; }\n #_form_3_._inline-style { width:auto; display:inline-block; }\n #_form_3_._inline-style input[type=\"text\"],#_form_3_._inline-style input[type=\"date\"] { padding:10px 12px; }\n #_form_3_._inline-style button._inline-style { position:relative; top:27px; }\n #_form_3_._inline-style p { margin:0; }\n #_form_3_._inline-style ._button-wrapper { position:relative; margin:27px 12.5px 0 20px; }\n #_form_3_ ._form-thank-you { position:relative; left:0; right:0; text-align:center; font-size:18px; }\n @media all and (min-width:320px) and (max-width:667px) { #_form_3_._inline-form._inline-style ._inline-style._button-wrapper { margin-top:20px !important; margin-left:0 !important; }\n }\n #_form_3_ .iti.iti--allow-dropdown.iti--separate-dial-code { width:100%; }\n #_form_3_ .iti input { width:100%; height:32px; border:#979797 1px solid; border-radius:4px; }\n #_form_3_ .iti--separate-dial-code .iti__selected-flag { background-color:#fff; border-radius:4px; }\n #_form_3_ .iti--separate-dial-code .iti__selected-flag:hover { background-color:rgba(0, 0, 0, 0.05); }\n #_form_3_ .iti__country-list { border-radius:4px; margin-top:4px; min-width:460px; }\n #_form_3_ .iti__country-list--dropup { margin-bottom:4px; }\n #_form_3_ .phone-error-hidden { display:none; }\n #_form_3_ .phone-error { color:#e40e49; }\n #_form_3_ .phone-input-error { border:1px solid #e40e49 !important; }\n</style>\n<link href=\"https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&family=Roboto&family=IBM+Plex+Sans:wght@400;600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"https://unpkg.com/intl-tel-input@17.0.18/build/css/intlTelInput.min.css\"/>\n    <div style=\"text-align: center;\">\n      <form method=\"POST\" action=\"https://fineusatrading.activehosted.com/proc.php\" id=\"_form_3_\" class=\"_form _form_3 _inline-form _inline-style _dark\" novalidate>\n        <input type=\"hidden\" name=\"u\" value=\"3\" />\n        <input type=\"hidden\" name=\"f\" value=\"3\" />\n        <input type=\"hidden\" name=\"s\" />\n        <input type=\"hidden\" name=\"c\" value=\"0\" />\n        <input type=\"hidden\" name=\"m\" value=\"0\" />\n        <input type=\"hidden\" name=\"act\" value=\"sub\" />\n        <input type=\"hidden\" name=\"v\" value=\"2\" />\n        <input type=\"hidden\" name=\"or\" value=\"f487f940611810d536270ca6bacbc823\" />\n        <div class=\"_form-content\">\n          <div class=\"_form_element _x05608123 _inline-style _clear\" >\n            <div class=\"_form-title\">\n              Subscribe &amp; Save 10%!\n            </div>\n          </div>\n          <div class=\"_form_element _x45884941 _inline-style _clear\" >\n            <div class=\"_html-code\">\n              <p>\n                And don't worry, we won't send you more emails than necessary to help you with your wellness journey.\n              </p>\n            </div>\n          </div>\n          <div class=\"_form_element _x42368711 _inline-style \" >\n            <label for=\"fullname\" class=\"_form-label\">\n              Full Name\n            </label>\n            <div class=\"_field-wrapper\">\n              <input type=\"text\" id=\"fullname\" name=\"fullname\" placeholder=\"Type your name\" />\n            </div>\n          </div>\n          <div class=\"_form_element _x31973436 _inline-style \" >\n            <label for=\"email\" class=\"_form-label\">\n              Email*\n            </label>\n            <div class=\"_field-wrapper\">\n              <input type=\"text\" id=\"email\" name=\"email\" placeholder=\"Type your email\" required/>\n            </div>\n          </div>\n          <div class=\"_button-wrapper _inline-style\">\n            <button id=\"_form_3_submit\" class=\"_submit\" type=\"submit\">\n              Submit\n            </button>\n          </div>\n          <div class=\"_clear-element\">\n          </div>\n        </div>\n        <div class=\"_form-thank-you\" style=\"display:none;\">\n        </div>\n      </form>\n    </div><script type=\"text/javascript\">\nwindow.cfields = [];\nwindow._show_thank_you = function(id, message, trackcmp_url, email) {\n  var form = document.getElementById('_form_' + id + '_'), thank_you = form.querySelector('._form-thank-you');\n  form.querySelector('._form-content').style.display = 'none';\n  thank_you.innerHTML = message;\n  thank_you.style.display = 'block';\n  const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;\n  var visitorObject = window[vgoAlias];\n  if (email && typeof visitorObject !== 'undefined') {\n    visitorObject('setEmail', email);\n    visitorObject('update');\n  } else if (typeof(trackcmp_url) != 'undefined' && trackcmp_url) {\n    // Site tracking URL to use after inline form submission.\n    _load_script(trackcmp_url);\n  }\n  if (typeof window._form_callback !== 'undefined') window._form_callback(id);\n};\nwindow._show_error = function(id, message, html) {\n  var form = document.getElementById('_form_' + id + '_'), err = document.createElement('div'), button = form.querySelector('button'), old_error = form.querySelector('._form_error');\n  if (old_error) old_error.parentNode.removeChild(old_error);\n  err.innerHTML = message;\n  err.className = '_error-inner _form_error _no_arrow';\n  var wrapper = document.createElement('div');\n  wrapper.className = '_form-inner';\n  wrapper.appendChild(err);\n  button.parentNode.insertBefore(wrapper, button);\n  document.querySelector('[id^=\"_form\"][id$=\"_submit\"]').disabled = false;\n  if (html) {\n    var div = document.createElement('div');\n    div.className = '_error-html';\n    div.innerHTML = html;\n    err.appendChild(div);\n  }\n};\nwindow._load_script = function(url, callback) {\n  var head = document.querySelector('head'), script = document.createElement('script'), r = false;\n  script.type = 'text/javascript';\n  script.charset = 'utf-8';\n  script.src = url;\n  if (callback) {\n    script.onload = script.onreadystatechange = function() {\n      if (!r && (!this.readyState || this.readyState == 'complete')) {\n        r = true;\n        callback();\n      }\n    };\n  }\n  head.appendChild(script);\n};\n(function() {\n  if (window.location.search.search(\"excludeform\") !== -1) return false;\n  var getCookie = function(name) {\n    var match = document.cookie.match(new RegExp('(^|; )' + name + '=([^;]+)'));\n    return match ? match[2] : null;\n  }\n  var setCookie = function(name, value) {\n    var now = new Date();\n    var time = now.getTime();\n    var expireTime = time + 1000 * 60 * 60 * 24 * 365;\n    now.setTime(expireTime);\n    document.cookie = name + '=' + value + '; expires=' + now + ';path=/; Secure; SameSite=Lax;';// cannot be HttpOnly\n  }\n      var addEvent = function(element, event, func) {\n    if (element.addEventListener) {\n      element.addEventListener(event, func);\n    } else {\n      var oldFunc = element['on' + event];\n      element['on' + event] = function() {\n        oldFunc.apply(this, arguments);\n        func.apply(this, arguments);\n      };\n    }\n  }\n  var _removed = false;\n  var form_to_submit = document.getElementById('_form_3_');\n  var allInputs = form_to_submit.querySelectorAll('input, select, textarea'), tooltips = [], submitted = false;\n\n  var getUrlParam = function(name) {\n    var params = new URLSearchParams(window.location.search);\n    return params.get(name) || false;\n  };\n\n  for (var i = 0; i < allInputs.length; i++) {\n    var regexStr = \"field\\\\[(\\\\d+)\\\\]\";\n    var results = new RegExp(regexStr).exec(allInputs[i].name);\n    if (results != undefined) {\n      allInputs[i].dataset.name = window.cfields[results[1]];\n    } else {\n      allInputs[i].dataset.name = allInputs[i].name;\n    }\n    var fieldVal = getUrlParam(allInputs[i].dataset.name);\n\n    if (fieldVal) {\n      if (allInputs[i].dataset.autofill === \"false\") {\n        continue;\n      }\n      if (allInputs[i].type == \"radio\" || allInputs[i].type == \"checkbox\") {\n        if (allInputs[i].value == fieldVal) {\n          allInputs[i].checked = true;\n        }\n      } else {\n        allInputs[i].value = fieldVal;\n      }\n    }\n  }\n\n  var remove_tooltips = function() {\n    for (var i = 0; i < tooltips.length; i++) {\n      tooltips[i].tip.parentNode.removeChild(tooltips[i].tip);\n    }\n    tooltips = [];\n  };\n  var remove_tooltip = function(elem) {\n    for (var i = 0; i < tooltips.length; i++) {\n      if (tooltips[i].elem === elem) {\n        tooltips[i].tip.parentNode.removeChild(tooltips[i].tip);\n        tooltips.splice(i, 1);\n        return;\n      }\n    }\n  };\n  var create_tooltip = function(elem, text) {\n    var tooltip = document.createElement('div'), arrow = document.createElement('div'), inner = document.createElement('div'), new_tooltip = {};\n    if (elem.type != 'radio' && elem.type != 'checkbox') {\n      tooltip.className = '_error';\n      arrow.className = '_error-arrow';\n      inner.className = '_error-inner';\n      inner.innerHTML = text;\n      tooltip.appendChild(arrow);\n      tooltip.appendChild(inner);\n      elem.parentNode.appendChild(tooltip);\n    } else {\n      tooltip.className = '_error-inner _no_arrow';\n      tooltip.innerHTML = text;\n      elem.parentNode.insertBefore(tooltip, elem);\n      new_tooltip.no_arrow = true;\n    }\n    new_tooltip.tip = tooltip;\n    new_tooltip.elem = elem;\n    tooltips.push(new_tooltip);\n    return new_tooltip;\n  };\n  var resize_tooltip = function(tooltip) {\n    var rect = tooltip.elem.getBoundingClientRect();\n    var doc = document.documentElement, scrollPosition = rect.top - ((window.pageYOffset || doc.scrollTop)  - (doc.clientTop || 0));\n    if (scrollPosition < 40) {\n      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _below';\n    } else {\n      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _above';\n    }\n  };\n  var resize_tooltips = function() {\n    if (_removed) return;\n    for (var i = 0; i < tooltips.length; i++) {\n      if (!tooltips[i].no_arrow) resize_tooltip(tooltips[i]);\n    }\n  };\n  var validate_field = function(elem, remove) {\n    var tooltip = null, value = elem.value, no_error = true;\n    remove ? remove_tooltip(elem) : false;\n    if (elem.type != 'checkbox') elem.className = elem.className.replace(/ ?_has_error ?/g, '');\n    if (elem.getAttribute('required') !== null) {\n      if (elem.type == 'radio' || (elem.type == 'checkbox' && /any/.test(elem.className))) {\n        var elems = form_to_submit.elements[elem.name];\n        if (!(elems instanceof NodeList || elems instanceof HTMLCollection) || elems.length <= 1) {\n          no_error = elem.checked;\n        }\n        else {\n          no_error = false;\n          for (var i = 0; i < elems.length; i++) {\n            if (elems[i].checked) no_error = true;\n          }\n        }\n        if (!no_error) {\n          tooltip = create_tooltip(elem, \"Please select an option.\");\n        }\n      } else if (elem.type =='checkbox') {\n        var elems = form_to_submit.elements[elem.name], found = false, err = [];\n        no_error = true;\n        for (var i = 0; i < elems.length; i++) {\n          if (elems[i].getAttribute('required') === null) continue;\n          if (!found && elems[i] !== elem) return true;\n          found = true;\n          elems[i].className = elems[i].className.replace(/ ?_has_error ?/g, '');\n          if (!elems[i].checked) {\n            no_error = false;\n            elems[i].className = elems[i].className + ' _has_error';\n            err.push(\"Checking %s is required\".replace(\"%s\", elems[i].value));\n          }\n        }\n        if (!no_error) {\n          tooltip = create_tooltip(elem, err.join('<br/>'));\n        }\n      } else if (elem.tagName == 'SELECT') {\n        var selected = true;\n        if (elem.multiple) {\n          selected = false;\n          for (var i = 0; i < elem.options.length; i++) {\n            if (elem.options[i].selected) {\n              selected = true;\n              break;\n            }\n          }\n        } else {\n          for (var i = 0; i < elem.options.length; i++) {\n            if (elem.options[i].selected && (!elem.options[i].value || (elem.options[i].value.match(/\\n/g)))) {\n              selected = false;\n            }\n          }\n        }\n        if (!selected) {\n          elem.className = elem.className + ' _has_error';\n          no_error = false;\n          tooltip = create_tooltip(elem, \"Please select an option.\");\n        }\n      } else if (value === undefined || value === null || value === '') {\n        elem.className = elem.className + ' _has_error';\n        no_error = false;\n        tooltip = create_tooltip(elem, \"This field is required.\");\n      }\n    }\n    if (no_error && (elem.id == 'field[]' || elem.id == 'ca[11][v]')) {\n      if (elem.className.includes('phone-input-error')) {\n        elem.className = elem.className + ' _has_error';\n        no_error = false;\n      }\n    }\n    if (no_error && elem.name == 'email') {\n      if (!value.match(/^[\\+_a-z0-9-'&=]+(\\.[\\+_a-z0-9-']+)*@[a-z0-9-]+(\\.[a-z0-9-]+)*(\\.[a-z]{2,})$/i)) {\n        elem.className = elem.className + ' _has_error';\n        no_error = false;\n        tooltip = create_tooltip(elem, \"Enter a valid email address.\");\n      }\n    }\n    if (no_error && /date_field/.test(elem.className)) {\n      if (!value.match(/^\\d\\d\\d\\d-\\d\\d-\\d\\d$/)) {\n        elem.className = elem.className + ' _has_error';\n        no_error = false;\n        tooltip = create_tooltip(elem, \"Enter a valid date.\");\n      }\n    }\n    tooltip ? resize_tooltip(tooltip) : false;\n    return no_error;\n  };\n  var needs_validate = function(el) {\n        if(el.getAttribute('required') !== null){\n            return true\n        }\n        if(el.name === 'email' && el.value !== \"\"){\n            return true\n        }\n\n    if((el.id == 'field[]' || el.id == 'ca[11][v]') && el.className.includes('phone-input-error')){\n            return true\n        }\n\n        return false\n  };\n  var validate_form = function(e) {\n    var err = form_to_submit.querySelector('._form_error'), no_error = true;\n    if (!submitted) {\n      submitted = true;\n      for (var i = 0, len = allInputs.length; i < len; i++) {\n        var input = allInputs[i];\n        if (needs_validate(input)) {\n          if (input.type == 'tel') {\n            addEvent(input, 'blur', function() {\n              this.value = this.value.trim();\n              validate_field(this, true);\n            });\n          }\n          if (input.type == 'text' || input.type == 'number' || input.type == 'time') {\n            addEvent(input, 'blur', function() {\n              this.value = this.value.trim();\n              validate_field(this, true);\n            });\n            addEvent(input, 'input', function() {\n              validate_field(this, true);\n            });\n          } else if (input.type == 'radio' || input.type == 'checkbox') {\n            (function(el) {\n              var radios = form_to_submit.elements[el.name];\n              for (var i = 0; i < radios.length; i++) {\n                addEvent(radios[i], 'click', function() {\n                  validate_field(el, true);\n                });\n              }\n            })(input);\n          } else if (input.tagName == 'SELECT') {\n            addEvent(input, 'change', function() {\n              validate_field(this, true);\n            });\n          } else if (input.type == 'textarea'){\n            addEvent(input, 'input', function() {\n              validate_field(this, true);\n            });\n          }\n        }\n      }\n    }\n    remove_tooltips();\n    for (var i = 0, len = allInputs.length; i < len; i++) {\n      var elem = allInputs[i];\n      if (needs_validate(elem)) {\n        if (elem.tagName.toLowerCase() !== \"select\") {\n          elem.value = elem.value.trim();\n        }\n        validate_field(elem) ? true : no_error = false;\n      }\n    }\n    if (!no_error && e) {\n      e.preventDefault();\n    }\n    resize_tooltips();\n    return no_error;\n  };\n  addEvent(window, 'resize', resize_tooltips);\n  addEvent(window, 'scroll', resize_tooltips);\n\n  var hidePhoneInputError = function(inputId) {\n    var errorMessage =  document.getElementById(\"error-msg-\" + inputId);\n    var input = document.getElementById(inputId);\n    errorMessage.classList.remove(\"phone-error\");\n    errorMessage.classList.add(\"phone-error-hidden\");\n    input.classList.remove(\"phone-input-error\");\n  };\n\n  var initializePhoneInput = function(input, defaultCountry) {\n    return window.intlTelInput(input, {\n      utilsScript: \"https://unpkg.com/intl-tel-input@17.0.18/build/js/utils.js\",\n      autoHideDialCode: false,\n      separateDialCode: true,\n      initialCountry: defaultCountry,\n      preferredCountries: []\n    });\n  }\n\n  var setPhoneInputEventListeners = function(inputId, input, iti) {\n    input.addEventListener('blur', function() {\n      var errorMessage = document.getElementById(\"error-msg-\" + inputId);\n      if (input.value.trim()) {\n        if (iti.isValidNumber()) {\n          iti.setNumber(iti.getNumber());\n          if (errorMessage.classList.contains(\"phone-error\")){\n            hidePhoneInputError(inputId);\n          }\n        } else {\n          showPhoneInputError(inputId)\n        }\n      } else {\n        if (errorMessage.classList.contains(\"phone-error\")){\n          hidePhoneInputError(inputId);\n        }\n      }\n    });\n\n    input.addEventListener(\"countrychange\", function() {\n      iti.setNumber('');\n    });\n\n    input.addEventListener(\"keydown\", function(e) {\n        var charCode = (e.which) ? e.which : e.keyCode;\n        if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 8) {\n               e.preventDefault();\n      }\n     });\n  };\n\n  var showPhoneInputError = function(inputId) {\n    var errorMessage =  document.getElementById(\"error-msg-\" + inputId);\n    var input = document.getElementById(inputId);\n    errorMessage.classList.add(\"phone-error\");\n    errorMessage.classList.remove(\"phone-error-hidden\");\n    input.classList.add(\"phone-input-error\");\n  };\n\n\n    var _form_serialize = function(form){if(!form||form.nodeName!==\"FORM\"){return }var i,j,q=[];for(i=0;i<form.elements.length;i++){if(form.elements[i].name===\"\"){continue}switch(form.elements[i].nodeName){case\"INPUT\":switch(form.elements[i].type){case\"tel\":q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].previousSibling.querySelector('div.iti__selected-dial-code').innerText)+encodeURIComponent(\" \")+encodeURIComponent(form.elements[i].value));break;case\"text\":case\"number\":case\"date\":case\"time\":case\"hidden\":case\"password\":case\"button\":case\"reset\":case\"submit\":q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].value));break;case\"checkbox\":case\"radio\":if(form.elements[i].checked){q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].value))}break;case\"file\":break}break;case\"TEXTAREA\":q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].value));break;case\"SELECT\":switch(form.elements[i].type){case\"select-one\":q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].value));break;case\"select-multiple\":for(j=0;j<form.elements[i].options.length;j++){if(form.elements[i].options[j].selected){q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].options[j].value))}}break}break;case\"BUTTON\":switch(form.elements[i].type){case\"reset\":case\"submit\":case\"button\":q.push(form.elements[i].name+\"=\"+encodeURIComponent(form.elements[i].value));break}break}}return q.join(\"&\")};\n  var form_submit = function(e) {\n    e.preventDefault();\n    if (validate_form()) {\n      // use this trick to get the submit button & disable it using plain javascript\n      document.querySelector('#_form_3_submit').disabled = true;\n            var serialized = _form_serialize(document.getElementById('_form_3_')).replace(/%0A/g, '\\\\n');\n      var err = form_to_submit.querySelector('._form_error');\n      err ? err.parentNode.removeChild(err) : false;\n      _load_script('https://fineusatrading.activehosted.com/proc.php?' + serialized + '&jsonp=true');\n    }\n    return false;\n  };\n  addEvent(form_to_submit, 'submit', form_submit);\n})();\n\n</script>"
+      }
+    },
+    "16644752884958a718": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "Learn",
+        "blog": "blog",
+        "post_limit": 6,
+        "show_view_all": true,
+        "blog_show_author": false,
+        "blog_show_date": true,
+        "layout": "carousel",
+        "blog_first_post_big": false,
+        "alternate_bg_color": true,
+        "height": "full",
+        "height_desktop": 700,
+        "height_mobile": 400,
+        "full_width": true,
+        "overlay_style_tint": true,
+        "autoplay": true,
+        "autoplay_speed": 4,
+        "slide_transition": "slide"
+      }
+    },
+    "16644751892a7f577a": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Favorites",
+        "collection": "best-sellers",
+        "layout": "rows",
+        "show_vendor": false,
+        "grid": 3,
+        "rows": 2,
+        "grid_mobile": "2",
+        "hide_swatches": false,
+        "alternate_bg_color": false,
+        "show_view_all": true
+      }
+    },
+    "16644754027151c995": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "FEELING FINE IS EASY",
+        "title": "Beauty & Wellness\nMade Easy",
+        "title_size": 48,
+        "heading_h1": false,
+        "text": "<p>Call us 888-388-8785</p><p>Visit us <a href=\"http://www.fineusatrading.com\" target=\"_blank\" title=\"http://www.fineusatrading.com\"><strong>www.fineusatrading.com</strong></a></p><p><strong>Social @fineusawellness</strong></p><p><a href=\"https://www.amazon.com/stores/page/DB066381-5BF9-4A7D-8F89-50485CF7B893\" target=\"_blank\" title=\"Fine USA Amazon Store\"><strong>Amazon Store</strong></a></p>",
+        "image_width": 120,
+        "button_label": "SHOP NOW",
+        "button_link": "shopify://collections/all",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": true,
+        "full_width": false,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "14c6aa05-7a08-4bfe-9e4c-bbd2b95d932b",
+    "1664475244d1c0b2ef",
+    "27aba50f-9eb0-4b14-9df9-05cea6d75376",
+    "16644752884958a718",
+    "16644751892a7f577a",
+    "16644754027151c995"
+  ]
+}

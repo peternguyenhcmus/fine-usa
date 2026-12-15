@@ -1,0 +1,95 @@
+/* by hao.nguyen@fineusa.com */
+ .best-sellers {
+     background: var(--section-bg);
+}
+ .best-sellers__container {
+     max-width: 1200px;
+     padding: var(--section-padding-top) var(--section-padding-right) var(--section-padding-bottom) var(--section-padding-left);
+     margin: var(--section-margin-top) auto var(--section-margin-bottom) auto;
+}
+/* Header */
+ .best-sellers__header {
+     display: flex;
+     align-items: flex-end;
+     justify-content: space-between;
+     margin-bottom: 32px;
+}
+ .best-sellers__subheading {
+     color: var(--subheading-color);
+     font-size: var(--subheading-size);
+     font-weight: 600;
+     letter-spacing: 0.16em;
+     margin-bottom: 10px;
+}
+ .best-sellers__title {
+     color: var(--heading-color);
+     font-size: var(--heading-size);
+     margin: 0;
+     text-align: left !important;
+}
+/* View all */
+ .best-sellers__button {
+     display: inline-flex;
+     align-items: center;
+     gap: 5px;
+     color: var(--button-color);
+     font-size: var(--button-size);
+     font-weight: 600;
+     text-decoration: none;
+}
+ .best-sellers__button-arrow {
+     font-size: var(--button-size);
+}
+/* Product list */
+ .best-sellers__products {
+    display: grid;
+    grid-template-columns: repeat(var(--columns-desktop, 4), minmax(0, 1fr));
+    gap: var(--products-gap, 20px);
+}
+/* MOBILE */
+ @media screen and (max-width: 767px) {
+     .best-sellers__container {
+         padding: var(--section-padding-top-mb) var(--section-padding-right-mb) var(--section-padding-bottom-mb) var(--section-padding-left-mb);
+         margin: var(--section-margin-top-mb) var(--section-margin-right-mb) var(--section-margin-bottom-mb) var(--section-margin-left-mb);
+    }
+     .best-sellers__header {
+         align-items: flex-start;
+         flex-direction: column;
+         gap: 25px;
+         text-align: left;
+    }
+     .best-sellers__title {
+         font-size: var(--heading-size-mb);
+    }
+     .best-sellers__button {
+         font-size: var(--button-size-mb) 
+    }
+     .best-sellers__subheading {
+         font-size: var(--subheading-size-mb) 
+    }
+    /* products - horizontal scroll */
+     .best-sellers__products {
+         display: flex;
+         flex-wrap: nowrap;
+         gap: 16px;
+         overflow-x: auto;
+         scroll-snap-type: x mandatory;
+         -webkit-overflow-scrolling: touch;
+         scrollbar-width: auto;
+    }
+    /* product card */
+     .best-sellers__products .product-card {
+         flex: 0 0 75%;
+         scroll-snap-align: start;
+    }
+    /* scrollbar */
+     .best-sellers__products::-webkit-scrollbar {
+         display: block;
+         height: 4px;
+    }
+     .best-sellers__products::-webkit-scrollbar-thumb {
+         background: #ccc;
+         border-radius: 0;
+    }
+}
+ 

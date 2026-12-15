@@ -1,0 +1,126 @@
+
+/* by hao.nguyen@fineusa.com */
+
+/* DESKTOP */
+.custom-column-grid {
+  background: var(--grid-bg);
+  border-bottom: 1px solid var(--grid-border-color);
+}
+
+.custom-column-grid__container {
+  display: grid;
+  grid-template-columns: repeat(
+    var(--grid-columns),
+    minmax(0, 1fr)
+  );
+
+  gap: var(--grid-gap);
+
+  width: 100%;
+  max-width: var(--grid-max-width);
+  margin: 0 auto;
+
+  padding:
+    var(--grid-padding-top)
+    var(--grid-padding-horizontal)
+    var(--grid-padding-bottom);
+}
+
+.custom-column-grid__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.custom-column-grid__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  flex: 0 0 20px;
+}
+
+.custom-column-grid__icon img,
+.custom-column-grid__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.custom-column-grid__icon img {
+  object-fit: contain;
+}
+
+.custom-column-grid__icon svg {
+  width: 28px;
+  height: 28px;
+  fill: var(--icon-color);
+}
+
+.custom-column-grid__icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.custom-column-grid__content {
+  min-width: 0;
+}
+
+.custom-column-grid__title {
+  color: var(--title-color);
+  font-size: var(--title-size);
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.custom-column-grid__subtitle {
+  color: var(--subtitle-color);
+  font-size: var(--subtitle-size);
+  margin-top: 2px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 749px) {
+  .custom-column-grid__container {
+    grid-template-columns: repeat(
+      var(--grid-columns-mobile),
+      minmax(0, 1fr)
+    );
+
+    padding:
+      var(--grid-padding-top-mobile)
+      var(--grid-padding-horizontal-mobile)
+      var(--grid-padding-bottom-mobile);
+  }
+
+  .custom-column-grid__item {
+    gap: 10px;
+    align-items: start;
+  }
+
+  .custom-column-grid__icon, .custom-column-grid__icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .custom-column-grid__title {
+    font-size: var(--title-size-mobile);
+    line-height: 1.3;
+  }
+
+  .custom-column-grid__subtitle {
+    font-size: var(--subtitle-size-mobile);
+    line-height: 1.3;
+    margin-top: 5px;
+  }
+
+}

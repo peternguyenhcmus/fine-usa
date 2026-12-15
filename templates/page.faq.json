@@ -1,0 +1,207 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "8ee888e9-9f39-421d-b69f-131c2a195413": {
+      "type": "custom-liquid",
+      "settings": {
+        "no_margins": true,
+        "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
+      }
+    },
+    "1633684260f2d526f0": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/fine_usa_faqs_for_great_customer_experience.jpg",
+        "height": "fixed",
+        "height_desktop": 550,
+        "height_mobile": 400,
+        "subheading": "YOU'VE GOT QUESTIONS.  WE'VE GOT ANSWERS",
+        "title": "FAQs",
+        "title_size": 60,
+        "heading_h1": true,
+        "text": "",
+        "enlarge_text": false,
+        "button_label": "",
+        "image_link": "",
+        "overlay_position": "position--hcenter position--vcenter",
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style_tint": true
+      }
+    },
+    "main": {
+      "type": "main-faq",
+      "settings": {
+        "show_title": false,
+        "show_content": false,
+        "text_alignment": "left",
+        "show_search": true,
+        "show_sidebar": false,
+        "sidebar_title": "Quick links"
+      }
+    },
+    "16336816691fb51b7b": {
+      "type": "accordions",
+      "blocks": {
+        "375278d9-5286-4116-b264-7df4e434cb68": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Why buy from FINE USA? I've never heard of you.",
+            "text": "<p>We know the supplement industry is oversaturated with low quality products and can be overwhelming.</p><p>Even though we are not well known in the US, <strong>we have won numerous awards</strong> in Japan, China and Thailand as being some of the best health and beauty products available.</p><p>We have been doing all of our manufacturing and research in house for<strong> over 40 years </strong>and only use the best ingredients possible.</p>",
+            "open": false
+          }
+        },
+        "49d60846-2037-4758-95fc-90fe5c4433e8": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "What's inside your products?",
+            "text": "<p>We promise you quality, consistency, and integrity in our products as it is our pleasure to help you live a healthy and fulfilling life.</p><p>FINE holds the highest nutraceutical, food, and cosmetic production certifications: ISO9001, GMP, and Organic JAS.</p><p>Wherever possible, our products are<strong> certified organic or non-gmo</strong>, and where it is not, we apply the highest standards in producing or obtaining <strong>quality pure ingredients</strong>. Passing certification is only the beginning qualification of the standards we require for ourselves. We are constantly testing for molds, pesticides, and toxic impurities, and formulating products that are considered by our clientele as among the finest foods and supplements available <strong>in the world.</strong></p>",
+            "open": false
+          }
+        },
+        "528d37d7-5976-4907-99ec-fc2c7c1c3bd6": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Do your products really work?",
+            "text": "<p><strong>Yes!</strong> With over 40 years of research we have fine tuned our products to ensure they are consistenly show results. Just read our reviews!</p>",
+            "open": false
+          }
+        },
+        "75502d94-7dab-4e73-bf5c-63037135cff0": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Why are some products so expensive?",
+            "text": "<p>We understand that there are seemingly more affordable products - that don't end up producing results and are a waste of money.  Our products are made for quality and results that are well worth the investment in your health.</p>",
+            "open": false
+          }
+        },
+        "16336816691fb51b7b-0": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Is your product made in Japan?",
+            "text": "<p>Yes, all of our products are made in Japan then imported to our  warehouse in Los Angeles, CA.</p>",
+            "open": false
+          }
+        },
+        "16336816691fb51b7b-2": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Do you manufacture in Japan or US?",
+            "text": "<p>We manufacture all of our products in our own facility in Osaka, Japan.</p>",
+            "open": false
+          }
+        },
+        "16336816691fb51b7b-1": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "What kind of sugar do you use for your products?",
+            "text": "<p>We use Stevia when needed but most products are sugar free. Please check ingredients if you are sensitive to sweeteners.</p>",
+            "open": false
+          }
+        },
+        "b87ff5e8-a1da-4d2b-a5c5-38acbbc3a876": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "What type of Collagen is used for your Hyaluron & Collagen?",
+            "text": "<p>We use responsibly sourced, non-gmo marine collagen because it is easier for you to digest and absorb then bovine collagen.</p>",
+            "open": false
+          }
+        },
+        "51e0a5f2-022c-4c5d-afea-93b134d39de0": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Do you ship internationally?",
+            "text": "<p>Yes we do! International shipping rates may apply.  Please double check your address when ordering.</p>",
+            "open": false
+          }
+        },
+        "3eea7c2d-8a3c-4996-bd25-a4078bd1f30c": {
+          "type": "accordion",
+          "settings": {
+            "icon": "none",
+            "title": "Do you have wholesale prices?",
+            "text": "<p>Yes, click on the Wholesale link at the footer of our website and fill out the application.</p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "375278d9-5286-4116-b264-7df4e434cb68",
+        "49d60846-2037-4758-95fc-90fe5c4433e8",
+        "528d37d7-5976-4907-99ec-fc2c7c1c3bd6",
+        "75502d94-7dab-4e73-bf5c-63037135cff0",
+        "16336816691fb51b7b-0",
+        "16336816691fb51b7b-2",
+        "16336816691fb51b7b-1",
+        "b87ff5e8-a1da-4d2b-a5c5-38acbbc3a876",
+        "51e0a5f2-022c-4c5d-afea-93b134d39de0",
+        "3eea7c2d-8a3c-4996-bd25-a4078bd1f30c"
+      ],
+      "settings": {
+        "title": "Frequently asked questions",
+        "alternate_bg_color": false,
+        "view_all_page": ""
+      }
+    },
+    "1664476255a7010c63": {
+      "type": "collection-list",
+      "blocks": {
+        "16644762557b62efaf-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "energy-focus"
+          }
+        },
+        "16644762557b62efaf-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "vegan"
+          }
+        },
+        "16644762557b62efaf-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "wellness"
+          }
+        }
+      },
+      "block_order": [
+        "16644762557b62efaf-0",
+        "16644762557b62efaf-1",
+        "16644762557b62efaf-2"
+      ],
+      "settings": {
+        "title": "Shop by Need",
+        "layout": "rows",
+        "grid": 3,
+        "grid_mobile": "2",
+        "show_view_all": true,
+        "alternate_bg_color": false
+      }
+    }
+  },
+  "order": [
+    "8ee888e9-9f39-421d-b69f-131c2a195413",
+    "1633684260f2d526f0",
+    "main",
+    "16336816691fb51b7b",
+    "1664476255a7010c63"
+  ]
+}

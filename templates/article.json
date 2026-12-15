@@ -1,0 +1,80 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "settings": {
+        "featured_image": "wide",
+        "blog_show_author": false,
+        "blog_show_date": true,
+        "blog_show_social": true
+      }
+    },
+    "166431583136a5e254": {
+      "type": "apps",
+      "settings": {
+        "skip_container": false
+      }
+    },
+    "16642301754bd7bd80": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "title": "Blog posts",
+        "blog": "blog",
+        "post_limit": 3,
+        "show_view_all": true,
+        "blog_show_author": false,
+        "blog_show_date": false,
+        "layout": "carousel",
+        "blog_first_post_big": false,
+        "alternate_bg_color": false,
+        "height": "full",
+        "height_desktop": 700,
+        "height_mobile": 500,
+        "full_width": true,
+        "overlay_style_tint": true,
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "slide_transition": "slide"
+      }
+    },
+    "1670451127ea292b4e": {
+      "type": "apps",
+      "settings": {
+        "skip_container": false
+      }
+    },
+    "1664315800ec0e2c4e": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Best Sellers",
+        "collection": "best-sellers",
+        "layout": "carousel",
+        "show_vendor": false,
+        "grid": 3,
+        "rows": 2,
+        "grid_mobile": "2",
+        "hide_swatches": false,
+        "alternate_bg_color": false,
+        "show_view_all": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "166431583136a5e254",
+    "16642301754bd7bd80",
+    "1670451127ea292b4e",
+    "1664315800ec0e2c4e"
+  ]
+}

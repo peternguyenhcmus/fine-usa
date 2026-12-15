@@ -1,0 +1,522 @@
+/* =========================================
+   CORP SITE - QUALITY & FACILITIES
+========================================= */
+
+.corp-site-quality {
+  background: var(--csq-bg-color, #ffffff);
+  color: var(--csq-text);
+}
+
+.corp-site-quality__container {
+  max-width: var(--csq-container-width, 1160px);
+  margin: 0 auto;
+  padding: var(--csq-padding-top, 112px) var(--csq-padding-x, 32px)
+    var(--csq-padding-bottom, 112px);
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.corp-site-quality__intro {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+/* Intro Label / Eyebrow */
+
+.corp-site-quality__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--csq-intro-label-size, 11px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #232584;
+}
+
+.corp-site-quality__eyebrow-line {
+  display: inline-block;
+  width: 32px;
+  height: 1px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+/* H2 Heading */
+
+.corp-site-quality__heading {
+  color: var(--csq-heading);
+  font-size: var(--csq-heading-size);
+  line-height: 1.2;
+  font-weight: 600;
+  text-align: left !important;
+}
+
+/* Intro Description */
+
+.corp-site-quality__description {
+  font-size: var(--csq-description-size, 16px);
+  line-height: 1.75;
+  font-weight: 500;
+  margin: 0;
+  color: #5c5957;
+}
+
+.corp-site-quality__description p {
+  margin: 0;
+}
+
+/* =========================================
+   BANNER
+========================================= */
+
+.manufacturing-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  min-height: var(--csq-banner-height-desktop);
+  display: flex;
+  align-items: flex-end;
+  color: var(--csq-banner-text-color);
+  margin-bottom: 25px;
+}
+
+.manufacturing-banner .manufacturing-banner__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.manufacturing-banner .manufacturing-banner__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--csq-banner-image-position);
+  display: block;
+}
+
+
+.manufacturing-banner .manufacturing-banner__container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.manufacturing-banner .manufacturing-banner__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.manufacturing-banner .manufacturing-banner__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.manufacturing-banner .manufacturing-banner__left {
+  max-width: 75%;
+}
+
+.manufacturing-banner .manufacturing-banner__heading {
+  font-size: var(--csq-banner-heading-size);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--csq-banner-text-color);
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+.manufacturing-banner .manufacturing-banner__description {
+  margin: 0;
+  font-size: var(--csq-banner-description-size);
+  line-height: 1.6;
+  color: var(--csq-banner-text-color);
+}
+
+.manufacturing-banner .manufacturing-banner__certification {
+  flex-shrink: 0;
+  text-align: right;
+  font-size: var(--csq-banner-certification-size);
+  line-height: 1.5;
+  color: var(--csq-banner-text-color);
+}
+
+/* =========================================
+   INSIDE FINE
+========================================= */
+
+.corp-site-quality-fine__intro {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+  margin-top: 50px;
+  margin-bottom: 25px;
+}
+
+.corp-site-quality-fine__left {
+  width: 60%
+}
+
+.corp-site-quality__fine-heading {
+  color: var(--csq-heading);
+  font-size: 28px;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.corp-site-quality-fine__right {
+  width: 40%;
+}
+
+.corp-site-quality__fine-description {
+  color: #5c5957;
+  font-size: var(--csq-description-size);
+  line-height: 1.75;
+  font-weight: 500;
+}
+
+.corp-site-quality__fine-description p {
+  margin: 0;
+}
+
+.corp-site-quality__gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 200px));
+  gap: var(--gallery-gap);
+}
+
+.corp-site-quality__gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--gallery-radius);
+}
+
+.corp-site-quality__gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.corp-site-quality__gallery-tag {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 8px 20px;
+  background: #fff;
+  color: #232584;
+  border-radius: 50px;
+  font-size: var(--gallery-tag-size);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+
+/* Gallery layout */
+.corp-site-quality__gallery-item:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.corp-site-quality__gallery-item:nth-child(2) {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.corp-site-quality__gallery-item:nth-child(3) {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.corp-site-quality__gallery-item:nth-child(4) {
+  grid-column: 4;
+  grid-row: 1;
+}
+
+.corp-site-quality__gallery-item:nth-child(5) {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.corp-site-quality__gallery-item:nth-child(6) {
+  grid-column: 3 / 5;
+  grid-row: 2;
+}
+
+/* =========================================
+   FACILITIES GRID
+========================================= */
+
+.corp-site-quality__facilities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Facility Card */
+
+.corp-site-quality__facility-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  background: var(--csq-card-bg, #f8f8f8);
+  border: 1px solid var(--csq-card-border, #e6e6e6);
+  border-radius: var(--csq-card-radius, 8px);
+  min-width: 0;
+}
+
+/* Facility Label */
+
+.corp-site-quality__facility-label {
+  font-size: var(--csq-facility-label-size, 11px);
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #232584;
+  margin: 0;
+}
+
+/* Facility H3 */
+
+.corp-site-quality__facility-heading {
+  font-size: var(--csq-card-heading-size);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #1a1918;
+  text-align: left !important;
+}
+
+/* Facility Description */
+
+.corp-site-quality__facility-description {
+  font-size: var(--csq-card-description-size, 16px);
+  line-height: 1.6;
+  font-weight: 500;
+  margin: 0;
+  color: var(--csq-description-color, #555555);
+  flex: 1;
+}
+
+/* Facility Location */
+
+.corp-site-quality__facility-location {
+  padding-top: 14px;
+  margin-top: auto;
+  border-top: 1px dashed #cfcdcb;
+  font-size: var(--csq-card-location-size, 16px);
+  line-height: 1.6;
+  color: #807d7b;
+  font-weight: 500;
+}
+
+/* =========================================
+   CERTIFICATIONS
+========================================= */
+
+.corp-site-quality__certifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+/* Certification Item */
+
+.corp-site-quality__certification {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px 6px 6px;
+  border: 1px solid #cfcdcb;
+  border-radius: 999px;
+  background: #ffffff;
+  min-width: 0;
+}
+
+/* Certification Icon */
+
+.corp-site-quality__certification-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border-radius: 50%;
+  background: #eef0ff;
+  color: #232584;
+  font-size: 11px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+/* Certification Text */
+
+.corp-site-quality__certification-text {
+  font-size: var(--csq-certification-description-size, 16px);
+  line-height: 1.5;
+  font-weight: 500;
+  color: #403d3c;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media screen and (max-width: 989px) {
+  .corp-site-quality__container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .corp-site-quality__facilities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .corp-site-quality__gallery {
+    grid-template-rows: repeat(2, minmax(0, 250px));
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media screen and (max-width: 767px) {
+  .corp-site-quality__container {
+    padding: var(--csq-mobile-padding-top, 50px) 20px
+      var(--csq-mobile-padding-bottom, 50px);
+  }
+
+  .corp-site-quality__heading {
+    font-size: 32px;
+    line-height: 1.2em;
+  }
+
+  .corp-site-quality__intro {
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  /* banner */
+
+  .manufacturing-banner {
+    min-height: var(--csq-banner-height-mobile);
+    border-radius: 16px;
+  }
+
+  .manufacturing-banner .manufacturing-banner__container {
+    padding: 15px;
+  }
+
+  .manufacturing-banner .manufacturing-banner__content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .manufacturing-banner .manufacturing-banner__left {
+    max-width: 100%;
+  }
+
+  .manufacturing-banner .manufacturing-banner__heading {
+    font-size: var(--csq-banner-heading-size-mobie);
+  }
+
+  .manufacturing-banner .manufacturing-banner__description {
+    font-size: var(--csq-banner-description-size-mobile);
+  }
+
+  .manufacturing-banner .manufacturing-banner__certification {
+    text-align: left;
+    font-size: var(--csq-banner-certification-size-mobile);
+  }
+
+  /* card */
+
+  .corp-site-quality__facilities {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .corp-site-quality__facility-card {
+    padding: 22px;
+  }
+
+  .corp-site-quality__certifications {
+    gap: 8px;
+    margin-top: 24px;
+  }
+
+  .corp-site-quality__certification {
+    max-width: 100%;
+  }
+
+  .corp-site-quality__certification-text {
+    min-width: 0;
+  }
+
+  /* inside fine */
+  .corp-site-quality-fine__intro {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 40px;
+  }
+
+  .corp-site-quality-fine__left {
+    width: 100%
+  }
+
+  .corp-site-quality__fine-heading {
+    font-size: 20px;
+  }
+
+  .corp-site-quality-fine__right {
+    width: 100%;
+  }
+
+  .corp-site-quality__gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 15px;
+  }
+
+  .corp-site-quality__gallery-item {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+  }
+
+  .corp-site-quality__gallery-item:nth-child(1),
+  .corp-site-quality__gallery-item:nth-child(6) {
+    grid-column: 1 / 3 !important;
+    aspect-ratio: 16 / 9;
+  }
+
+  .corp-site-quality__gallery-tag {
+    font-size: 10px;
+    bottom: 10px;
+    left: 10px;
+    padding: 6px 14px;
+  }
+
+}

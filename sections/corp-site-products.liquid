@@ -1,0 +1,461 @@
+{{ 'custom-corp-site-products.css' | asset_url | stylesheet_tag }}
+
+<script
+  src="{{ 'custom-corp-site-products.js' | asset_url }}"
+  defer
+></script>
+
+<section
+  id="products"
+  class="corp-site-products"
+  data-section-selector=".corp-site-products"
+  data-filter-selector=".corp-site-products__filter"
+  data-product-selector=".corp-site-products__product"
+  data-active-class="is-active"
+  style="
+    --corp-products-bg: {{ section.settings.background_color }};
+    --corp-products-text: {{ section.settings.text_color }};
+    --corp-products-heading: {{ section.settings.heading_color }};
+    --corp-products-accent: {{ section.settings.accent_color }};
+    --corp-products-filter-border: {{ section.settings.filter_border_color }};
+    --corp-products-filter-bg: {{ section.settings.filter_background_color }};
+    --corp-products-filter-text: {{ section.settings.filter_text_color }};
+    --corp-products-filter-active-bg: {{ section.settings.filter_active_background }};
+    --corp-products-filter-active-text: {{ section.settings.filter_active_text }};
+    --corp-products-distribution-label: {{ section.settings.distribution_label_color }};
+    --corp-products-distribution-text: {{ section.settings.distribution_text_color }};
+    --corp-products-max-width: {{ section.settings.container_width }}px;
+    --corp-products-padding-top: {{ section.settings.padding_top }}px;
+    --corp-products-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --corp-products-padding-horizontal: {{ section.settings.padding_horizontal }}px;
+    --corp-products-intro-width: {{ section.settings.intro_width }}px;
+    --corp-products-heading-size: {{ section.settings.heading_size }}px;
+    --corp-products-eyebrow-size: {{ section.settings.eyebrow_size }}px;
+    --corp-products-description-size: {{ section.settings.description_size }}px;
+    --corp-products-filter-size: {{ section.settings.filter_font_size }}px;
+    --corp-products-distribution-size: {{ section.settings.distribution_font_size }}px;
+  "
+>
+  <div class="corp-site-products__container">
+    <!-- Intro Content -->
+    <div class="corp-site-products__intro">
+      <!-- Eyebrow -->
+      <div class="corp-site-products__eyebrow">
+        <span class="corp-site-products__eyebrow-line"></span>
+        <span>{{ section.settings.eyebrow }}</span>
+      </div>
+
+      <!-- Heading -->
+      {% if section.settings.heading != blank %}
+        <h2 class="corp-site-products__heading">
+          {{ section.settings.heading }}
+        </h2>
+      {% endif %}
+
+      <!-- Description -->
+      {% if section.settings.description != blank %}
+        <p class="corp-site-products__description">
+          {{ section.settings.description }}
+        </p>
+      {% endif %}
+    </div>
+
+    <!-- Product Category Filters -->
+    {% assign filter_blocks = section.blocks | where: 'type', 'filter' %}
+
+    {% if filter_blocks.size > 0 %}
+      <div class="corp-site-products__filters">
+        {% for block in filter_blocks %}
+          <button
+            type="button"
+            class="corp-site-products__filter{% if forloop.first %} is-active{% endif %}"
+            data-filter="{{ block.settings.filter_key | escape }}"
+            {{ block.shopify_attributes }}
+          >
+            {{ block.settings.filter_label }}
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- Product Collection -->
+    {% if section.settings.selected_collection != blank %}
+      {% assign selected_collection = section.settings.selected_collection %}
+
+      <div class="corp-site-products__grid">
+        {% for product in selected_collection.products limit: section.settings.product_limit %}
+          <div
+            class="corp-site-products__product"
+            data-product-tags="{{ product.tags | join: ',' | escape }}"
+          >
+            {% render 'custom-product-card', product: product %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- Distribution Channels -->
+    {% assign channel_blocks = section.blocks | where: 'type', 'channel' %}
+
+    {% if channel_blocks.size > 0 %}
+      <div class="corp-site-products__distribution">
+        {% if section.settings.distribution_label != blank %}
+          <span class="corp-site-products__distribution-label">
+            {{ section.settings.distribution_label }}
+          </span>
+        {% endif %}
+
+        {% for block in channel_blocks %}
+          <span
+            class="corp-site-products__distribution-item"
+            {{ block.shopify_attributes }}
+          >
+            {{ block.settings.channel_name }}
+          </span>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Corp Site Products",
+  "tag": "section",
+  "class": "section-corp-site-products",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Intro content"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "FINE JAPAN PRODUCTS"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Made in Japan. Trusted by US shoppers."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Our best-selling Japanese formulas, available to US retailers, distributors and marketplace partners."
+    },
+    {
+      "type": "header",
+      "content": "Distribution"
+    },
+    {
+      "type": "text",
+      "id": "distribution_label",
+      "label": "Distribution label",
+      "default": "SOLD THROUGH"
+    },
+    {
+      "type": "header",
+      "content": "Product collection"
+    },
+    {
+      "type": "collection",
+      "id": "selected_collection",
+      "label": "Select collection"
+    },
+    {
+      "type": "range",
+      "id": "product_limit",
+      "label": "Number of products",
+      "min": 2,
+      "max": 16,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container max width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "unit": "px",
+      "default": 1160
+    },
+    {
+      "type": "range",
+      "id": "intro_width",
+      "label": "Intro max width",
+      "min": 300,
+      "max": 800,
+      "step": 20,
+      "unit": "px",
+      "default": 560
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 96
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal",
+      "label": "Horizontal padding",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 72,
+      "step": 2,
+      "unit": "px",
+      "default": 46
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_size",
+      "label": "Eyebrow size",
+      "min": 8,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "label": "Description size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "filter_font_size",
+      "label": "Filter font size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 13
+    },
+    {
+      "type": "range",
+      "id": "distribution_font_size",
+      "label": "Distribution font size",
+      "min": 12,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Section background",
+      "default": "#EFF6FF"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Description color",
+      "default": "#4B5563"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#111827"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Eyebrow accent color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "filter_border_color",
+      "label": "Filter border color",
+      "default": "#D1D5DB"
+    },
+    {
+      "type": "color",
+      "id": "filter_background_color",
+      "label": "Filter background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "filter_text_color",
+      "label": "Filter text color",
+      "default": "#374151"
+    },
+    {
+      "type": "color",
+      "id": "filter_active_background",
+      "label": "Active filter background",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "filter_active_text",
+      "label": "Active filter text",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "distribution_label_color",
+      "label": "Distribution label color",
+      "default": "#6B7280"
+    },
+    {
+      "type": "color",
+      "id": "distribution_text_color",
+      "label": "Distribution channel color",
+      "default": "#374151"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "filter",
+      "name": "Product filter",
+      "settings": [
+        {
+          "type": "text",
+          "id": "filter_label",
+          "label": "Filter label",
+          "default": "Category"
+        },
+        {
+          "type": "text",
+          "id": "filter_key",
+          "label": "Product tag",
+          "info": "Enter the Shopify product tag used for filtering. Leave blank for All."
+        }
+      ]
+    },
+    {
+      "type": "channel",
+      "name": "Distribution channel",
+      "settings": [
+        {
+          "type": "text",
+          "id": "channel_name",
+          "label": "Channel name",
+          "default": "Amazon"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Corp Site Products",
+      "blocks": [
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "All",
+            "filter_key": ""
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Beauty & collagen",
+            "filter_key": "beauty-collagen"
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Heart & circulation",
+            "filter_key": "heart-circulation"
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Immune & vitality",
+            "filter_key": "immune-vitality"
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Daily nutrition",
+            "filter_key": "daily-nutrition"
+          }
+        },
+        {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Amazon"
+          }
+        },
+        {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Weee!"
+          }
+        },
+        {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Yami"
+          }
+        },
+        {
+          "type": "channel",
+          "settings": {
+            "channel_name": "eBay"
+          }
+        },
+        {
+          "type": "channel",
+          "settings": {
+            "channel_name": "Asian grocery & pharmacy retail"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

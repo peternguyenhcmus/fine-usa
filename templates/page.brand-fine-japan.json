@@ -1,0 +1,99 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "brand-fine-japan",
+      "blocks": {
+        "brand_slide_cwYeYW": {
+          "type": "brand_slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/image-manufacturi_2.png",
+            "eyebrow": "This store ｜ since 1974",
+            "heading": "The Japanese lineup, made for the U.S.",
+            "description": "Everything researched, manufactured and inspected in our own facilities in Japan — then brought to you from Santa Ana, California.",
+            "stat_1_value": "1974",
+            "stat_1_title": "Family-owned since",
+            "stat_2_value": "100%",
+            "stat_2_title": "In-house manufacturing",
+            "stat_3_value": "3",
+            "stat_3_title": "ISO · GMP · Organic JAS"
+          }
+        },
+        "brand_slide_txti64": {
+          "type": "brand_slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/image-manufacturi_5.png",
+            "eyebrow": "This store ｜ since 1974",
+            "heading": "Free shipping over $99.",
+            "description": "Carbon-neutral delivery anywhere in the United States, shipped from our California warehouse.",
+            "stat_1_value": "$99",
+            "stat_1_title": "Free shipping threshold",
+            "stat_2_value": "Carbon",
+            "stat_2_title": "Neutral delivery",
+            "stat_3_value": "CA",
+            "stat_3_title": "Ships from Santa Ana"
+          }
+        },
+        "filter_NRKXq7": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "All",
+            "filter_key": ""
+          }
+        },
+        "filter_9pUkXP": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Beauty & collagen",
+            "filter_key": "Beauty & collagen"
+          }
+        },
+        "filter_etLC4J": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Heart & circulation",
+            "filter_key": "Heart & circulation"
+          }
+        },
+        "filter_Gbb733": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Immune & vitality",
+            "filter_key": "Immune & vitality"
+          }
+        },
+        "filter_niEabG": {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Daily nutrition",
+            "filter_key": "Daily nutrition"
+          }
+        }
+      },
+      "block_order": [
+        "brand_slide_cwYeYW",
+        "brand_slide_txti64",
+        "filter_NRKXq7",
+        "filter_9pUkXP",
+        "filter_etLC4J",
+        "filter_Gbb733",
+        "filter_niEabG"
+      ],
+      "settings": {
+        "selected_collection": "fine-japan-usa",
+        "product_limit": 16
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

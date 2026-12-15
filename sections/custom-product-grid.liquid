@@ -1,0 +1,419 @@
+{% comment %} by hao.nguyen@fineusa.com {% endcomment %}
+
+{% assign selected_collection = section.settings.collection %}
+{% assign product_limit = section.settings.products_to_show %}
+
+{% comment %} Custom CSS {% endcomment %}
+{{ 'custom-product-grid.css' | asset_url | stylesheet_tag }}
+
+<section
+  class="best-sellers"
+  style="
+    {% comment %} DESKTOP {% endcomment %}
+    --subheading-size: {{ section.settings.subheading_size }}px;
+    --heading-size: {{ section.settings.heading_size }}px;
+    --button-size: {{ section.settings.button_size }}px;
+    --section-bg: {{ section.settings.background_color }};
+    --heading-color: {{ section.settings.heading_color }};
+    --button-color: {{ section.settings.button_color }};
+    --subheading-color: {{ section.settings.subheading_color }};
+
+    --section-padding-top: {{ section.settings.section_padding_top }}px;
+    --section-padding-right: {{ section.settings.section_padding_right }}px;
+    --section-padding-bottom: {{ section.settings.section_padding_bottom }}px;
+    --section-padding-left: {{ section.settings.section_padding_left }}px;
+
+    --section-margin-top: {{ section.settings.section_margin_top }}px;
+    --section-margin-right: {{ section.settings.section_margin_right }}px;
+    --section-margin-bottom: {{ section.settings.section_margin_bottom }}px;
+    --section-margin-left: {{ section.settings.section_margin_left }}px;
+
+    {% comment %} MOBILE {% endcomment %}
+    --subheading-size-mb: {{ section.settings.subheading_size_mb }}px;
+    --heading-size-mb: {{ section.settings.heading_size_mb }}px;
+    --button-size-mb: {{ section.settings.button_size_mb }}px;
+
+    --section-padding-top-mb: {{ section.settings.section_padding_top_mb }}px;
+    --section-padding-right-mb: {{ section.settings.section_padding_right_mb }}px;
+    --section-padding-bottom-mb: {{ section.settings.section_padding_bottom_mb }}px;
+    --section-padding-left-mb: {{ section.settings.section_padding_left_mb }}px;
+
+    --section-margin-top-mb: {{ section.settings.section_margin_top_mb }}px;
+    --section-margin-right-mb: {{ section.settings.section_margin_right_mb }}px;
+    --section-margin-bottom-mb: {{ section.settings.section_margin_bottom_mb }}px;
+    --section-margin-left-mb: {{ section.settings.section_margin_left_mb }}px;
+  "
+>
+  <div class="best-sellers__container">
+    <div class="best-sellers__header">
+      <div class="best-sellers__heading">
+        {% if section.settings.subheading != blank %}
+          <div class="best-sellers__subheading">
+            {{ section.settings.subheading }}
+          </div>
+        {% endif %}
+
+        {% if section.settings.heading != blank %}
+          <h2 class="best-sellers__title">
+            {{ section.settings.heading }}
+          </h2>
+        {% endif %}
+      </div>
+
+      {% if section.settings.button_text != blank and section.settings.collection != blank %}
+        <a
+          href="{{ section.settings.collection.url }}"
+          class="best-sellers__button custom-button"
+        >
+          {{ section.settings.button_text }}
+          <span class="best-sellers__button-arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
+      {% endif %}
+    </div>
+
+    {% if section.settings.collection != blank %}
+      <div
+        class="best-sellers__products"
+        style="--columns-desktop: {{ section.settings.columns_desktop }}; --products-gap: {{ section.settings.products_gap }}px;"
+      >
+        {% for product in selected_collection.products limit: product_limit %}
+          {% render 'custom-product-card', product: product %}
+        {% endfor %}
+      </div>
+    {%- endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Product Grid",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section"
+    },
+    {
+      "type": "header",
+      "content": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Best Sellers"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Loved by our community"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "subheading_color",
+      "label": "Subheading color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#222222"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Text color",
+      "default": "#232584"
+    },
+    {
+      "type": "header",
+      "content": "View all button"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "View all"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Products to show",
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "type": "select",
+      "id": "columns_desktop",
+      "label": "Desktop columns",
+      "options": [
+        { "value": "2", "label": "2 columns" },
+        { "value": "3", "label": "3 columns" },
+        { "value": "4", "label": "4 columns" },
+        { "value": "5", "label": "5 columns" }
+      ],
+      "default": "4"
+    },
+    {
+      "type": "range",
+      "id": "products_gap",
+      "label": "Products gap",
+      "min": 0,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Desktop"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size",
+      "label": "Subheading font size",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading font size",
+      "min": 20,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 42
+    },
+    {
+      "type": "range",
+      "id": "button_size",
+      "label": "Button font size",
+      "min": 10,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "section_padding_right",
+      "label": "Padding right",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "section_padding_left",
+      "label": "Padding left",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "section_margin_top",
+      "label": "Margin top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "section_margin_right",
+      "label": "Margin right",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "section_margin_bottom",
+      "label": "Margin bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "section_margin_left",
+      "label": "Margin left",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Mobile"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size_mb",
+      "label": "Subheading font size",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mb",
+      "label": "Heading font size",
+      "min": 20,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 42
+    },
+    {
+      "type": "range",
+      "id": "button_size_mb",
+      "label": "Button font size",
+      "min": 10,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top_mb",
+      "label": "Padding top",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "section_padding_right_mb",
+      "label": "Padding right",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom_mb",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "section_padding_left_mb",
+      "label": "Padding left",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "section_margin_top_mb",
+      "label": "Margin top",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "section_margin_right_mb",
+      "label": "Margin right",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "section_margin_bottom_mb",
+      "label": "Margin bottom",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "section_margin_left_mb",
+      "label": "Margin left",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Custom Product Grid"
+    }
+  ]
+}
+{% endschema %}

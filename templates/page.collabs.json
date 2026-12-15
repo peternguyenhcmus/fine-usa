@@ -1,0 +1,69 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "639c2878-7c28-42d6-bc9f-ba2e4f3f4cf5": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Grow Well",
+        "title": "Create Wellness",
+        "title_size": 48,
+        "heading_h1": true,
+        "text": "<p>Show your love for Fine USA's beauty and wellness supplements and you can receive free product, discounts, and more!  </p><p></p><p>If you are an organization like a sports team, health/yoga/wellness studio or company, or feel like your organization would make a great partner, please do reach out to us!</p>",
+        "image_width": 120,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "auto",
+        "text_alignment": "center",
+        "enlarge_text": false,
+        "full_width": false,
+        "no_padding_bottom": false,
+        "color_scheme": "standard",
+        "color_bg": "",
+        "color_text": ""
+      }
+    },
+    "collabs": {
+      "type": "apps",
+      "blocks": {
+        "8c4b946c-0948-4413-8323-dfbae9c87a52": {
+          "type": "shopify://apps/collabs/blocks/application-page/54758706-9f25-4fa9-a553-64720a4c998b",
+          "settings": {
+            "heading": "Let’s work together!",
+            "show_square_logo": true,
+            "show_partnership_info": true,
+            "button_text": "Apply now",
+            "number_of_images": "4",
+            "logo_position": "above",
+            "corner_style": "square",
+            "button_background_color": "#04abb7",
+            "button_label_color": "#ffffff",
+            "link_color": "#2c6ecb"
+          }
+        }
+      },
+      "block_order": [
+        "8c4b946c-0948-4413-8323-dfbae9c87a52"
+      ],
+      "settings": {
+        "skip_container": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "639c2878-7c28-42d6-bc9f-ba2e4f3f4cf5",
+    "collabs"
+  ]
+}

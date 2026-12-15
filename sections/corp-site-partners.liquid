@@ -1,0 +1,498 @@
+
+{{ 'custom-corp-site-partners.css' | asset_url | stylesheet_tag }}
+
+<section
+  id="corp-site-partners-{{ section.id }}"
+  class="corp-site-partners"
+  style="
+    --partners-container-width: {{ section.settings.container_width }}px;
+    --partners-container-background: {{ section.settings.background_color }};
+    --partners-padding-top: {{ section.settings.padding_top }}px;
+    --partners-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --partners-padding-x: {{ section.settings.padding_horizontal }}px;
+
+    --partners-padding-top-mobile: {{ section.settings.padding_top_mobile }}px;
+    --partners-padding-bottom-mobile: {{ section.settings.padding_bottom_mobile }}px;
+    --partners-padding-x-mobile: {{ section.settings.padding_horizontal_mobile }}px;
+
+    --partners-section-gap: {{ section.settings.section_gap }}px;
+    --partners-section-gap-mobile: {{ section.settings.section_gap_mobile }}px;
+    --partners-header-gap-mobile: {{ section.settings.header_gap_mobile }}px;
+
+    --partners-grid-gap: {{ section.settings.grid_gap }}px;
+    --partners-grid-gap-mobile: {{ section.settings.grid_gap_mobile }}px;
+    --partners-card-min-width: {{ section.settings.card_min_width }}px;
+
+    --partners-card-padding-top: {{ section.settings.card_padding_top }}px;
+    --partners-card-padding-top-mobile: {{ section.settings.card_padding_top_mobile }}px;
+    --partners-card-gap: {{ section.settings.card_gap }}px;
+
+    --partners-border-width: {{ section.settings.border_width }}px;
+
+    --partners-eyebrow-size: {{ section.settings.eyebrow_size }}px;
+    --partners-heading-size: {{ section.settings.heading_size }}px;
+    --partners-heading-size-mobile: {{ section.settings.heading_size_mobile }}px;
+    --partners-card-heading-size: {{ section.settings.card_heading_size }}px;
+    --partners-card-heading-size-mobile: {{ section.settings.card_heading_size_mobile }}px;
+    --partners-description-size: {{ section.settings.description_size }}px;
+    --partners-link-size: {{ section.settings.link_size }}px;
+
+    --partners-accent-color: {{ section.settings.accent_color }};
+    --partners-heading-color: {{ section.settings.heading_color }};
+    --partners-text-color: {{ section.settings.text_color }};
+    --partners-link-color: {{ section.settings.link_color }};
+  "
+>
+  <div class="corp-site-partners__container">
+
+    {% if section.settings.eyebrow != blank or section.settings.heading != blank %}
+      <div class="corp-site-partners__header">
+
+        {% if section.settings.eyebrow != blank %}
+          <div class="corp-site-partners__eyebrow">
+            {% if section.settings.show_eyebrow_line %}
+              <span class="corp-site-partners__eyebrow-line"></span>
+            {% endif %}
+
+            <span>{{ section.settings.eyebrow }}</span>
+          </div>
+        {% endif %}
+
+        {% if section.settings.heading != blank %}
+          <h2 class="corp-site-partners__heading">
+            {{ section.settings.heading }}
+          </h2>
+        {% endif %}
+
+      </div>
+    {% endif %}
+
+    {% if section.blocks.size > 0 %}
+      <div class="corp-site-partners__grid">
+
+        {% for block in section.blocks %}
+          <div
+            class="corp-site-partners__item"
+            {{ block.shopify_attributes }}
+          >
+
+            {% if block.settings.title != blank %}
+              <h3 class="corp-site-partners__title">
+                {{ block.settings.title }}
+              </h3>
+            {% endif %}
+
+            {% if block.settings.description != blank %}
+              <p class="corp-site-partners__description">
+                {{ block.settings.description }}
+              </p>
+            {% endif %}
+
+            {% if block.settings.link_text != blank %}
+              {% if block.settings.link_url != blank %}
+                <a
+                  class="corp-site-partners__link"
+                  href="{{ block.settings.link_url }}"
+                >
+                  {{ block.settings.link_text }}
+                </a>
+              {% else %}
+                <span class="corp-site-partners__link">
+                  {{ block.settings.link_text }}
+                </span>
+              {% endif %}
+            {% endif %}
+
+          </div>
+        {% endfor %}
+
+      </div>
+    {% endif %}
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Corp Site Partners",
+  "tag": "section",
+  "class": "section-corp-site-partners",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section Content"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "WORK WITH US"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_eyebrow_line",
+      "label": "Show eyebrow line",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Three ways to partner."
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Section background",
+      "default": "#F3F4F5"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#1A1A1A"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Description color",
+      "default": "#444444"
+    },
+    {
+      "type": "color",
+      "id": "link_color",
+      "label": "Link color",
+      "default": "#232584"
+    },
+    {
+      "type": "header",
+      "content": "Typography Desktop"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_size",
+      "label": "Eyebrow size",
+      "min": 8,
+      "max": 20,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 24,
+      "max": 72,
+      "step": 2,
+      "default": 46,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_heading_size",
+      "label": "Card heading size",
+      "min": 16,
+      "max": 36,
+      "step": 1,
+      "default": 22,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "label": "Description size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "link_size",
+      "label": "Link size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Typography Mobile"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Heading size mobile",
+      "min": 20,
+      "max": 48,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_heading_size_mobile",
+      "label": "Card heading size mobile",
+      "min": 16,
+      "max": 32,
+      "step": 1,
+      "default": 22,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Layout Desktop"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "label": "Container width",
+      "min": 800,
+      "max": 1600,
+      "step": 20,
+      "default": 1160,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 104,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 104,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal",
+      "label": "Padding horizontal",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_gap",
+      "label": "Header and grid gap",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 44,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "grid_gap",
+      "label": "Grid gap",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_min_width",
+      "label": "Card minimum width",
+      "min": 200,
+      "max": 400,
+      "step": 10,
+      "default": 260,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_padding_top",
+      "label": "Card top padding",
+      "min": 0,
+      "max": 80,
+      "step": 2,
+      "default": 22,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_gap",
+      "label": "Card content gap",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "border_width",
+      "label": "Card border width",
+      "min": 0,
+      "max": 8,
+      "step": 1,
+      "default": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Layout Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal_mobile",
+      "label": "Padding horizontal mobile",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_gap_mobile",
+      "label": "Header and grid gap mobile",
+      "min": 0,
+      "max": 60,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "header_gap_mobile",
+      "label": "Header gap mobile",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "grid_gap_mobile",
+      "label": "Grid gap mobile",
+      "min": 0,
+      "max": 60,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_padding_top_mobile",
+      "label": "Card top padding mobile",
+      "min": 0,
+      "max": 60,
+      "step": 2,
+      "default": 22,
+      "unit": "px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "partner",
+      "name": "Partner",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Card heading",
+          "default": "Brands & startups"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Launch your own supplement, made in Japan by FINE. Our US team guides you from formula to finished goods at your door."
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link text",
+          "default": "Request an OEM quote →"
+        },
+        {
+          "type": "url",
+          "id": "link_url",
+          "label": "Link URL"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 3,
+  "presets": [
+    {
+      "name": "Corp Site Partners",
+      "blocks": [
+        {
+          "type": "partner",
+          "settings": {
+            "title": "Brands & startups",
+            "description": "Launch your own supplement, made in Japan by FINE. Our US team guides you from formula to finished goods at your door.",
+            "link_text": "Request an OEM quote →"
+          }
+        },
+        {
+          "type": "partner",
+          "settings": {
+            "title": "Retailers & pharmacies",
+            "description": "Carry FINE JAPAN products. Wholesale pricing, merchandising support and in-store events for Asian-American communities.",
+            "link_text": "Ask about wholesale →"
+          }
+        },
+        {
+          "type": "partner",
+          "settings": {
+            "title": "Distributors & marketplaces",
+            "description": "Become an authorized FINE JAPAN distributor or online reseller in your region or channel.",
+            "link_text": "Apply to distribute →"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

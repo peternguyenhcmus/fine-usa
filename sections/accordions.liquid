@@ -1,0 +1,410 @@
+{% comment %} Custom CSS  {% endcomment %}
+{{ 'custom-faq.css' | asset_url | stylesheet_tag }}
+
+<div
+  id="section-id-{{ section.id }}"
+  data-section-type="accordion"
+  class="half-gutter section-spacing {% if section.settings.alternate_bg_color %}use-alt-bg{% endif %}"
+  data-components="accordion"
+>
+  <div class="accordion-container reading-width {% if section.settings.title == blank %}no-title{% endif %}">
+    {% if section.settings.title != blank %}
+      <div
+        class="section-heading section-heading--with-spacing container container--large"
+        data-cc-animate
+      >
+        {% comment %} by hao.nguyen@fineusa.com {% endcomment %}
+        <div class="section-heading__container">
+          {% if section.settings.sub_title != blank %}
+            <span
+              class="section-heading__sub-title"
+              style="
+                --subheading-size: {{ section.settings.sub_title_size }}px;
+                --subheading-size-mb: {{ section.settings.sub_title_size_mb }}px;
+                --subheading-color: {{ section.settings.sub_title_color }};
+              "
+            >
+              {{ section.settings.sub_title | escape }}
+            </span>
+          {% endif %}
+          <h2
+            class="section-heading__title"
+            style="
+              --heading-size: {{ section.settings.title_size }}px;
+              --heading-size-mb: {{ section.settings.title_size_mb }}px;
+              --heading-color: {{ section.settings.title_color }};
+            "
+          >
+            {{ section.settings.title | escape }}
+          </h2>
+        </div>
+        {% if section.settings.view_all_page %}
+          <a
+            href="{{ section.settings.view_all_page }}"
+            class="fine__button custom-button"
+            style="
+              --button-color: {{ section.settings.button_color }};
+              --button-font-size: {{ section.settings.button_size }}px
+            "
+          >
+            {{ section.settings.button_text }}
+            <span aria-hidden="true">→</span>
+          </a>
+          {% comment %}
+            <a data-cc-animate-click class="view-all-link" href="{{ section.settings.view_all_page }}">
+              {{ 'faq.view_all' | t }}
+            </a>
+          {% endcomment %}
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="container container--large faq-container" data-cc-animate>
+      {% for block in section.blocks %}
+        <div
+          class="faq-container__item"
+          {{ block.shopify_attributes }}
+          style="
+            --faq-title-size: {{ section.settings.faq_title_size }}px;
+            --faq-content-size: {{ section.settings.faq_richtext_size }}px
+          "
+        >
+          {% capture accordion_title %}
+            {% if block.settings.icon != "none" %}
+              {% render 'icon', icon: block.settings.icon %}
+            {% endif %}
+            {{ block.settings.title | escape }}
+          {% endcapture %}
+
+          {%- render 'accordion',
+            first_item_open: block.settings.open,
+            item1_title: accordion_title,
+            item1_content: block.settings.text
+          -%}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Expandable content",
+  "class": "section-accordion",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Subheading",
+      "default": "From the journal"
+    },
+    {
+      "type": "range",
+      "id": "sub_title_size",
+      "label": "Subheading font size",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "sub_title_color",
+      "label": "Subheading color",
+      "default": "#232584"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Expandable content"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Title font size",
+      "min": 20,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 42
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#222222"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "View all"
+    },
+    {
+      "type": "range",
+      "id": "button_size",
+      "label": "Button font size",
+      "min": 12,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button color",
+      "default": "#807d7b"
+    },
+    {
+      "id": "alternate_bg_color",
+      "type": "checkbox",
+      "label": "Use alternate section color",
+      "default": false
+    },
+    {
+      "type": "url",
+      "id": "view_all_page",
+      "label": "Link to more info",
+      "info": "If specified, shows a 'View all' link to this URL"
+    },
+    {
+      "type": "range",
+      "id": "faq_title_size",
+      "label": "FAQ Title size",
+      "min": 12,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "faq_richtext_size",
+      "label": "FAQ text size",
+      "min": 12,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Mobile"
+    },
+    {
+      "type": "range",
+      "id": "sub_title_size_mb",
+      "label": "Subheading font size",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "title_size_mb",
+      "label": "Title font size",
+      "min": 20,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 42
+    }
+  ],
+  "blocks": [
+    {
+      "type": "accordion",
+      "name": "Row",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "None"
+            },
+            {
+              "value": "award",
+              "label": "Award"
+            },
+            {
+              "value": "box",
+              "label": "Box"
+            },
+            {
+              "value": "briefcase",
+              "label": "Briefcase"
+            },
+            {
+              "value": "calendar",
+              "label": "Calendar"
+            },
+            {
+              "value": "chat_bubble",
+              "label": "Chat bubble"
+            },
+            {
+              "value": "check_mark",
+              "label": "Check mark"
+            },
+            {
+              "value": "clock",
+              "label": "Clock"
+            },
+            {
+              "value": "credit_card",
+              "label": "Credit card"
+            },
+            {
+              "value": "dollar_sign",
+              "label": "Dollar sign"
+            },
+            {
+              "value": "dryer",
+              "label": "Dryer"
+            },
+            {
+              "value": "eye",
+              "label": "Eye"
+            },
+            {
+              "value": "feather",
+              "label": "Feather"
+            },
+            {
+              "value": "gift",
+              "label": "Gift"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "iron",
+              "label": "Iron"
+            },
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "leather",
+              "label": "Leather"
+            },
+            {
+              "value": "lock",
+              "label": "Lock"
+            },
+            {
+              "value": "map_pin",
+              "label": "Map pin"
+            },
+            {
+              "value": "pants",
+              "label": "Pants"
+            },
+            {
+              "value": "percent",
+              "label": "Percent"
+            },
+            {
+              "value": "plane",
+              "label": "Plane"
+            },
+            {
+              "value": "price_tag",
+              "label": "Price tag"
+            },
+            {
+              "value": "question_mark",
+              "label": "Question mark"
+            },
+            {
+              "value": "return",
+              "label": "Return"
+            },
+            {
+              "value": "ruler",
+              "label": "Ruler"
+            },
+            {
+              "value": "scissors",
+              "label": "Scissors"
+            },
+            {
+              "value": "shirt",
+              "label": "Shirt"
+            },
+            {
+              "value": "shoe",
+              "label": "Shoe"
+            },
+            {
+              "value": "silhouette",
+              "label": "Silhouette"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "truck",
+              "label": "Truck"
+            },
+            {
+              "value": "washing",
+              "label": "Washing"
+            }
+          ]
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Add the content to appear when the content is expanded</p>"
+        },
+        {
+          "id": "open",
+          "type": "checkbox",
+          "label": "Open",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Expandable content",
+      "settings": {},
+      "blocks": [
+        {
+          "type": "accordion"
+        },
+        {
+          "type": "accordion"
+        },
+        {
+          "type": "accordion"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

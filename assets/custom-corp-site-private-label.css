@@ -1,0 +1,274 @@
+/* by hao.nguyen@fineusa.com */
+/* ========================================================= CORP PRIVATE LABEL ========================================================= */
+ .corp-private-label {
+	 background: var(--cpl-bg);
+	 color: var(--cpl-text);
+	 overflow: hidden;
+}
+ .corp-private-label, .corp-private-label * {
+	 box-sizing: border-box;
+}
+ .corp-private-label__container {
+	 max-width: var(--cpl-container);
+	 margin: 0 auto;
+	 padding: var(--cpl-padding-top) var(--cpl-padding-x) var(--cpl-padding-bottom);
+	 display: flex;
+	 flex-direction: column;
+	 gap: 56px;
+}
+/* ========================================================= INTRO GRID ========================================================= */
+ .corp-private-label__intro-grid {
+	 display: grid;
+	 grid-template-columns: repeat( auto-fit, minmax(min(100%, 420px), 1fr) );
+	 gap: var(--cpl-gap);
+	 align-items: start;
+}
+ .corp-private-label__intro-content {
+	 display: flex;
+	 flex-direction: column;
+	 gap: 20px;
+}
+/* ========================================================= EYEBROW ========================================================= */
+ .corp-private-label__eyebrow {
+	 display: flex;
+	 align-items: center;
+	 gap: 12px;
+	 font-size: var(--cpl-eyebrow-size);
+	 font-weight: 600;
+	 letter-spacing: 0.18em;
+	 line-height: 1.5;
+	 color: var(--cpl-primary);
+}
+ .corp-private-label__eyebrow-line {
+	 display: block;
+	 width: 24px;
+	 height: 1px;
+	 flex-shrink: 0;
+	 background: var(--cpl-primary);
+}
+/* ========================================================= INTRO HEADING / TEXT ========================================================= */
+ .corp-private-label__heading {
+	 font-size: var(--cpl-heading-size);
+	 font-weight: 600;
+	 line-height: 1.2;
+	 color: var(--cpl-heading);
+	 text-wrap: balance;
+     text-align: left !important;
+}
+
+.corp-private-label__intro-text {
+	 font-size: var(--cpl-description-size);
+	 line-height: 1.8;
+	 color: var(--cpl-muted);
+	 text-wrap: pretty;
+	 font-weight: 500;
+}
+
+.corp-private-label__intro-text p {
+	margin: 0;
+}
+
+/* ========================================================= JAPAN / US PARTNER CARDS ========================================================= */
+ .corp-private-label__partner-grid {
+	 display: grid;
+	 grid-template-columns: repeat( auto-fit, minmax(220px, 1fr) );
+	 gap: 16px;
+}
+ .corp-private-label__partner-card {
+	 padding: 24px;
+	 border-radius: var(--cpl-card-radius);
+	 display: flex;
+	 flex-direction: column;
+	 gap: 12px;
+}
+ .corp-private-label__partner-card--japan {
+	 border: 1px solid color-mix( in srgb, var(--cpl-border) 22%, transparent );
+	 color: var(--cpl-text);
+}
+ .corp-private-label__partner-card--us {
+	 background: var(--cpl-card-bg);
+	 color: var(--cpl-card-text);
+}
+ .corp-private-label__partner-eyebrow {
+	 font-size: var(--cpl-card-eyebrow-size);
+	 font-weight: 600;
+	 letter-spacing: 0.16em;
+	 line-height: 1.5;
+	 color: var(--cpl-primary);
+}
+ .corp-private-label__partner-card--us .corp-private-label__partner-eyebrow {
+	 color: var(--cpl-bg);
+}
+ .corp-private-label__partner-heading {
+	 font-size: var(--cpl-card-heading-size);
+	 font-weight: 600;
+	 line-height: 1.2;
+	 color: var(--cpl-heading);
+     text-align: left !important
+}
+ .corp-private-label__partner-card--us .corp-private-label__partner-heading {
+	 color: var(--cpl-card-text);
+}
+ .corp-private-label__partner-text {
+	 font-size: var(--cpl-card-description-size);
+	 line-height: 1.65;
+	 font-weight: 500;
+}
+ .corp-private-label__partner-list {
+	 padding-left: 18px;
+	 font-size: var(--cpl-card-description-size);
+	 font-weight: 500;
+	 line-height: 1.6;
+	 display: flex;
+	 flex-direction: column;
+	 gap: 6px;
+}
+/* ========================================================= MANUFACTURING CAPABILITIES GRID ========================================================= */
+ .corp-private-label__capabilities {
+	 display: grid;
+	 grid-template-columns: repeat( var(--cpl-grid-columns), minmax(0, 1fr) );
+	 border-top: 1px solid color-mix( in srgb, var(--cpl-border) 22%, transparent );
+	 border-left: 1px solid color-mix( in srgb, var(--cpl-border) 22%, transparent );
+	 border-radius: 8px;
+	 overflow: hidden;
+}
+ .corp-private-label__capability-item {
+	 padding: 22px 20px;
+	 border-right: 1px solid color-mix( in srgb, var(--cpl-border) 22%, transparent );
+	 border-bottom: 1px solid color-mix( in srgb, var(--cpl-border) 22%, transparent );
+	 display: flex;
+	 flex-direction: column;
+	 gap: 6px;
+}
+ .corp-private-label__capability-title {
+	 font-size: 18px;
+	 font-weight: 600;
+	 line-height: 1.4;
+	 color: var(--cpl-heading);
+}
+ .corp-private-label__capability-description {
+	 font-size: 13px;
+	 line-height: 1.55;
+	 color: var(--cpl-muted);
+	 font-weight: 500;
+}
+/* ========================================================= WORKFLOW ========================================================= */
+ .corp-private-label__workflow {
+	 display: flex;
+	 flex-direction: column;
+	 gap: 28px;
+}
+ .corp-private-label__workflow-grid {
+	 display: grid;
+	 grid-template-columns: repeat( var(--cpl-workflow-columns), minmax(0, 1fr) );
+	 gap: 20px;
+}
+ .corp-private-label__workflow-item {
+	 border-top: 2px solid var(--cpl-secondary);
+	 padding-top: 16px;
+	 display: flex;
+	 flex-direction: column;
+	 gap: 8px;
+}
+ .corp-private-label__workflow-number {
+	 font-size: 13px;
+	 font-weight: 600;
+	 letter-spacing: 0.1em;
+	 line-height: 1.5;
+	 color: var(--cpl-primary);
+}
+ .corp-private-label__workflow-title {
+	 font-size: 17px;
+	 font-weight: 600;
+	 line-height: 1.4;
+	 color: var(--cpl-heading);
+}
+ .corp-private-label__workflow-description {
+	 font-size: 13px;
+	 line-height: 1.6;
+	 color: var(--cpl-muted);
+	 font-weight: 500;
+}
+/* ========================================================= NOTE ========================================================= */
+ .corp-private-label__note {
+	 max-width: 560px;
+	 font-size: 13px;
+	 line-height: 1.6;
+	 font-weight: 500;
+	 color: var(--cpl-primary);
+}
+/* ========================================================= BUTTON ========================================================= */
+ .corp-private-label__button-wrap {
+	 display: flex;
+}
+ .corp-private-label__button {
+	 display: inline-flex;
+	 align-items: center;
+	 justify-content: center;
+	 gap: 10px;
+	 padding: 14px 26px;
+	 border-radius: 999px;
+	 background: var(--cpl-card-bg);
+	 color: var(--cpl-bg);
+	 font-size: 15px;
+	 font-weight: 600;
+	 line-height: 1.5;
+	 text-decoration: none;
+	 transition: opacity 0.25s ease, transform 0.25s ease;
+}
+ .corp-private-label__button:hover {
+	 opacity: 0.85;
+	 transform: translateY(-2px);
+}
+/* ========================================================= RESPONSIVE ========================================================= */
+ @media screen and (max-width: 1199px) {
+	 .corp-private-label__capabilities {
+		 grid-template-columns: repeat( min(3, var(--cpl-grid-columns)), minmax(0, 1fr) );
+	}
+	 .corp-private-label__workflow-grid {
+		 grid-template-columns: repeat( min(3, var(--cpl-workflow-columns)), minmax(0, 1fr) );
+	}
+}
+ @media screen and (max-width: 767px) {
+	 .corp-private-label__container {
+		 padding-top: 50px;
+		 padding-bottom: 50px;
+		 padding-left: 20px;
+		 padding-right: 20px;
+		 gap: 40px;
+	}
+	 .corp-private-label__intro-grid {
+		 grid-template-columns: 1fr;
+		 gap: 32px;
+	}
+	 .corp-private-label__heading {
+		 font-size: 32px;
+	}
+	 .corp-private-label__partner-grid {
+		 grid-template-columns: 1fr;
+	}
+	 .corp-private-label__capabilities {
+		 grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	 .corp-private-label__capability-item {
+		 padding: 18px 16px;
+	}
+	 .corp-private-label__capability-title {
+		 font-size: 16px;
+	}
+	 .corp-private-label__workflow-grid {
+		 grid-template-columns: repeat(2, minmax(0, 1fr));
+		 gap: 24px 16px;
+	}
+	 .corp-private-label__workflow {
+		 gap: 24px;
+	}
+}
+ @media screen and (max-width: 480px) {
+	 .corp-private-label__capabilities {
+		 grid-template-columns: 1fr;
+	}
+	 .corp-private-label__capability-item {
+		 padding: 20px;
+	}
+}

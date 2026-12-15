@@ -1,0 +1,298 @@
+{{ 'custom-brand-fine.css' | asset_url | stylesheet_tag }}
+
+<script src="{{ 'custom-corp-site-products.js' | asset_url }}" defer></script>
+<script src="{{ 'custom-brand-slideshow.js' | asset_url }}" defer></script>
+
+{% assign filter_blocks = section.blocks | where: 'type', 'filter' %}
+{% assign slide_blocks = section.blocks | where: 'type', 'brand_slide' %}
+
+{% assign slide_blocks = section.blocks | where: 'type', 'brand_slide' %}
+{% assign filter_blocks = section.blocks | where: 'type', 'filter' %}
+
+<section
+  class="brand-template"
+  data-section-selector=".brand-template"
+  data-filter-selector=".brand-template-products__filter"
+  data-product-selector=".brand-template-products__product"
+  data-active-class="is-active"
+>
+  <div class="brand-template_container">
+    <!-- Breadcrumb -->
+    <nav class="brand-template-breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb__link">
+        <a href="/">Home</a>
+      </span>
+      <span class="breadcrumb__separator" aria-hidden="true"> / </span>
+      <span class="breadcrumb__current" aria-current="page">
+        {{ page.title -}}
+      </span>
+    </nav>
+
+    <!-- Brand Slideshow -->
+    <section class="corp-brand-slideshow" data-slideshow>
+      <div class="corp-brand-slideshow__track" data-slideshow-track>
+        {% for block in slide_blocks %}
+          <div
+            class="corp-brand-slideshow__slide"
+            {{ block.shopify_attributes }}
+          >
+            <div class="corp-brand-slideshow__content">
+              {% if block.settings.eyebrow != blank -%}
+                <span class="corp-brand-slideshow__eyebrow">
+                  {{ block.settings.eyebrow }}
+                </span>
+              {% endif %}
+
+              {% if block.settings.heading != blank %}
+                <h2 class="corp-brand-slideshow__heading">
+                  {{ block.settings.heading }}
+                </h2>
+              {% endif %}
+
+              {% if block.settings.description != blank %}
+                <p class="corp-brand-slideshow__text">
+                  {{ block.settings.description }}
+                </p>
+              {% endif %}
+
+              <div class="corp-brand-slideshow__stats">
+                {% for i in (1..3) %}
+                  {% capture stat_title %}stat_{{ i }}_value{% endcapture %}
+                  {% capture stat_text %}stat_{{ i }}_title{% endcapture %}
+
+                  {% if block.settings[stat_title] != blank %}
+                    <div class="corp-brand-slideshow__stat">
+                      <strong>{{ block.settings[stat_title] }}</strong>
+                      <span>{{ block.settings[stat_text] }}</span>
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+
+            <div class="corp-brand-slideshow__visual">
+              {% if block.settings.slide_image != blank %}
+                {{
+                  block.settings.slide_image
+                  | image_url: width: 1600
+                  | image_tag: loading: 'lazy', class: 'corp-brand-slideshow__image'
+                }}
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+
+      {% if slide_blocks.size > 1 %}
+        <button
+          class="corp-brand-slideshow__arrow corp-brand-slideshow__prev"
+          type="button"
+          aria-label="Previous slide"
+          data-slideshow-prev
+        >
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+
+        <button
+          class="corp-brand-slideshow__arrow corp-brand-slideshow__next"
+          type="button"
+          aria-label="Next slide"
+          data-slideshow-next
+        >
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <div
+          class="corp-brand-slideshow__dots"
+          data-slideshow-dots
+        ></div>
+      {% endif %}
+    </section>
+
+    <!-- Product Category Filters -->
+    {% if filter_blocks.size > 0 %}
+      <div class="brand-template-products__filters">
+        {% for block in filter_blocks %}
+          <button
+            type="button"
+            class="brand-template-products__filter{% if forloop.first %} is-active{% endif %}"
+            data-filter="{{ block.settings.filter_key | escape }}"
+            {{ block.shopify_attributes }}
+          >
+            {{ block.settings.filter_label }}
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- Product Collection -->
+    {% if section.settings.selected_collection != blank %}
+      {% assign selected_collection = section.settings.selected_collection %}
+
+      <div class="brand-template-products__grid">
+        {% for product in selected_collection.products limit: section.settings.product_limit %}
+          <div
+            class="brand-template-products__product"
+            data-product-tags="{{ product.tags | join: ',' | escape }}"
+          >
+            {% render 'custom-product-card', product: product %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brand Fine Japan pages",
+  "class": "theme-filter-container",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Product collection"
+    },
+    {
+      "type": "collection",
+      "id": "selected_collection",
+      "label": "Select collection"
+    },
+    {
+      "type": "range",
+      "id": "product_limit",
+      "label": "Number of products",
+      "min": 2,
+      "max": 32,
+      "step": 1,
+      "default": 8
+    }
+  ],
+  "blocks": [
+    {
+      "type": "filter",
+      "name": "Product filter",
+      "settings": [
+        {
+          "type": "text",
+          "id": "filter_label",
+          "label": "Filter label",
+          "default": "Category"
+        },
+        {
+          "type": "text",
+          "id": "filter_key",
+          "label": "Product tag",
+          "info": "Enter the Shopify product tag used for filtering. Leave blank for All."
+        }
+      ]
+    },
+    {
+      "type": "brand_slide",
+      "name": "Brand slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "slide_image",
+          "label": "Slide image"
+        },
+        {
+          "type": "text",
+          "id": "eyebrow",
+          "label": "Eyebrow",
+          "default": "BRAND HIGHLIGHT"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "The Japanese lineup, made for the U.S."
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Discover our carefully selected Japanese products."
+        },
+        {
+          "type": "text",
+          "id": "stat_1_value",
+          "label": "Stat 1 value",
+          "default": "100%"
+        },
+        {
+          "type": "text",
+          "id": "stat_1_title",
+          "label": "Stat 1 title",
+          "default": "Made in Japan"
+        },
+        {
+          "type": "text",
+          "id": "stat_2_value",
+          "label": "Stat 2 value",
+          "default": "Quality"
+        },
+        {
+          "type": "text",
+          "id": "stat_2_title",
+          "label": "Stat 2 title",
+          "default": "Trusted products"
+        },
+        {
+          "type": "text",
+          "id": "stat_3_value",
+          "label": "Stat 3 value",
+          "default": "Since"
+        },
+        {
+          "type": "text",
+          "id": "stat_3_title",
+          "label": "Stat 3 title",
+          "default": "Japanese heritage"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Fine Japan pages",
+      "blocks": [
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "All",
+            "filter_key": ""
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Beauty & collagen",
+            "filter_key": "beauty-collagen"
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Heart & circulation",
+            "filter_key": "heart-circulation"
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Immune & vitality",
+            "filter_key": "immune-vitality"
+          }
+        },
+        {
+          "type": "filter",
+          "settings": {
+            "filter_label": "Daily nutrition",
+            "filter_key": "daily-nutrition"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

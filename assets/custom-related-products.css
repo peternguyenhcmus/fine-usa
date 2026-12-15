@@ -1,0 +1,33 @@
+/* by hao.nguyen@fineusa.com */
+
+/* DESKTOP */
+
+/* container */
+.product-recommendations-container.product-slider .wide-container {
+    max-width: 1200px !important;
+    padding-bottom: 80px;
+}
+
+.product-slider .swiper-container .swiper-wrapper {
+    margin-top: 0;
+}
+
+/* background */
+.product-recommendations-container {
+    background-color: #faf9f8;
+}
+
+/* heading */
+.product-recommendations-container h2 {
+    color: var(--heading-color) !important;
+    font-size: var(--heading-size) !important;
+    padding-bottom: 20px;
+}
+
+
+@media screen and (max-width: 767px) {
+    /* heading */
+    .product-recommendations-container h2  {
+        font-size: var(--heading-size-mb) !important;
+    }
+}

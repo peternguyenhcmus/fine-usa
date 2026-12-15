@@ -1,0 +1,53 @@
+/* by hao.nguyen@fineusa.com */
+
+/* FOOTER ON DESKTOP */
+.section-footer {
+  background: #232584;
+}
+
+@media (min-width: 768px) {
+  /*** Fotter only desktop ***/
+
+  /* image certificate */
+  .section-image-with-text-overlay .rimage-outer-wrapper.fg-container {
+    width: 1000px;
+    max-height: unset !important;
+    max-width: 1200px !important;
+  }
+
+  .section-spacing.fg-container {
+    /* padding: 0; */
+  }
+
+  .section-footer .section-footer__row--blocks {
+    padding-top: 70px;
+  }
+
+  .section-footer .section-footer__row-lower {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .section-footer__logo {
+    display: block;
+    width: var(--footer-logo-width-desktop, 180px);
+    max-width: 100%;
+    padding-bottom: 20px;
+  }
+
+  .section-footer__logo-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+/* Footer Logo */
+
+@media screen and (max-width: 767px) {
+  .section-footer__logo {
+    width: var(--footer-logo-width-mobile, 140px);
+    padding-bottom: 10px;
+  }
+}

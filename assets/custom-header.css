@@ -1,0 +1,439 @@
+/* by hao.nguyen@fineusa.com */
+
+/* ---HEADER ON DESKTOP--- */
+
+/* MENU CONTAINER */
+.site-control.nav-opaque, .site-control.nav-opaque:hover {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e6e4e2;
+}
+
+.w-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  background-color: #ffffff
+} 
+
+.cc-announcement {
+    background-color: #232584;
+}
+
+.cc-announcement .cc-announcement__inner {
+  font-weight: 500;
+}
+
+
+/* MENU ITEM */
+.site-control .site-control__inner a, .site-control .site-control__inner .disclosure__toggle {
+  color: #403d3c !important;
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+.site-control.nav-inline-desktop:hover .site-control__inner a {
+  color: #232584 !important;
+}
+
+/* MENU ITEM HOVER & ACTIVE */
+.site-control.nav-inline-desktop:hover .site-control__inner .site-control__inline-links a{
+  color: unset !important;
+  fill: unset !important;
+}
+
+.site-control .site-control__inner a.active, .site-control.nav-inline-desktop .site-control__inner .nav-row a:hover, .site-control.nav-inline-desktop:hover .site-control__inner svg {
+  color: #232584 !important;
+}
+
+.site-control.nav-inline-desktop .site-control__inner .nav-row .tier-1 ul>li>a:hover:after, .site-control.nav-inline-desktop .site-control__inner .nav-row .tier-1 ul>li>a.expanded:after, .site-control.nav-inline-desktop .site-control__inner .nav-row .tier-1 ul>li>a.active:after {
+  background-color: #232584
+}
+
+.site-control__inline-links .contains-children .has-children::after {
+  background-color: transparent !important;
+}
+
+.site-control .site-control__inner .nav-account {
+  font-weight: 500;
+}
+
+.nav-right-side .nav-account:hover {
+  color: #232584 !important;
+  fill: #232584 !important;
+}
+
+/* MENU CHILD */
+
+/* - container & background */
+.site-control.nav-inline-desktop .site-control__inner .nav-row .contains-children .nav-rows {
+  background-color: #ffffff;
+  border-top: none;
+  border: 1px solid #e6e4e2;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+/* - child item */
+.site-control.nav-inline-desktop .site-control__inner .nav-row .contains-children .nav-rows a {
+  color: #403d3c !important;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 9px 12px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.site-control.nav-inline-desktop .site-control__inner .nav-row .contains-children .nav-rows a:hover {
+  color: #232584 !important;
+  background-color: #F3F3FB;
+  opacity: 1;
+}
+
+/* HOT SALE MENU */
+.site-control__inline-links li > a[href="/collections/under-50"],
+.site-control__inline-links li > a[href="/collections/under-50"]:hover,
+.site-control__inline-links li > a[href="/collections/under-50"]:focus,
+.site-control__inline-links li > a[href="/collections/under-50"]:active {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  padding: 8px 16px;
+
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 600;
+
+  background: linear-gradient(
+    90deg,
+    #d70606 0%,
+    #9c0000 100%
+  ) !important;
+
+  border: none !important;
+  border-radius: 2px;
+
+  text-decoration: none !important;
+  box-shadow: none !important;
+
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* - remove menu underline */
+.site-control__inline-links li > a[href="/collections/under-50"]::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* - light sweep */
+.site-control__inline-links li > a[href="/collections/under-50"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+
+  width: 50%;
+  height: 100%;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+
+  transform: skewX(-25deg);
+  animation: saleLight 2s ease-in-out infinite;
+}
+
+@keyframes saleLight {
+  0%, 60% {
+    left: -100%;
+  }
+
+  100% {
+    left: 150%;
+  }
+}
+
+/* - hover */
+.site-control__inline-links li > a[href="/collections/under-50"]:hover {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    90deg,
+    #ed1111 0%,
+    #b50000 100%
+  ) !important;
+
+  text-decoration: none !important;
+}
+
+/* MENU MillMOIST */
+.site-control__inline-links li:has(> a[href="/collections/millmoist"]) {
+  position: relative;
+}
+
+.site-control__inline-links li:has(> a[href="/collections/millmoist"])::after{
+  content: "NEW";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #b50000;
+  color: #fff !important;
+  font-family: Montserrat, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  vertical-align: 2px;
+  position: absolute;
+  top: 0;
+  right: 70px;
+}
+
+.nav-body.main-nav a[href="/collections/millmoist"]::after{
+  content: "NEW";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #b50000;
+  color: #fff !important;
+  font-family: Montserrat, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  vertical-align: 2px;
+  position: absolute;
+  top: 0;
+}
+
+/* MENU BEST SELLER */
+.site-control__inline-links li:has(> a[href="/collections/best-sellers"]) {
+  position: relative;
+}
+
+.site-control__inline-links li:has(> a[href="/collections/best-sellers"])::after{
+  content: "HOT";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #b50000;
+  color: #fff !important;
+  font-family: Montserrat, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  vertical-align: 2px;
+  position: absolute;
+  top: 0;
+  right: 70px;
+}
+
+.nav-body.main-nav a[href="/collections/best-sellers"]::after{
+  content: "HOT";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #b50000;
+  color: #fff !important;
+  font-family: Montserrat, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  vertical-align: 2px;
+  position: absolute;
+  top: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .nav-inline-desktop .logo {
+    width: 200px;
+  }
+}
+ 
+/* ---HEADER ON MOBILE--- */
+@media screen and (max-width: 767px) {
+  /* MENU CONTAINER */
+  .cc-announcement .cc-announcement__inner {
+    padding: 10px 20px;
+    line-height: 1.4em;
+  }
+
+  .site-control .menu {
+    background-color: #232584;
+  }
+
+  .modal-active[data-modal-id=page-menu] .site-control .site-control__inner .menu .icon-menu .icon-menu__bar, .modal-active[data-modal-id=added-to-cart] .site-control .site-control__inner .menu .icon-menu .icon-menu__bar, .nav-mega-open .site-control .site-control__inner .menu .icon-menu .icon-menu__bar {
+    background: #fff !important
+  }
+
+  /* - background */
+  #page-menu {
+    background-color: #ffffff;
+  }
+
+  #page-menu>.inner {
+    padding-left: 20px;
+    padding-right: 20px
+  }
+
+  /* MENU ITEM */
+  #page-menu .main-nav {
+    margin-bottom: 0;
+  }
+
+  #page-menu .main-nav, #page-menu .nav-footer-links .nav-footer-links__link {
+    color: #1a1918;
+    font-size: 17px !important;
+    font-weight: 600;
+  }
+
+  #page-menu .nav-footer-links, #page-menu .nav-ctas {
+    padding-top: 10px;
+  }
+
+  #page-menu .main-nav li {
+    margin-bottom: 15px;
+  }
+
+  #page-menu .main-nav li a {
+    color: #1a1918;
+    font-size: 17px;
+  }
+
+  #page-menu .main-nav li a:hover {
+    color: #232584;
+  }
+
+  /* MENU ITEM CHILD */
+  #page-menu .main-nav li.main-nav__back {
+    margin-bottom: 17px;
+  }
+
+  #page-menu .main-nav li li a {
+    color: #232584;
+    font-size: 17px !important;
+  }
+
+  /* - menu item icon arrow */
+  #page-menu a .arr:not(.arr--small) {
+    width: 25px;
+    height: 25px;
+  }
+
+  /* HOT SALE MENU MOBILE */
+  .nav.main-nav li > a[href="/collections/under-50"],
+  .nav.main-nav li > a[href="/collections/under-50"]:hover,
+  .nav.main-nav li > a[href="/collections/under-50"]:focus,
+  .nav.main-nav li > a[href="/collections/under-50"]:active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    padding: 5px 25px;
+    margin-bottom: -5px;
+
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    font-size: 15px !important;
+    font-weight: 600;
+    line-height: 20px !important;
+
+    background: linear-gradient(
+      90deg,
+      #d70606 0%,
+      #9c0000 100%
+    ) !important;
+
+    border: none !important;
+    border-radius: 2px;
+
+    text-decoration: none !important;
+    box-shadow: none !important;
+
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  /* - remove menu underline */
+  .nav.main-nav li > a[href="/collections/under-50"]::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  /* - light sweep */
+  .nav.main-nav li > a[href="/collections/under-50"]::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      120deg,
+      transparent,
+      rgba(255, 255, 255, 0.5),
+      transparent
+    );
+
+    transform: skewX(-25deg);
+    animation: saleLight 2s ease-in-out infinite;
+  }
+
+  @keyframes saleLight {
+    0%, 60% {
+      left: -100%;
+    }
+
+    100% {
+      left: 150%;
+    }
+  }
+
+  /* - hover */
+  .nav.main-nav li > a[href="/collections/under-50"]:hover {
+    color: #ffffff !important;
+
+    background: linear-gradient(
+      90deg,
+      #ed1111 0%,
+      #b50000 100%
+    ) !important;
+
+    text-decoration: none !important;
+  }
+
+  /* BANNER PROMOTION */
+  .nav-ctas__cta {
+    border-radius: 16px;
+  }
+
+  .nav-ctas__cta .overlay-type {
+    min-height: 175px;
+  }
+
+  /* ICON SEARCH, ICON CART */
+  .modal-active[data-modal-id=page-menu] .site-control .site-control__inner svg,  .modal-active[data-modal-id=page-menu] .site-control .site-control__inner .cart {
+    fill: #232584 !important;
+    color: #232584 !important;
+  }
+
+}
+
