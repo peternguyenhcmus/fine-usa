@@ -1,43 +1,52 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+File này hướng dẫn Claude Code (claude.ai/code) khi làm việc với repo này.
 
-## What this is
+## Dự án là gì
 
-A Shopify theme for the FINE USA store (`fine-usa.myshopify.com`), pulled from the store with Shopify CLI. It is based on the **Showcase 7.1.0** theme (Pixel Union) and customized. There is no package.json, build step, linter or test suite, and the folder is not a git repository. Edits to files here are the source of truth only after they are pushed to the store.
+Theme Shopify cho cửa hàng FINE USA (`fine-usa.myshopify.com`), được pull về bằng Shopify CLI. Theme dựa trên **Showcase 7.1.0** (Pixel Union) và đã được tùy biến. Không có package.json, bước build, linter hay test. Thư mục này là git repository, nhưng nguồn chính thức vẫn là store: thay đổi chỉ có hiệu lực sau khi push lên store.
 
-## Commands
+## Lệnh
 
-Use Shopify CLI (run from the repo root):
+Chạy từ thư mục gốc của repo:
 
-- `shopify theme dev --store fine-usa.myshopify.com` starts a local preview with hot reload. The `.shopify/dev` folder holds its session data, so don't edit it.
-- `shopify theme check` lints the Liquid code.
-- `shopify theme pull` / `shopify theme push` sync with the store. Pull before editing if someone may have changed the theme in the Shopify admin. Push to an unpublished or development theme, not the live one, unless asked to.
+- `shopify theme dev --store fine-usa.myshopify.com`: preview local có hot reload. Không sửa `.shopify/dev` (dữ liệu phiên).
+- `shopify theme check`: kiểm tra lỗi code Liquid.
+- `shopify theme pull` / `shopify theme push`: đồng bộ với store. Pull trước khi sửa nếu có thể ai đó đã đổi theme trong admin. Chỉ push lên theme unpublished hoặc development, không push lên theme live trừ khi được yêu cầu.
 
-## Architecture
+## Kiến trúc
 
-Standard Shopify OS 1.0 layout: `layout/` → `templates/` → `sections/` → `snippets/`, with `assets/`, `config/` and `locales/`.
+Cấu trúc Shopify OS 1.0 chuẩn (`layout/`, `templates/`, `sections/`, `snippets/`, `assets/`, `config/`, `locales/`).
 
-- `layout/theme.liquid` is the main shell. It renders `head-tag`, `header`, `{{ content_for_layout }}`, `popup`, `footer` and `body-end-tag`. `theme.pagefly.liquid` is the layout PageFly pages use. `gift_card` and `password` layouts are separate.
-- `templates/*.json` pick which sections appear on each page type. Page-specific variants are named `page.<handle>.json` (e.g. `page.corporate-site.json`, `page.brand-fine-japan.json`). A few templates (`gift_card`, `page.yotpo-subscriptions-manager`) are `.liquid`.
-- `config/settings_schema.json` defines the theme settings. `config/settings_data.json` holds the live values, and the Shopify admin editor overwrites it. Avoid hand-editing it.
+- `layout/theme.liquid` là khung chính. `theme.pagefly.liquid` là layout cho các trang PageFly. Layout `gift_card` và `password` tách riêng.
+- Template riêng cho từng trang đặt tên `page.<handle>.json` (ví dụ `page.corporate-site.json`). `gift_card` và `page.yotpo-subscriptions-manager` là file `.liquid`.
+- `config/settings_data.json` chứa giá trị live và editor trong admin sẽ ghi đè nó, nên không sửa tay. Setting mới định nghĩa trong `config/settings_schema.json`.
 
-### Two kinds of code live side by side
+### Code stock và code custom
 
-1. **Stock Showcase theme**: `main-*.liquid` sections, `theme.js`, `vendor.min.js`, `styles.css.liquid`, and the stock snippets. Change these as little as possible, because it keeps the theme easy to compare with upstream.
-2. **FINE custom code**, always prefixed `custom-` or `corp-site-`:
-   - Custom sections: `sections/corp-site-*.liquid` (the corporate site page), `custom-*.liquid`, `brand-fine-japan.liquid`.
-   - Each custom section loads its own stylesheet at the top of the file with `{{ 'custom-xxx.css' | asset_url | stylesheet_tag }}`. The CSS file name matches the section name (e.g. `corp-site-about-us.liquid` → `assets/custom-corp-site-about-us.css`). Page-level JS (e.g. `custom-corp-site-products.js`) is loaded the same way.
-   - Section schema settings, such as colors, are passed to CSS through inline custom properties on the root element (e.g. `--about-bg`, `--about-accent`). The CSS reads these variables, so there are no hard-coded colors.
-   - Global custom styling is loaded from `sections/header.liquid` (`custom-header.css`, `custom-theme-style.css`). Form styles load from `layout/theme.liquid` (`custom-form-style.css/js`).
-   - `snippets/custom-product-card.liquid` is the custom product card.
+1. **Stock Showcase**: các section `main-*.liquid`, `theme.js`, `vendor.min.js`, `styles.css.liquid` và các snippet gốc. Hạn chế sửa tối đa để dễ so sánh với bản upstream.
+2. **Code custom của FINE**, luôn có prefix `custom-` hoặc `corp-site-`:
+   - Section: `sections/corp-site-*.liquid` (trang corporate site), `custom-*.liquid`, `brand-fine-japan.liquid`.
+   - Mỗi custom section tự load stylesheet ở đầu file bằng `{{ 'custom-xxx.css' | asset_url | stylesheet_tag }}`. Tên CSS khớp tên section (`corp-site-about-us.liquid` → `assets/custom-corp-site-about-us.css`). JS cấp trang (ví dụ `custom-corp-site-products.js`) load theo cách tương tự.
+   - Setting trong schema (như màu) được truyền vào CSS qua custom property inline trên phần tử gốc (ví dụ `--about-bg`). CSS đọc các biến này, không hard-code màu.
+   - Style custom toàn cục load từ `sections/header.liquid` (`custom-header.css`, `custom-theme-style.css`). Style form load từ `layout/theme.liquid` (`custom-form-style.css/js`).
+   - `snippets/custom-product-card.liquid` là product card custom.
 
-### Third-party app files (do not hand-edit)
+### Quy ước khi viết code custom mới
 
-- **PageFly** (page builder): `assets/pagefly.*.css`, `sections/pf-*.liquid`, `sections/pagefly-section.liquid`, `snippets/pagefly-*.liquid` and `snippets/pf-*-css.liquid`, `templates/product.pf-*.json`. The app generates and overwrites these.
-- **Opinew** (reviews): `opinew_*` sections and snippets.
+Khi tạo section hoặc page mới, dùng skill `new-custom-section` (`.claude/skills/new-custom-section/SKILL.md`). Section mẫu chuẩn là `custom-wellness`. Tóm tắt:
+
+- **BEM**: block = class của section, element `__element`, modifier `--modifier`, chỉ một cấp element. Không dùng lại class của theme stock hay của section khác.
+- **Màu**: chủ đạo navy `#232584` (hover `#1b1c66`, nền nhạt `#f3f3fb`); chữ nội dung `#403d3c`, tiêu đề `#1a1918`, chữ phụ `#807d7b`; viền `#e6e4e2`; nền xen kẽ `#faf9f8`; đỏ cảnh báo `#b50000`. Không thêm màu xám khác.
+- **Chữ**: Montserrat / `var(--font-display)`, weight mặc định 600. **Spacing**: bội của 4. **Radius**: 16px cho card, 999px cho pill. **Container**: `max-width: 1200px`.
+- **Responsive**: desktop-first, mobile dùng `@media screen and (max-width: 767px)`, kèm setting schema riêng `_mb` / `_mobile`.
+
+### File của app bên thứ ba (không sửa tay, app sẽ ghi đè)
+
+- **PageFly**: `assets/pagefly.*.css`, `sections/pf-*.liquid`, `sections/pagefly-section.liquid`, `snippets/pagefly-*.liquid`, `snippets/pf-*-css.liquid`, `templates/product.pf-*.json`.
+- **Opinew** (reviews): các section và snippet `opinew_*`.
 - **Yotpo** subscriptions: `page.yotpo-subscriptions-manager.liquid`.
 
 ### Locales
 
-`locales/en.default.json` is the default. Put any new user-facing string in it and use the `t` filter. Other language files (da, de, es, fr, it, nl, pt-BR, pt-PT) come from the base theme.
+Chuỗi hiển thị mới thêm vào `locales/en.default.json` và dùng filter `t`. Các file ngôn ngữ khác đến từ theme gốc.
