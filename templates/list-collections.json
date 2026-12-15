@@ -11,7 +11,88 @@
   "sections": {
     "main": {
       "type": "main-list-collections",
-      "settings": {}
+      "blocks": {
+        "image_x3hPaY": {
+          "type": "image",
+          "settings": {
+            "collection": "under-50"
+          }
+        },
+        "image_Czq4E9": {
+          "type": "image",
+          "settings": {
+            "collection": "millmoist"
+          }
+        },
+        "image_HpA7LV": {
+          "type": "image",
+          "settings": {
+            "collection": "crane"
+          }
+        },
+        "image_JhbDCp": {
+          "type": "image",
+          "settings": {
+            "collection": "fine-japan-usa"
+          }
+        },
+        "image_xXamaA": {
+          "type": "image",
+          "settings": {
+            "collection": "new-arrivals"
+          }
+        },
+        "image_EPfhk3": {
+          "type": "image",
+          "settings": {
+            "collection": "energy-focus"
+          }
+        },
+        "image_XGy3WY": {
+          "type": "image",
+          "settings": {
+            "collection": "best-sellers"
+          }
+        },
+        "image_PXGM9k": {
+          "type": "image",
+          "settings": {
+            "collection": "natural-beauty"
+          }
+        },
+        "image_bKNFfJ": {
+          "type": "image",
+          "settings": {
+            "collection": "vegan"
+          }
+        }
+      },
+      "block_order": [
+        "image_x3hPaY",
+        "image_Czq4E9",
+        "image_HpA7LV",
+        "image_JhbDCp",
+        "image_xXamaA",
+        "image_EPfhk3",
+        "image_XGy3WY",
+        "image_PXGM9k",
+        "image_bKNFfJ"
+      ],
+      "settings": {
+        "title": "Collections",
+        "layout": "rows",
+        "grid": 3,
+        "grid_mobile": "1",
+        "collections_per_page": 24,
+        "display_type": "selected",
+        "card_accent": "#232584",
+        "subtitle_color": "#232584",
+        "title_color": "#1a1918",
+        "subtitle_size": 16,
+        "title_size": 32,
+        "subtitle_size_mb": 13,
+        "title_size_mb": 20
+      }
     }
   },
   "order": [

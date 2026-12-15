@@ -11,12 +11,11 @@
 {{ 'custom-main-list-collections.css' | asset_url | stylesheet_tag }}
 
 {%- comment -%}
-  Demo subtitle, will be replaced by the collection subtitle later.
+  Subtitle comes from the collection metafield custom.sub_title.
   Card markup is inline for now. The original child snippets are temporarily hidden:
     render 'collection-block', collection: collection, product_class: product_class, i: forloop.index
     render 'onboarding-collection-block', product_class: product_class, i: forloop.index
 {%- endcomment -%}
-{%- assign demo_subtitle = 'Đẩy lùi lão hoá da' -%}
 
 <div
   class="custom-main-list-collections custom-main-list-collections--{{ section.settings.layout }}"
@@ -46,13 +45,16 @@
         <div class="custom-main-list-collections__grid">
           {%- for collection in collections -%}
             {%- assign image = collection.featured_image -%}
+            {%- assign subtitle = collection.metafields.custom.sub_title.value -%}
             <a
               class="custom-main-list-collections__card"
               href="{{ collection.url }}"
               aria-label="{{ collection.title | escape }}"
               data-cc-animate-click
             >
-              <span class="custom-main-list-collections__subtitle">{{ demo_subtitle }}</span>
+              {%- if subtitle != blank -%}
+                <span class="custom-main-list-collections__subtitle">{{ subtitle | escape }}</span>
+              {%- endif -%}
               <span class="custom-main-list-collections__title">{{ collection.title }}</span>
               <span class="custom-main-list-collections__arrow" aria-hidden="true">
                 <i class="fa-solid fa-arrow-right"></i>
@@ -83,7 +85,6 @@
           {%- if collection == blank -%}
             {% comment %} Onboarding placeholder (no collection selected yet) {% endcomment %}
             <div class="custom-main-list-collections__card" {{ block.shopify_attributes }}>
-              <span class="custom-main-list-collections__subtitle">{{ demo_subtitle }}</span>
               <span class="custom-main-list-collections__title">{{ 'onboarding.collection.title' | t }}</span>
               <span class="custom-main-list-collections__arrow" aria-hidden="true">
                 <i class="fa-solid fa-arrow-right"></i>
@@ -95,6 +96,7 @@
             </div>
           {%- else -%}
             {%- assign image = collection.featured_image -%}
+            {%- assign subtitle = collection.metafields.custom.sub_title.value -%}
             <a
               class="custom-main-list-collections__card"
               href="{{ collection.url }}"
@@ -102,7 +104,9 @@
               data-cc-animate-click
               {{ block.shopify_attributes }}
             >
-              <span class="custom-main-list-collections__subtitle">{{ demo_subtitle }}</span>
+              {%- if subtitle != blank -%}
+                <span class="custom-main-list-collections__subtitle">{{ subtitle | escape }}</span>
+              {%- endif -%}
               <span class="custom-main-list-collections__title">{{ collection.title }}</span>
               <span class="custom-main-list-collections__arrow" aria-hidden="true">
                 <i class="fa-solid fa-arrow-right"></i>
