@@ -1,5 +1,5 @@
 {% unless section.settings.title == blank %}
-  <div class="central">
+  <div class="central custom-main-list-collections__heading">
     <div class="content {% unless settings.coll_content_bg_show %}transparent{% endunless %}">
       <h1 class="feature-header feature-header__no-gap" data-cc-animate>
         {{ section.settings.title | escape }}
@@ -8,47 +8,119 @@
   </div>
 {% endunless %}
 
-<div class="wide-container half-gutter" data-section-type="list-collections" data-cc-animate data-cc-animate-delay="0.2s">
-  {%- if section.settings.layout == 'rows' -%}
-    {%- if section.settings.grid == 2 -%}
-      {%- assign product_class = 'column half' -%}
-    {%- elsif section.settings.grid == 3 -%}
-      {%- assign product_class = 'column third' -%}
-    {%- else -%}
-      {%- assign product_class = 'column quarter' -%}
-    {%- endif -%}
-  {%- endif -%}
+{{ 'custom-main-list-collections.css' | asset_url | stylesheet_tag }}
 
-  {% if section.settings.display_type == 'all' %}
+{%- comment -%}
+  Demo subtitle, will be replaced by the collection subtitle later.
+  Card markup is inline for now. The original child snippets are temporarily hidden:
+    render 'collection-block', collection: collection, product_class: product_class, i: forloop.index
+    render 'onboarding-collection-block', product_class: product_class, i: forloop.index
+{%- endcomment -%}
+{%- assign demo_subtitle = 'Đẩy lùi lão hoá da' -%}
 
-    {%- paginate collections by section.settings.collections_per_page -%}
-      <div data-cc-animate class="product-list product-list--{{ section.settings.layout }} {% if section.settings.layout == 'columns' %}jiggly-split dynamic-col-{{ section.settings.grid }}{% else %}grid--uniform{% endif %}">
-        {%- for collection in collections -%}
-          {%- render 'collection-block', collection: collection, product_class: product_class, i: forloop.index -%}
-        {%- endfor -%}
-      </div>
+<div
+  class="custom-main-list-collections custom-main-list-collections--{{ section.settings.layout }}"
+  data-section-type="list-collections"
+  data-cc-animate
+  data-cc-animate-delay="0.2s"
+  style="
+    {% comment %} DESKTOP {% endcomment %}
+    --card-accent: {{ section.settings.card_accent }};
+    --subtitle-color: {{ section.settings.subtitle_color }};
+    --title-color: {{ section.settings.title_color }};
+    --subtitle-size: {{ section.settings.subtitle_size }}px;
+    --title-size: {{ section.settings.title_size }}px;
+    --grid-columns: {{ section.settings.grid }};
 
-      {%- if paginate.pages > 1 -%}
-        <div data-cc-animate class="pagination">
-          {{ paginate | default_pagination }}
+    {% comment %} MOBILE {% endcomment %}
+    --subtitle-size-mb: {{ section.settings.subtitle_size_mb }}px;
+    --title-size-mb: {{ section.settings.title_size_mb }}px;
+    --grid-columns-mb: {{ section.settings.grid_mobile }};
+  "
+>
+  <div class="custom-main-list-collections__container">
+
+    {% if section.settings.display_type == 'all' %}
+
+      {%- paginate collections by section.settings.collections_per_page -%}
+        <div class="custom-main-list-collections__grid">
+          {%- for collection in collections -%}
+            {%- assign image = collection.featured_image -%}
+            <a
+              class="custom-main-list-collections__card"
+              href="{{ collection.url }}"
+              aria-label="{{ collection.title | escape }}"
+              data-cc-animate-click
+            >
+              <span class="custom-main-list-collections__subtitle">{{ demo_subtitle }}</span>
+              <span class="custom-main-list-collections__title">{{ collection.title }}</span>
+              <span class="custom-main-list-collections__arrow" aria-hidden="true">
+                <i class="fa-solid fa-arrow-right"></i>
+              </span>
+              <span class="custom-main-list-collections__image">
+                {%- if image != blank -%}
+                  {{ image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '400, 600, 800', alt: collection.title }}
+                {%- else -%}
+                  {{ 'collection-1' | placeholder_svg_tag: 'custom-main-list-collections__placeholder' }}
+                {%- endif -%}
+              </span>
+            </a>
+          {%- endfor -%}
         </div>
-      {%- endif -%}
-    {%- endpaginate -%}
 
-  {% else %}
+        {%- if paginate.pages > 1 -%}
+          <div data-cc-animate class="pagination">
+            {{ paginate | default_pagination }}
+          </div>
+        {%- endif -%}
+      {%- endpaginate -%}
 
-      <div data-cc-animate class="product-list product-list--{{ section.settings.layout }} {% if section.settings.layout == 'columns' %}jiggly-split dynamic-col-{{ section.settings.grid }}{% else %}grid--uniform{% endif %}">
-        {% for block in section.blocks %}
+    {% else %}
+
+      <div class="custom-main-list-collections__grid">
+        {%- for block in section.blocks -%}
           {%- assign collection = collections[block.settings.collection] -%}
           {%- if collection == blank -%}
-            {%- render 'onboarding-collection-block', product_class: product_class, i: forloop.index -%}
-          {% else %}
-            {%- render 'collection-block', collection: collection, product_class: product_class, i: forloop.index -%}
-          {% endif %}
+            {% comment %} Onboarding placeholder (no collection selected yet) {% endcomment %}
+            <div class="custom-main-list-collections__card" {{ block.shopify_attributes }}>
+              <span class="custom-main-list-collections__subtitle">{{ demo_subtitle }}</span>
+              <span class="custom-main-list-collections__title">{{ 'onboarding.collection.title' | t }}</span>
+              <span class="custom-main-list-collections__arrow" aria-hidden="true">
+                <i class="fa-solid fa-arrow-right"></i>
+              </span>
+              <span class="custom-main-list-collections__image">
+                {%- capture placeholder_svg_name %}collection-{{ forloop.index | modulo: 6 | plus: 1 }}{% endcapture -%}
+                {{ placeholder_svg_name | placeholder_svg_tag: 'custom-main-list-collections__placeholder' }}
+              </span>
+            </div>
+          {%- else -%}
+            {%- assign image = collection.featured_image -%}
+            <a
+              class="custom-main-list-collections__card"
+              href="{{ collection.url }}"
+              aria-label="{{ collection.title | escape }}"
+              data-cc-animate-click
+              {{ block.shopify_attributes }}
+            >
+              <span class="custom-main-list-collections__subtitle">{{ demo_subtitle }}</span>
+              <span class="custom-main-list-collections__title">{{ collection.title }}</span>
+              <span class="custom-main-list-collections__arrow" aria-hidden="true">
+                <i class="fa-solid fa-arrow-right"></i>
+              </span>
+              <span class="custom-main-list-collections__image">
+                {%- if image != blank -%}
+                  {{ image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '400, 600, 800', alt: collection.title }}
+                {%- else -%}
+                  {{ 'collection-1' | placeholder_svg_tag: 'custom-main-list-collections__placeholder' }}
+                {%- endif -%}
+              </span>
+            </a>
+          {%- endif -%}
         {%- endfor -%}
       </div>
 
-  {% endif %}
+    {% endif %}
+  </div>
 </div>
 
 
@@ -89,6 +161,22 @@
         "default": 3
       },
       {
+        "type": "select",
+        "id": "grid_mobile",
+        "label": "Collections per row (mobile)",
+        "options": [
+          {
+            "value": "1",
+            "label": "1"
+          },
+          {
+            "value": "2",
+            "label": "2"
+          }
+        ],
+        "default": "1"
+      },
+      {
         "type": "range",
         "id": "collections_per_page",
         "label": "Collections per page",
@@ -116,6 +204,76 @@
       {
         "type": "paragraph",
         "content": "All of your collections are listed by default. To customize your list, choose 'Selected' and add collections."
+      },
+      {
+        "type": "header",
+        "content": "Card style"
+      },
+      {
+        "type": "color",
+        "id": "card_accent",
+        "label": "Card gradient color",
+        "default": "#232584"
+      },
+      {
+        "type": "color",
+        "id": "subtitle_color",
+        "label": "Subtitle color",
+        "default": "#232584"
+      },
+      {
+        "type": "color",
+        "id": "title_color",
+        "label": "Title color",
+        "default": "#1a1918"
+      },
+      {
+        "type": "header",
+        "content": "Desktop"
+      },
+      {
+        "type": "range",
+        "id": "subtitle_size",
+        "label": "Subtitle size",
+        "min": 12,
+        "max": 24,
+        "step": 1,
+        "unit": "px",
+        "default": 16
+      },
+      {
+        "type": "range",
+        "id": "title_size",
+        "label": "Title size",
+        "min": 20,
+        "max": 56,
+        "step": 2,
+        "unit": "px",
+        "default": 32
+      },
+      {
+        "type": "header",
+        "content": "Mobile"
+      },
+      {
+        "type": "range",
+        "id": "subtitle_size_mb",
+        "label": "Subtitle size",
+        "min": 12,
+        "max": 20,
+        "step": 1,
+        "unit": "px",
+        "default": 13
+      },
+      {
+        "type": "range",
+        "id": "title_size_mb",
+        "label": "Title size",
+        "min": 16,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "default": 20
       }
     ],
     "blocks": [
