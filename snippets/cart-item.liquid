@@ -16,7 +16,7 @@
         <div class="title">
           <a data-cc-animate-click href="{{ item.url }}">
             <span class="product-title">{{ item.product.title }}</span>
-            {% unless item.product.has_only_default_variant %}{{ item.variant.title }}{% endunless %}
+            {% unless item.product.has_only_default_variant %}<span class="cart-item__variant">{{ item.variant.title }}</span>{% endunless %}
           </a>
         </div>
 
@@ -36,6 +36,9 @@
       <div class="item-price">
         {% if item.original_line_price > item.final_line_price %}
           <div class="original-price theme-money">{%- render "price", price: item.original_price, disable_currency_code: true -%}</div>
+          <div class="theme-money">{%- render "price", price: item.final_price, disable_currency_code: true -%}</div>
+        {% elsif item.variant.compare_at_price > item.final_price %}
+          <div class="cart-item__compare theme-money">{%- render "price", price: item.variant.compare_at_price, disable_currency_code: true -%}</div>
           <div class="theme-money">{%- render "price", price: item.final_price, disable_currency_code: true -%}</div>
         {% else %}
           <div class="theme-money">{%- render "price", price: item.final_price, disable_currency_code: true -%}</div>
@@ -80,12 +83,16 @@
           {% endif %}
         </div>
 
-        <a class="cart-item__remove js-disable-while-updating" href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity=0">{{ 'cart.general.remove' | t | escape }}</a>
+        <a class="cart-item__remove js-disable-while-updating" href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity=0" aria-label="{{ 'cart.general.remove' | t | escape }}" title="{{ 'cart.general.remove' | t | escape }}"><i class="fa-regular fa-trash-can" aria-hidden="true"></i></a>
       </div>
 
       <div class="line-total" data-merge>
         {% if item.original_line_price != item.final_line_price %}
           <div class="original-price theme-money">{%- render "price", price: item.original_line_price, disable_currency_code: true -%}</div>
+          <div class="theme-money">{%- render "price", price: item.final_line_price, disable_currency_code: true -%}</div>
+        {% elsif item.variant.compare_at_price > item.final_price %}
+          {%- assign compare_line_price = item.variant.compare_at_price | times: item.quantity -%}
+          <div class="cart-item__compare theme-money">{%- render "price", price: compare_line_price, disable_currency_code: true -%}</div>
           <div class="theme-money">{%- render "price", price: item.final_line_price, disable_currency_code: true -%}</div>
         {% else %}
           <div class="theme-money">{%- render "price", price: item.final_line_price, disable_currency_code: true -%}</div>

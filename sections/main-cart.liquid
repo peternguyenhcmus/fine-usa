@@ -1,3 +1,5 @@
+{{ 'custom-main-cart.css' | asset_url | stylesheet_tag }}
+
 {%- liquid
   assign continue_shopping_page = routes.all_products_collection_url
   if section.settings.continue_shopping_page != blank
@@ -5,12 +7,11 @@
   endif
 -%}
 
-<div class="central py-medium content" data-section-type="cart-template" data-ajax-update="true">
+<div class="central py-medium content custom-cart-container" data-section-type="cart-template" data-ajax-update="true">
   <cart-form data-section-id="{{ section.id }}" data-ajax-update="true">
     {% if section.settings.cart_show_title %}
     <h1 data-cc-animate class="h2">{{ 'cart.general.title' | t }}</h1>
     {% endif %}
-
     <form action="{{ routes.cart_url }}" method="post" id="cartform" data-cc-animate>
 
       <ul class="cart-list clearfix" data-merge-list="cart-items">
@@ -19,7 +20,7 @@
           <li class="cart-item cart-list-header" data-merge-list-item="item-key:head">
             <div class="col-image">{{ 'cart.general.product' | t }}</div>
             <div class="col-notimage">
-              <div class="desc"></div>
+              {% comment %} <div class="desc"></div> {% endcomment %}
               <div class="item-price">{{ 'cart.general.price' | t }}</div>
               <div class="quantity-and-remove">{{ 'cart.general.quantity' | t }}</div>
               <div class="line-total">{{ 'cart.general.total' | t }}</div>

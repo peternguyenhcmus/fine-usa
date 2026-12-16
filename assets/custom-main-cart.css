@@ -1,0 +1,444 @@
+/* by hao.nguyen@fineusa.com */
+
+/* #page-content prefix is needed to override the stock "#page-content .central" fixed width */
+#page-content .custom-cart-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Title */
+
+.custom-cart-container > cart-form > h1 {
+  margin: 0 0 32px;
+  color: #1a1918;
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+}
+
+/* Layout: list + actions on the left, order summary on the right (no markup change, keeps theme merge logic intact) */
+
+.custom-cart-container #cartform {
+  display: block;
+}
+
+.custom-cart-container #cartform:has(.under-cart:not(.hidden)) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  grid-template-rows: auto 1fr;
+  column-gap: 40px;
+  align-items: start;
+}
+
+/* Left */
+
+.custom-cart-container .cart-list {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.custom-cart-container .update-continue {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 24px 0 0;
+  text-align: left;
+}
+
+.custom-cart-container .update-continue span {
+  display: none;
+}
+
+.custom-cart-container .update-continue .update {
+  padding: 0;
+  color: #807d7b;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+
+.custom-cart-container .update-continue .update:hover,
+.custom-cart-container .update-continue .continue:hover {
+  color: #232584;
+}
+
+.custom-cart-container .update-continue .continue {
+  color: #403d3c;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 160ms ease;
+}
+
+/* Cart items */
+
+.custom-cart-container .cart-list .cart-list-header {
+  margin: 0;
+  padding: 0 0 12px;
+  color: #232584 !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase !important;
+  border-bottom: 1px solid #e6e4e2;
+}
+
+
+.cart-list .col-notimage {
+  align-items: center;
+  gap: 10px;
+}
+
+/* Header has no .desc spacer: right-align the fixed-width columns so they line up with the item rows */
+.custom-cart-container .cart-list .cart-list-header .col-notimage {
+  justify-content: flex-end;
+}
+
+.custom-cart-container .cart-list .cart-list-header {
+  display: flex;
+  align-items: baseline;
+}
+
+.custom-cart-container .cart-list .cart-list-header .col-image {
+  width: auto;
+  white-space: nowrap;
+}
+
+/* Hide the "Price" and "Quantity" header labels (only in the header row, item rows keep their columns) */
+.custom-cart-container .cart-list .cart-list-header .item-price,
+.custom-cart-container .cart-list .cart-list-header .quantity-and-remove {
+  display: none;
+}
+
+.custom-cart-container .cart-list .cart-list-header div {
+  color: #232584 !important;
+  font-size: 13px !important;
+  font-weight: 600;
+  text-transform: uppercase !important;
+}
+
+.custom-cart-container .cart-list .cart-item {
+  margin: 0;
+  padding: 24px 0;
+  border-bottom: 1px solid #e6e4e2;
+}
+
+.custom-cart-container .cart-list .cart-list-header + .cart-item,
+.custom-cart-container .cart-list .cart-list-header {
+  border-top: 0;
+}
+
+/* .custom-cart-container .cart-list .col-image img {
+  border: 1px solid #e6e4e2;
+  border-radius: 8px;
+} */
+
+.custom-cart-container .cart-list .desc .product-title {
+  margin-bottom: 8px;
+  color: #1a1918;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.custom-cart-container .cart-list .item-price,
+.custom-cart-container .cart-list .line-total {
+  color: #403d3c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.custom-cart-container .cart-list .line-total {
+  color: #1a1918;
+}
+
+.custom-cart-container .cart-list .cart-item__remove {
+  color: #807d7b;
+  transition: color 160ms ease;
+}
+
+.custom-cart-container .cart-list .cart-item__remove:hover {
+  color: #b50000;
+}
+
+/* Quantity stepper: compact pill (overrides the stock absolute-positioned 128px control) */
+
+.custom-cart-container .cart-list .quantity {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 104px;
+  height: 36px;
+  padding: 0;
+  background-color: #ffffff;
+  border: 1px solid #e6e4e2;
+  border-radius: 999px;
+}
+
+.custom-cart-container .cart-list .quantity .minus,
+.custom-cart-container .cart-list .quantity .plus {
+  position: static;
+  display: flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 100%;
+  transition: color 160ms ease;
+}
+
+.custom-cart-container .cart-list .quantity .minus span,
+.custom-cart-container .cart-list .quantity .plus span {
+  position: static;
+  width: auto;
+  margin: 0;
+  color: #403d3c;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.custom-cart-container .cart-list .quantity .minus:hover span,
+.custom-cart-container .cart-list .quantity .plus:hover span {
+  color: #232584;
+}
+
+.custom-cart-container .cart-list .quantity input {
+  flex: 1 1 auto;
+  width: 40px;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  color: #1a1918;
+  font-size: 14px;
+  font-weight: 600;
+  background: transparent;
+  border: 0;
+}
+
+/* Quantity stepper and trash icon on one row */
+.custom-cart-container .cart-list .quantity-and-remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 148px;
+}
+
+.custom-cart-container .cart-list .cart-item__remove {
+  display: block;
+  width: fit-content;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1;
+  border-bottom: 0;
+  opacity: 1;
+  cursor: pointer;
+}
+
+/* Right: order summary card */
+
+.custom-cart-container .under-cart {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  position: sticky;
+  top: 24px;
+  padding: 24px;
+  color: #403d3c;
+  text-align: left;
+  background-color: #faf9f8;
+  border: 1px solid #e6e4e2;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(26, 25, 24, 0.08);
+}
+
+.custom-cart-container .under-cart .subtotal-row {
+  padding: 0 0 20px;
+  border-color: #e6e4e2;
+  border-top: 0;
+}
+
+.custom-cart-container .under-cart .subtotal {
+  align-items: baseline;
+  color: #1a1918;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.custom-cart-container .under-cart .subtotal .amount {
+  font-size: 20px;
+}
+
+.custom-cart-container .under-cart .note-area {
+  margin: 20px 0 0;
+}
+
+.custom-cart-container .under-cart .note-area label {
+  margin-bottom: 8px;
+  color: #1a1918;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.custom-cart-container .under-cart .note-area textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px;
+  color: #403d3c;
+  font-size: 14px;
+  background-color: #ffffff;
+  border: 1px solid #e6e4e2;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.custom-cart-container .under-cart .cart-policies {
+  margin: 16px 0 0;
+  color: #807d7b;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.custom-cart-container .under-cart .checkout-btn {
+  display: block;
+  width: 100%;
+  margin: 20px 0 0;
+  padding: 13px 26px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #232584;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+
+.custom-cart-container .under-cart .checkout-btn:hover {
+  color: #ffffff !important;
+  background-color: #1b1c66 !important;
+}
+
+.custom-cart-container .under-cart .additional-checkout-buttons {
+  margin-top: 12px;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 767px) {
+  .custom-cart-container > cart-form > h1 {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  .custom-cart-container #cartform:has(.under-cart:not(.hidden)) {
+    display: block;
+  }
+
+  .custom-cart-container .cart-list .cart-item {
+    padding: 16px 0;
+  }
+
+  /* Column header on mobile: only "PRODUCT" (left) and "TOTAL" (right), overriding the stock display:none */
+  .custom-cart-container .cart-list .cart-list-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .custom-cart-container .cart-list .cart-list-header .col-notimage {
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .custom-cart-container .cart-list .cart-list-header .line-total {
+    margin: 0;
+    font-size: 13px;
+  }
+
+  /* Info stacked on top, quantity on the left and Total on the right of the same row */
+  .custom-cart-container .cart-list .col-notimage {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 12px;
+  }
+
+  .custom-cart-container .cart-list .desc,
+  .custom-cart-container .cart-list .item-price {
+    flex: 0 0 100%;
+  }
+
+  .custom-cart-container .cart-list .quantity-and-remove {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .custom-cart-container .cart-list .cart-item__remove {
+    display: inline-block;
+    margin: 0;
+  }
+
+  .custom-cart-container .cart-list .line-total {
+    display: block;
+    flex: 0 0 auto;
+    width: auto;
+    margin-top: 16px;
+    margin-left: auto;
+    color: #1a1918;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: right;
+  }
+
+  .custom-cart-container .update-continue {
+    margin: 16px 0 24px;
+  }
+
+  .custom-cart-container .under-cart {
+    position: static;
+    padding: 16px;
+  }
+}
+
+/* Compare-at (original) price shown above the sale price */
+
+.custom-cart-container .cart-list .cart-item__compare {
+  color: #807d7b;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: line-through;
+}
+
+/* Variant title shown as a soft pill under the product name */
+
+.custom-cart-container .cart-list .cart-item__variant {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 12px;
+  color: #232584;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  background-color: #f3f3fb;
+  border-radius: 999px;
+}
