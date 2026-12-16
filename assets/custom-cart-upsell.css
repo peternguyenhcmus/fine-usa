@@ -90,11 +90,13 @@
   border: 0;
   border-radius: 999px;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: background-color 160ms ease;
 }
 
-.custom-cart-upsell__button:hover {
-  background-color: #1b1c66;
+/* !important: the stock theme button hover would otherwise win (same as the checkout button in custom-main-cart.css) */
+.custom-cart-upsell__button:hover:not(:disabled) {
+  color: #ffffff !important;
+  background-color: #1b1c66 !important;
 }
 
 .custom-cart-upsell__button:disabled {

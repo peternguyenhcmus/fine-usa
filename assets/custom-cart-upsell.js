@@ -58,7 +58,6 @@
       '</div>' +
       '<button type="button" class="custom-cart-upsell__button"' +
         ' data-variant-id="' + esc(product.variantId) + '"' +
-        ' data-label-adding="' + esc(data.labelAdding) + '"' +
         ' data-label-error="' + esc(data.labelError) + '">' +
         '<i class="fa-solid fa-plus"></i> ' +
         '<span class="custom-cart-upsell__button-label">' + esc(labelText) + '</span>' +
@@ -71,7 +70,7 @@
   }
 
   // After an add, suggest the next on-sale product that is not in the cart yet
-  function showNextSale(root, button, label, originalLabel) {
+  function showNextSale(root, button) {
     return fetch(window.Shopify.routes.root + 'cart.js')
       .then(function (res) { return res.json(); })
       .then(function (cart) {
@@ -88,7 +87,6 @@
           root.remove();
         } else {
           button.disabled = false;
-          label.textContent = originalLabel;
         }
       });
   }
@@ -98,13 +96,10 @@
     if (!button) return;
 
     var root = button.closest(SELECTOR);
-    var label = button.querySelector('.custom-cart-upsell__button-label');
-    var originalLabel = label.textContent;
     var msg = root.querySelector('.custom-cart-upsell__message');
 
     if (msg) msg.hidden = true;
     button.disabled = true;
-    label.textContent = button.dataset.labelAdding;
 
     fetch(window.Shopify.routes.root + 'cart/add.js', {
       method: 'POST',
@@ -121,11 +116,10 @@
         // cart-form in theme.js listens to this event and re-renders the cart
         document.dispatchEvent(new CustomEvent('theme:cartchanged', { bubbles: true, cancelable: false }));
         refreshHeaderCart();
-        return showNextSale(root, button, label, originalLabel);
+        return showNextSale(root, button);
       })
       .catch(function (err) {
         button.disabled = false;
-        label.textContent = originalLabel;
         showError(root, (err && err.description) || button.dataset.labelError);
       });
   }

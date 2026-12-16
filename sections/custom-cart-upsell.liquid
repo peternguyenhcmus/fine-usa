@@ -45,7 +45,10 @@
         endif
       endfor
 
-      if sale_variant != null and product.featured_image
+      # Prefer the variant's own image, fall back to the product image
+      assign sale_image = sale_variant.featured_image | default: product.featured_image
+
+      if sale_variant != null and sale_image
         unless cart_key contains needle
           if sale_first_product == null and product.id != upsell_product.id
             assign sale_first_product = product
@@ -58,11 +61,11 @@
           echo ',"title":'
           echo product.title | json
           echo ',"url":'
-          echo product.url | json
+          echo sale_variant.url | json
           echo ',"image":'
-          echo product.featured_image | image_url: width: 240 | json
+          echo sale_image | image_url: width: 240 | json
           echo ',"alt":'
-          echo product.featured_image.alt | json
+          echo sale_image.alt | default: product.title | json
           echo ',"price":'
           echo sale_variant.price | money | json
           echo ',"compare":'
@@ -122,18 +125,20 @@
       {% endif %}
 
       <div class="custom-cart-upsell__card">
-        {% if upsell_product.featured_image %}
-          <a class="custom-cart-upsell__image" href="{{ upsell_product.url }}">
+        {% assign upsell_image = upsell_variant.featured_image | default: upsell_product.featured_image %}
+        {% assign upsell_alt = upsell_image.alt | default: upsell_product.title %}
+        {% if upsell_image %}
+          <a class="custom-cart-upsell__image" href="{{ upsell_variant.url }}">
             {{
-              upsell_product.featured_image
+              upsell_image
               | image_url: width: 240
-              | image_tag: loading: 'lazy', alt: upsell_product.featured_image.alt
+              | image_tag: loading: 'lazy', alt: upsell_alt
             }}
           </a>
         {% endif %}
 
         <div class="custom-cart-upsell__info">
-          <a class="custom-cart-upsell__title" href="{{ upsell_product.url }}">{{ upsell_product.title }}</a>
+          <a class="custom-cart-upsell__title" href="{{ upsell_variant.url }}">{{ upsell_product.title }}</a>
           <div class="custom-cart-upsell__price">
             {% if upsell_variant.compare_at_price > upsell_variant.price %}
               <span class="custom-cart-upsell__price-sale">{% render 'price', price: upsell_variant.price %}</span>
@@ -150,7 +155,6 @@
           type="button"
           class="custom-cart-upsell__button"
           data-variant-id="{{ upsell_variant.id }}"
-          data-label-adding="{{ 'cart.upsell.adding' | t | escape }}"
           data-label-error="{{ 'cart.upsell.error' | t | escape }}"
         >
           <i class="fa-solid fa-plus"></i>
