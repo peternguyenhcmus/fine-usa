@@ -16,6 +16,14 @@
         "custom_liquid": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-364186161\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'AW-364186161');\n</script>"
       }
     },
+    "custom-cart-upsell": {
+      "type": "custom-cart-upsell",
+      "settings": {
+        "hide_if_in_cart": true,
+        "heading": "Add this for max benefits",
+        "button_label": "Add"
+      }
+    },
     "main": {
       "type": "main-cart",
       "settings": {
@@ -47,6 +55,7 @@
   },
   "order": [
     "0ee992e3-ae16-4cd6-a87e-94a01dc0e1f1",
+    "custom-cart-upsell",
     "main",
     "16643168895e50d535"
   ]

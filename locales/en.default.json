@@ -221,6 +221,10 @@
     }
   },
   "cart": {
+    "upsell": {
+      "adding": "Adding...",
+      "error": "Sorry, this item could not be added. Please try again."
+    },
     "terms": {
       "confirmation": "You must agree to the terms and conditions before continuing.",
       "agreement_html": "I agree to the <a href=\"{{ terms_url }}\" target=\"_blank\">terms and refund policy</a>"

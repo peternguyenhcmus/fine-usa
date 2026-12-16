@@ -1,0 +1,138 @@
+/* by hao.nguyen@fineusa.com */
+
+.custom-cart-upsell {
+  width: 100%;
+  background-color: var(--section-bg);
+}
+
+.custom-cart-upsell__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--section-padding-y-desktop) var(--section-padding-x-desktop);
+}
+
+.custom-cart-upsell__heading {
+  margin: 0 0 12px;
+  color: var(--heading-color);
+  font-size: var(--heading-size);
+  font-weight: 600;
+  text-align: left;
+}
+
+/* Card */
+
+.custom-cart-upsell__card {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e6e4e2;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(26, 25, 24, 0.08);
+}
+
+.custom-cart-upsell__image {
+  flex: 0 0 auto;
+  width: 64px;
+}
+
+.custom-cart-upsell__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.custom-cart-upsell__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.custom-cart-upsell__title {
+  max-width: 200px;
+  overflow: hidden;
+  color: var(--title-color);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.custom-cart-upsell__price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.custom-cart-upsell__price-sale {
+  color: var(--price-color);
+  font-weight: 600;
+}
+
+.custom-cart-upsell__price-compare {
+  color: var(--compare-color);
+}
+
+/* Button */
+
+.custom-cart-upsell__button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  color: var(--button-color);
+  font-size: var(--button-size);
+  font-weight: 600;
+  background-color: var(--button-bg);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.custom-cart-upsell__button:hover {
+  background-color: #1b1c66;
+}
+
+.custom-cart-upsell__button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.custom-cart-upsell__message {
+  margin: 8px 0 0;
+  color: #b50000;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 767px) {
+  .custom-cart-upsell__container {
+    padding: var(--section-padding-y-mobile) var(--section-padding-x-mobile);
+  }
+
+  .custom-cart-upsell__heading {
+    font-size: var(--heading-size-mb);
+  }
+
+  .custom-cart-upsell__card {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .custom-cart-upsell__info {
+    flex: 1 1 auto;
+  }
+
+  .custom-cart-upsell__title {
+    max-width: none;
+  }
+
+  .custom-cart-upsell__button {
+    padding: 8px 16px;
+  }
+}

@@ -1,0 +1,276 @@
+{% comment %} By hao.nguyen@fineusa.com {% endcomment %}
+
+{% comment %} Custom CSS / JS {% endcomment %}
+{{ 'custom-cart-upsell.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'custom-cart-upsell.js' | asset_url }}" defer></script>
+
+{%- liquid
+  assign upsell_product = section.settings.product
+  assign upsell_variant = null
+  assign in_cart = false
+
+  if upsell_product != blank
+    for variant in upsell_product.variants
+      if variant.available
+        assign upsell_variant = variant
+        break
+      endif
+    endfor
+
+    if section.settings.hide_if_in_cart
+      for item in cart.items
+        if item.product_id == upsell_product.id
+          assign in_cart = true
+          break
+        endif
+      endfor
+    endif
+  endif
+-%}
+
+{%- if upsell_variant != null and in_cart == false -%}
+  <section
+    class="custom-cart-upsell"
+    data-custom-cart-upsell
+    data-product-id="{{ upsell_product.id }}"
+    data-hide-if-in-cart="{{ section.settings.hide_if_in_cart }}"
+    style="
+      {% comment %} DESKTOP {% endcomment %}
+      --section-bg: {{ section.settings.background_color }};
+      --section-padding-x-desktop: {{ section.settings.padding_horizontal_desktop }}px;
+      --section-padding-y-desktop: {{ section.settings.padding_vertical_desktop }}px;
+
+      --heading-color: {{ section.settings.heading_color }};
+      --heading-size: {{ section.settings.heading_size }}px;
+
+      --title-color: {{ section.settings.title_color }};
+      --price-color: {{ section.settings.price_color }};
+      --compare-color: {{ section.settings.compare_color }};
+
+      --button-color: {{ section.settings.button_color }};
+      --button-bg: {{ section.settings.button_background }};
+      --button-size: {{ section.settings.button_size }}px;
+
+      {% comment %} MOBILE {% endcomment %}
+      --heading-size-mb: {{ section.settings.heading_size_mb }}px;
+      --section-padding-x-mobile: {{ section.settings.padding_horizontal_mobile }}px;
+      --section-padding-y-mobile: {{ section.settings.padding_vertical_mobile }}px;
+    "
+    {{ section.shopify_attributes }}
+  >
+    <div class="custom-cart-upsell__container">
+      {% if section.settings.heading != blank %}
+        <h2 class="custom-cart-upsell__heading">{{ section.settings.heading }}</h2>
+      {% endif %}
+
+      <div class="custom-cart-upsell__card">
+        {% if upsell_product.featured_image %}
+          <a class="custom-cart-upsell__image" href="{{ upsell_product.url }}">
+            {{
+              upsell_product.featured_image
+              | image_url: width: 240
+              | image_tag: loading: 'lazy', alt: upsell_product.featured_image.alt
+            }}
+          </a>
+        {% endif %}
+
+        <div class="custom-cart-upsell__info">
+          <a class="custom-cart-upsell__title" href="{{ upsell_product.url }}">{{ upsell_product.title }}</a>
+          <div class="custom-cart-upsell__price">
+            {% if upsell_variant.compare_at_price > upsell_variant.price %}
+              <span class="custom-cart-upsell__price-sale">{% render 'price', price: upsell_variant.price %}</span>
+              <s class="custom-cart-upsell__price-compare">
+                {%- render 'price', price: upsell_variant.compare_at_price -%}
+              </s>
+            {% else %}
+              <span class="custom-cart-upsell__price-sale">{% render 'price', price: upsell_variant.price %}</span>
+            {% endif %}
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="custom-cart-upsell__button"
+          data-variant-id="{{ upsell_variant.id }}"
+          data-label-adding="{{ 'cart.upsell.adding' | t | escape }}"
+          data-label-error="{{ 'cart.upsell.error' | t | escape }}"
+        >
+          <span aria-hidden="true">+</span>
+          <span class="custom-cart-upsell__button-label">{{ section.settings.button_label }}</span>
+        </button>
+      </div>
+
+      <p class="custom-cart-upsell__message" role="alert" hidden></p>
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Custom Cart Upsell",
+  "class": "section-custom-cart-upsell",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Upsell product",
+      "info": "Choose a single-variant product. Only the first available variant is added."
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_if_in_cart",
+      "label": "Hide when the product is already in the cart",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Add this for max benefits"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#232584"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Product title color",
+      "default": "#1a1918"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Price color",
+      "default": "#b50000"
+    },
+    {
+      "type": "color",
+      "id": "compare_color",
+      "label": "Compare-at price color",
+      "default": "#807d7b"
+    },
+    {
+      "type": "header",
+      "content": "Button"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Add"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "#232584"
+    },
+    {
+      "type": "range",
+      "id": "button_size",
+      "label": "Button font size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Desktop"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading font size",
+      "min": 14,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal_desktop",
+      "label": "Horizontal padding",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_vertical_desktop",
+      "label": "Vertical padding",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Mobile"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mb",
+      "label": "Heading font size",
+      "min": 14,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal_mobile",
+      "label": "Horizontal padding",
+      "min": 0,
+      "max": 60,
+      "step": 4,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_vertical_mobile",
+      "label": "Vertical padding",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "default": 16
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Cart Upsell"
+    }
+  ]
+}
+{% endschema %}
