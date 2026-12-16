@@ -140,8 +140,8 @@
   }
   /* product name */
   .product-block__inner .title {
-    font-size: 20px;
-    line-height: 30px;
+    font-size: 16px;
+    line-height: 22px;
     margin-bottom: 15px;
   }
   /* button add to card */
