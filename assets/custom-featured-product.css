@@ -1,0 +1,16 @@
+/* by hao.nguyen@fineusa.com */
+/* Custom styles for featured collection section */
+
+/* Container (compound selector to override stock .wide-container / .section-spacing without !important) */
+.wide-container.section-spacing.custom-featured-product-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--section-padding-y-top-desktop) var(--section-padding-x-desktop) var(--section-padding-y-bottom-desktop);
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .wide-container.section-spacing.custom-featured-product-container {
+    padding: var(--section-padding-y-top-mobile) var(--section-padding-x-mobile) var(--section-padding-y-bottom-mobile);
+  }
+}
