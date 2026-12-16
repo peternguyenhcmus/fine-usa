@@ -19,9 +19,26 @@
     "custom-cart-upsell": {
       "type": "custom-cart-upsell",
       "settings": {
+        "product": "sleep-well-blend",
         "hide_if_in_cart": true,
+        "background_color": "#ffffff",
         "heading": "Add this for max benefits",
-        "button_label": "Add"
+        "heading_color": "#232584",
+        "title_color": "#1a1918",
+        "price_color": "#b50000",
+        "compare_color": "#807d7b",
+        "button_label": "Add",
+        "button_color": "#ffffff",
+        "button_background": "#232584",
+        "button_size": 16,
+        "heading_size": 20,
+        "padding_horizontal_desktop": 40,
+        "padding_top_desktop": 48,
+        "padding_bottom_desktop": 48,
+        "heading_size_mb": 18,
+        "padding_horizontal_mobile": 16,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 32
       }
     },
     "main": {
@@ -42,14 +59,14 @@
       "settings": {
         "title": "Don't forget to add...",
         "collection": "best-sellers",
-        "layout": "rows",
+        "layout": "carousel",
         "show_vendor": false,
-        "grid": 3,
+        "grid": 4,
         "rows": 2,
         "grid_mobile": "2",
         "hide_swatches": false,
         "alternate_bg_color": false,
-        "show_view_all": true
+        "show_view_all": false
       }
     }
   },

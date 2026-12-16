@@ -9,6 +9,9 @@
   assign upsell_variant = null
   assign in_cart = false
 
+  assign cart_ids = cart.items | map: 'product_id' | join: ','
+  assign cart_key = ',' | append: cart_ids | append: ','
+
   if upsell_product != blank
     for variant in upsell_product.variants
       if variant.available
@@ -18,12 +21,64 @@
     endfor
 
     if section.settings.hide_if_in_cart
-      for item in cart.items
-        if item.product_id == upsell_product.id
-          assign in_cart = true
+      assign needle = ',' | append: upsell_product.id | append: ','
+      if cart_key contains needle
+        assign in_cart = true
+      endif
+    endif
+  endif
+
+  comment
+    Sale candidates: products on sale (compare-at price > price) from the sale collection.
+    Shown one by one after the shopper adds the current upsell product.
+  endcomment
+  assign sale_first_product = null
+  assign sale_first_variant = null
+  capture sale_json
+    for product in section.settings.sale_collection.products limit: 24
+      assign needle = ',' | append: product.id | append: ','
+      assign sale_variant = null
+      for variant in product.variants
+        if variant.available and variant.compare_at_price > variant.price
+          assign sale_variant = variant
           break
         endif
       endfor
+
+      if sale_variant != null and product.featured_image
+        unless cart_key contains needle
+          if sale_first_product == null and product.id != upsell_product.id
+            assign sale_first_product = product
+            assign sale_first_variant = sale_variant
+          endif
+          echo '{"id":'
+          echo product.id
+          echo ',"variantId":'
+          echo sale_variant.id
+          echo ',"title":'
+          echo product.title | json
+          echo ',"url":'
+          echo product.url | json
+          echo ',"image":'
+          echo product.featured_image | image_url: width: 240 | json
+          echo ',"alt":'
+          echo product.featured_image.alt | json
+          echo ',"price":'
+          echo sale_variant.price | money | json
+          echo ',"compare":'
+          echo sale_variant.compare_at_price | money | json
+          echo '},'
+        endunless
+      endif
+    endfor
+  endcapture
+
+  # Fall back to the first sale product when the chosen product is unavailable or already in the cart
+  if upsell_variant == null or in_cart
+    if sale_first_product != null
+      assign upsell_product = sale_first_product
+      assign upsell_variant = sale_first_variant
+      assign in_cart = false
     endif
   endif
 -%}
@@ -34,11 +89,13 @@
     data-custom-cart-upsell
     data-product-id="{{ upsell_product.id }}"
     data-hide-if-in-cart="{{ section.settings.hide_if_in_cart }}"
+    data-heading-sale="{{ section.settings.heading_sale | escape }}"
     style="
       {% comment %} DESKTOP {% endcomment %}
       --section-bg: {{ section.settings.background_color }};
       --section-padding-x-desktop: {{ section.settings.padding_horizontal_desktop }}px;
-      --section-padding-y-desktop: {{ section.settings.padding_vertical_desktop }}px;
+      --section-padding-top-desktop: {{ section.settings.padding_top_desktop }}px;
+      --section-padding-bottom-desktop: {{ section.settings.padding_bottom_desktop }}px;
 
       --heading-color: {{ section.settings.heading_color }};
       --heading-size: {{ section.settings.heading_size }}px;
@@ -54,7 +111,8 @@
       {% comment %} MOBILE {% endcomment %}
       --heading-size-mb: {{ section.settings.heading_size_mb }}px;
       --section-padding-x-mobile: {{ section.settings.padding_horizontal_mobile }}px;
-      --section-padding-y-mobile: {{ section.settings.padding_vertical_mobile }}px;
+      --section-padding-top-mobile: {{ section.settings.padding_top_mobile }}px;
+      --section-padding-bottom-mobile: {{ section.settings.padding_bottom_mobile }}px;
     "
     {{ section.shopify_attributes }}
   >
@@ -95,13 +153,17 @@
           data-label-adding="{{ 'cart.upsell.adding' | t | escape }}"
           data-label-error="{{ 'cart.upsell.error' | t | escape }}"
         >
-          <span aria-hidden="true">+</span>
+          <i class="fa-solid fa-plus"></i>
           <span class="custom-cart-upsell__button-label">{{ section.settings.button_label }}</span>
         </button>
       </div>
 
       <p class="custom-cart-upsell__message" role="alert" hidden></p>
     </div>
+
+    <script type="application/json" data-custom-cart-upsell-sale>
+      [{{ sale_json }}null]
+    </script>
   </section>
 {%- endif -%}
 
@@ -127,6 +189,12 @@
       "default": true
     },
     {
+      "type": "collection",
+      "id": "sale_collection",
+      "label": "Sale collection",
+      "info": "After the shopper adds the product above, the next product on sale (compare-at price higher than price) from this collection is suggested."
+    },
+    {
       "type": "color",
       "id": "background_color",
       "label": "Background color",
@@ -141,6 +209,13 @@
       "id": "heading",
       "label": "Heading",
       "default": "Add this for max benefits"
+    },
+    {
+      "type": "text",
+      "id": "heading_sale",
+      "label": "Heading for sale suggestion",
+      "info": "Shown after the first product is added.",
+      "default": "On sale now, grab it before it's gone"
     },
     {
       "type": "color",
@@ -224,13 +299,23 @@
     },
     {
       "type": "range",
-      "id": "padding_vertical_desktop",
-      "label": "Vertical padding",
+      "id": "padding_top_desktop",
+      "label": "Padding top",
       "min": 0,
       "max": 120,
       "step": 4,
       "unit": "px",
-      "default": 24
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 48
     },
     {
       "type": "header",
@@ -258,13 +343,23 @@
     },
     {
       "type": "range",
-      "id": "padding_vertical_mobile",
-      "label": "Vertical padding",
+      "id": "padding_top_mobile",
+      "label": "Padding top",
       "min": 0,
       "max": 80,
       "step": 4,
       "unit": "px",
-      "default": 16
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "default": 32
     }
   ],
   "presets": [

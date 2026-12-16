@@ -6,9 +6,9 @@
 }
 
 .custom-cart-upsell__container {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
-  padding: var(--section-padding-y-desktop) var(--section-padding-x-desktop);
+  padding: var(--section-padding-top-desktop) var(--section-padding-x-desktop) var(--section-padding-bottom-desktop);
 }
 
 .custom-cart-upsell__heading {
@@ -111,7 +111,7 @@
 
 @media screen and (max-width: 767px) {
   .custom-cart-upsell__container {
-    padding: var(--section-padding-y-mobile) var(--section-padding-x-mobile);
+    padding: var(--section-padding-top-mobile) var(--section-padding-x-mobile) var(--section-padding-bottom-mobile);
   }
 
   .custom-cart-upsell__heading {
