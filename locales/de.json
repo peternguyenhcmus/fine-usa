@@ -221,6 +221,9 @@
     }
   },
   "cart": {
+    "upsell": {
+      "error": "Entschuldigung, dieser Artikel konnte nicht hinzugefügt werden. Bitte versuche es erneut."
+    },
     "terms": {
       "confirmation": "Sie müssen den Nutzungsbedingungen zustimmen, bevor Sie fortfahren.",
       "agreement_html": "Ich stimme den <a href=\"{{ terms_url }}\" target=\"_blank\">Bedingungen und Rückerstattungsrichtlinien zu</a>"

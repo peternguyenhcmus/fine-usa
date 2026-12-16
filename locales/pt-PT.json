@@ -221,6 +221,9 @@
     }
   },
   "cart": {
+    "upsell": {
+      "error": "Desculpe, não foi possível adicionar este artigo. Tente novamente."
+    },
     "terms": {
       "confirmation": "Você deve concordar com os termos e condições antes de continuar.",
       "agreement_html": "Eu concordo com os <a href=\"{{ terms_url }}\" target=\"_blank\">termos e política de reembolso</a>"

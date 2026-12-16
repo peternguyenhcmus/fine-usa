@@ -221,6 +221,9 @@
     }
   },
   "cart": {
+    "upsell": {
+      "error": "Beklager, denne vare kunne ikke tilføjes. Prøv igen."
+    },
     "terms": {
       "confirmation": "Du skal acceptere vilkårene og betingelserne, før du fortsætter.",
       "agreement_html": "Jeg accepterer <a href=\"{{ terms_url }}\" target=\"_blank\">vilkårene og refusionspolitikken</a>"

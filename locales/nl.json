@@ -221,6 +221,9 @@
     }
   },
   "cart": {
+    "upsell": {
+      "error": "Sorry, dit artikel kon niet worden toegevoegd. Probeer het opnieuw."
+    },
     "terms": {
       "confirmation": "U moet akkoord gaan met de algemene voorwaarden voordat u verdergaat.",
       "agreement_html": "Ik ga akkoord met de <a href=\"{{ terms_url }}\" target=\"_blank\">voorwaarden en het terugbetalingsbeleid</a>"

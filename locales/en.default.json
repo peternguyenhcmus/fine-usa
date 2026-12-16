@@ -222,7 +222,6 @@
   },
   "cart": {
     "upsell": {
-      "adding": "Adding...",
       "error": "Sorry, this item could not be added. Please try again."
     },
     "terms": {
