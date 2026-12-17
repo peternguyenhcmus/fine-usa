@@ -8,10 +8,11 @@
   padding: var(--section-padding-y-top-desktop) var(--section-padding-x-desktop) var(--section-padding-y-bottom-desktop);
 }
 
-/* Desktop: slide width (Swiper writes inline width, so !important is required) */
+/* Desktop: fixed slide width. Only applies after custom-featured-product.js re-inits Swiper
+   with slidesPerView: 'auto', so Swiper measures this width and the scrollbar stays correct. */
 @media screen and (min-width: 768px) {
-  .custom-featured-product-container .product-list--carousel .swiper-slide {
-    width: 250px !important;
+  .custom-featured-product-container .product-list--fixed-width .swiper-slide {
+    width: 250px;
   }
 }
 

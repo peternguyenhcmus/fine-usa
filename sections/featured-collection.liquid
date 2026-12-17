@@ -1,4 +1,5 @@
 {{ 'custom-featured-product.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'custom-featured-product.js' | asset_url }}" defer></script>
 
 {%- if section.settings.layout == 'rows' -%}
   {%- if section.settings.grid == 2 -%}
@@ -157,7 +158,7 @@
         "id": "grid",
         "label": "Desktop products per row",
         "min": 2,
-        "max": 4,
+        "max": 6,
         "default": 3
       },
       {
@@ -165,7 +166,7 @@
         "id": "rows",
         "label": "Rows",
         "min": 1,
-        "max": 4,
+        "max": 6,
         "default": 2,
         "info": "Does not apply to carousel layout"
       },
