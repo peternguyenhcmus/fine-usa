@@ -8,6 +8,13 @@
   padding: var(--section-padding-y-top-desktop) var(--section-padding-x-desktop) var(--section-padding-y-bottom-desktop);
 }
 
+/* Desktop: slide width (Swiper writes inline width, so !important is required) */
+@media screen and (min-width: 768px) {
+  .custom-featured-product-container .product-list--carousel .swiper-slide {
+    width: 250px !important;
+  }
+}
+
 /* Mobile */
 @media screen and (max-width: 767px) {
   .wide-container.section-spacing.custom-featured-product-container {
