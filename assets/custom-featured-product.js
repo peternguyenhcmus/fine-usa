@@ -1,4 +1,4 @@
-/* Featured collection carousel: fixed 250px slides on desktop.
+/* Featured collection carousel: fixed-width slides (250px desktop, 230px mobile).
    The stock theme sets slidesPerView by count, so Swiper sizes slides itself (~285px).
    Here we re-init the instance with slidesPerView: 'auto' so Swiper measures the real
    slide width (set in custom-featured-product.css) and the scrollbar stays accurate. */
@@ -29,8 +29,8 @@
         prevEl: el.querySelector('.js-swiper-button-prev')
       },
       breakpoints: {
-        // <= 767px: same as stock theme
-        767: { slidesPerView: 1.2, spaceBetween: 10 }
+        // <= 767px (mobile): 230px slides, 15px gap
+        767: { slidesPerView: 'auto', spaceBetween: 15 }
       },
       on: {
         init: function () {

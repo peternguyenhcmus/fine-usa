@@ -18,6 +18,10 @@
 
 /* Mobile */
 @media screen and (max-width: 767px) {
+  .custom-featured-product-container .product-list--fixed-width .swiper-slide {
+    width: 230px;
+  }
+
   .wide-container.section-spacing.custom-featured-product-container {
     padding: var(--section-padding-y-top-mobile) var(--section-padding-x-mobile) var(--section-padding-y-bottom-mobile);
   }
