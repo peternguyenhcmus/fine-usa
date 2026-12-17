@@ -11,7 +11,11 @@
 
     el.swiper.destroy(true, true);
 
-    new Swiper(el, {
+    // Add the class BEFORE creating Swiper: with 'auto', Swiper measures slide widths
+    // at init, so the 250px / 230px CSS must already be applied at that moment.
+    el.classList.add('product-list--fixed-width');
+
+    var swiper = new Swiper(el, {
       mode: 'horizontal',
       loop: false,
       resizeReInit: true,
@@ -39,7 +43,10 @@
       }
     });
 
-    el.classList.add('product-list--fixed-width');
+    // Re-measure once everything (fonts, images) has finished loading.
+    if (document.readyState !== 'complete') {
+      window.addEventListener('load', function () { swiper.update(true); });
+    }
     return true;
   }
 
