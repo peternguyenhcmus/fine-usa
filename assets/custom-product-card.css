@@ -51,7 +51,7 @@
   opacity: 1;
 }
 
-.product-card:hover .product-card__img--primary {
+.product-card:hover .product-card__image--has-hover .product-card__img--primary {
   opacity: 0;
 }
 

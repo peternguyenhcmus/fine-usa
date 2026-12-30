@@ -14,7 +14,7 @@
 
   {% comment %} Product Image {% endcomment %}
   {% if product.featured_image %}
-    <div class="product-card__image">
+    <div class="product-card__image{% if second_image %} product-card__image--has-hover{% endif %}">
       <a href="{{ product.url }}">
         {% comment %} Primary Image {% endcomment %}
         {{
